@@ -1,0 +1,2 @@
+# Jars de 95 MB ou mais vão anexados na Release (limite de 100 MB do git)
+modpack-source/**/Cobblemon-*.jar

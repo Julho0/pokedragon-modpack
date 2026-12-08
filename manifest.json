@@ -1,0 +1,119 @@
+{
+  "modpackName": "PokeDragon Cobblemon",
+  "modpackVersion": "1.0.0",
+  "minecraftVersion": "1.21.1",
+  "loader": "fabric",
+  "loaderVersion": "0.20.1",
+  "recommendedRamMb": 6144,
+  "serverHost": "enx-cirion-20.enx.host",
+  "serverPort": 10084,
+  "discordUrl": "https://discord.gg/PrynbHZVu3",
+  "websiteUrl": "https://pokedragon.centralcart.com.br/",
+  "managedDirs": [
+    "mods",
+    "config",
+    "resourcepacks",
+    "shaderpacks"
+  ],
+  "files": [
+    {
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "url": "https://github.com/Julho0/pokedragon-modpack/releases/download/modpack-1.0.0/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+      "sha256": "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
+      "size": 139966403,
+      "required": true,
+      "category": "mod",
+      "name": "Cobblemon fabric 1.8.4+1.21.1"
+    },
+    {
+      "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
+      "sha256": "5edab210a283ac66ae1126adf8f43d7f30a8bdcf54ee5fafcf127ad5ddbb0a2a",
+      "size": 1103673,
+      "required": true,
+      "category": "mod",
+      "name": "accessories fabric 1.1.0 beta.54+1.21.1"
+    },
+    {
+      "path": "mods/architectury-13.0.12-fabric.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/architectury-13.0.12-fabric.jar",
+      "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
+      "size": 600949,
+      "required": true,
+      "category": "mod",
+      "name": "architectury 13.0.12 fabric"
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.2-mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/entityculling-fabric-1.12.2-mc1.21.1.jar",
+      "sha256": "6fb781713b49dfeabad53fdd40c83272bd3b97c42ee22572ed8b97fd0bb6c8d9",
+      "size": 1533920,
+      "required": true,
+      "category": "mod",
+      "name": "entityculling fabric 1.12.2 mc1.21.1"
+    },
+    {
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/fabric-api-0.116.19%2B1.21.1.jar",
+      "sha256": "45eaea339da225d036151f1781566fd57359679f565e4677e040e448617db86d",
+      "size": 2453994,
+      "required": true,
+      "category": "mod",
+      "name": "fabric api 0.116.19+1.21.1"
+    },
+    {
+      "path": "mods/fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "sha256": "d26682a52384a51f63d5e052e62d18629c4465edaa39a6d2d094046a3add277b",
+      "size": 8344584,
+      "required": true,
+      "category": "mod",
+      "name": "fabric language kotlin 1.14.4+kotlin.2.5.0"
+    },
+    {
+      "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar",
+      "sha256": "15d7dd9b713e14d9533962267996de6fed897800ce4294af11b0c3157d725661",
+      "size": 20276173,
+      "required": true,
+      "category": "mod",
+      "name": "mega showdown fabric 1.4+1.8.4+1.21.1 release"
+    },
+    {
+      "path": "mods/owo-lib-0.12.15.4+1.21.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/owo-lib-0.12.15.4%2B1.21.jar",
+      "sha256": "825180ce17bc012fb450653b14df9f32479dcdd073fc3f133bb47462f5a63cec",
+      "size": 1183559,
+      "required": true,
+      "category": "mod",
+      "name": "owo lib 0.12.15.4+1.21"
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.14+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/sodium-fabric-0.8.14%2Bmc1.21.1.jar",
+      "sha256": "ff733ae431db38eb491f90ea84357b3c63f075c81ff008a42ee3aff8f1526507",
+      "size": 1578357,
+      "required": true,
+      "category": "mod",
+      "name": "sodium fabric 0.8.14+mc1.21.1"
+    },
+    {
+      "path": "servers.dat",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/servers.dat",
+      "sha256": "ba7d87d8ed16f8fe08d3bd0cdce93e601218b154dc57193e1408297f6dc11910",
+      "size": 49480,
+      "required": true,
+      "category": "other",
+      "name": "servers"
+    }
+  ],
+  "news": [
+    {
+      "id": "v1.0.0",
+      "title": "Modpack v1.0.0",
+      "date": "2026-12-08",
+      "tag": "Atualização",
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 9 mods, Lite com 9."
+    }
+  ]
+}
