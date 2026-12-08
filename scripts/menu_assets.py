@@ -8,8 +8,8 @@ import os, sys
 from PIL import Image, ImageDraw, ImageFont
 
 S = 3
-FONTS = '/usr/share/fonts/truetype/google-fonts/'
-def font(weight, size): return ImageFont.truetype(f'{FONTS}Poppins-{weight}.ttf', size)
+FONTS = os.environ.get('POPPINS_DIR', '/usr/share/fonts/truetype/google-fonts')
+def font(weight, size): return ImageFont.truetype(os.path.join(FONTS, f'Poppins-{weight}.ttf'), size)
 CREAM, INK = (0xef, 0xe8, 0xdc), (0x1b, 0x13, 0x0c)
 ORANGE, ORANGE_HI, ORANGE_DEEP = (0xf0, 0x7a, 0x2b), (0xff, 0x92, 0x4a), (0xa8, 0x4a, 0x12)
 GREEN, GREEN_HI, GREEN_DEEP = (0x1e, 0x4a, 0x3d), (0x2a, 0x5f, 0x4e), (0x0c, 0x24, 0x1d)
@@ -83,11 +83,20 @@ def footer(version, mc):
         old = os.path.join(out, 'rodape.txt')
         if os.path.exists(old): os.remove(old)
 
+def loading():
+    # texto da tela de carregamento (Drippy), só no Normal: no Mobile o Drippy não entra para abrir mais rápido
+    img = Image.new('RGBA', (240 * S, 12 * S), (0, 0, 0, 0))
+    ImageDraw.Draw(img).text((120 * S, 18), 'Carregando o PokeDragon', font=font('Medium', 24), fill=CREAM + (200,), anchor='mm')
+    out = os.path.join(src, 'normal', ASSETS)
+    os.makedirs(out, exist_ok=True)
+    img.save(os.path.join(out, 'carregando.png'))
+
 if __name__ == '__main__':
     version, mc = sys.argv[1], sys.argv[2]
     for name, label, kind, h, primary in BUTTONS:
         for hover in (False, True):
             button(name, label, kind, 200, h, primary, hover)
     footer(version, mc)
+    loading()
     assert os.path.exists(os.path.join(src, 'lite', ASSETS, 'rodape.png'))
     print('botões e rodapé do menu gerados')
