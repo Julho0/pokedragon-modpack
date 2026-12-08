@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.2.0",
+  "modpackVersion": "1.2.1",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -206,6 +206,19 @@
       "name": "servers"
     },
     {
+      "path": "config/sodium-extra-options.json",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/once/config/sodium-extra-options.json",
+      "sha256": "87f1db90323b7eee03bf0f123fe739c4fdeb917d75b5f7ac6ddd64449d5497a1",
+      "size": 2173,
+      "required": true,
+      "category": "config",
+      "name": "sodium extra options",
+      "profiles": [
+        "normal"
+      ],
+      "once": true
+    },
+    {
       "path": "config/sodium-options.json",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/once/config/sodium-options.json",
       "sha256": "4056d1df6ceaf99ce534f5f61bf978bc2f6d62381deed617cf361e180e1f1ca4",
@@ -232,6 +245,19 @@
       "once": true
     },
     {
+      "path": "config/sodium-extra-options.json",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/config/sodium-extra-options.json",
+      "sha256": "29bfcee46d564ac76d1cfa2bb01c76256970a938ba7e556e4acd35c131dc8cba",
+      "size": 2179,
+      "required": true,
+      "category": "config",
+      "name": "sodium extra options",
+      "profiles": [
+        "lite"
+      ],
+      "once": true
+    },
+    {
       "path": "config/sodium-options.json",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/config/sodium-options.json",
       "sha256": "d3d42eddcfdf28d4b4bc4916a590ef8abc5a552a712b2f0cfca4b1ff41933d7e",
@@ -247,8 +273,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/options.txt",
-      "sha256": "2f94466b5805071686e8d01af69e103dcc3a9fbebf65b328e6b810edb5795127",
-      "size": 241,
+      "sha256": "a394a0faf65207eb371eeaaf78dc0becd84e2cb26dbec312aef3964ae69cd99f",
+      "size": 240,
       "required": true,
       "category": "other",
       "name": "options",
@@ -260,8 +286,8 @@
   ],
   "news": [
     {
-      "id": "v1.2.0",
-      "title": "Modpack v1.2.0",
+      "id": "v1.2.1",
+      "title": "Modpack v1.2.1",
       "date": "2026-12-08",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 20 mods, Lite com 20."
