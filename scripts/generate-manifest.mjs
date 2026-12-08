@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 
 const REPO = 'Julho0/pokedragon-modpack';
 
@@ -95,12 +96,8 @@ async function latestFabricLoader(mc) {
 
 const args = parseArgs(process.argv.slice(2));
 const rootDir = path.resolve(process.cwd(), args.sourceDir);
-// Rodapé do menu do jogo (FancyMenu) com a versão: um arquivo para cada modo
-for (const [dir, nome] of [['normal', 'Normal'], ['lite', 'Mobile']]) {
-  const alvo = path.join(rootDir, dir, 'config/fancymenu/assets/pokedragon/rodape.txt');
-  fs.mkdirSync(path.dirname(alvo), { recursive: true });
-  fs.writeFileSync(alvo, `Modpack ${args.version} · Minecraft ${args.minecraft} · ${nome}`, 'utf8');
-}
+// Botões e rodapé do menu do jogo (FancyMenu), com a versão no rodapé de cada modo
+execFileSync('python3', [path.join(path.dirname(new URL(import.meta.url).pathname), 'menu_assets.py'), args.version, args.minecraft], { stdio: 'inherit' });
 
 const loaderVersion = args.loaderVersion || (await latestFabricLoader(args.minecraft));
 console.log(`Minecraft ${args.minecraft} · Fabric Loader ${loaderVersion}`);
