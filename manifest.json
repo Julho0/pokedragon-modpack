@@ -154,8 +154,8 @@
     {
       "path": "config/fancymenu/customization/pokedragon.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/customization/pokedragon.txt",
-      "sha256": "5b561951257522933d9ba7aa2e9200fca24a3bf4bc892a1195a5456989455899",
-      "size": 69505,
+      "sha256": "c961236ef76ef09a596aead2593e9af3efe18d0a64244768523dad147108bf96",
+      "size": 67504,
       "required": true,
       "category": "config",
       "name": "pokedragon"
@@ -163,8 +163,8 @@
     {
       "path": "config/fancymenu/options.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/options.txt",
-      "sha256": "2f9d6b13460843881ad5638a2feefa4eb54d8885c79c8af8156336568bb5d675",
-      "size": 5022,
+      "sha256": "60e81e971d3ae6795aa93e958b519affdbbf6c9496da42112e87e154cd336aca",
+      "size": 4861,
       "required": true,
       "category": "config",
       "name": "options"
@@ -436,8 +436,8 @@
     {
       "path": "config/sodium-extra-options.json",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/once/config/sodium-extra-options.json",
-      "sha256": "c6f782c5ee50d138454d2de97844c5e31b39e162317e6433b4e083df3e3de648",
-      "size": 2256,
+      "sha256": "87f1db90323b7eee03bf0f123fe739c4fdeb917d75b5f7ac6ddd64449d5497a1",
+      "size": 2173,
       "required": true,
       "category": "config",
       "name": "sodium extra options",
@@ -449,8 +449,8 @@
     {
       "path": "config/sodium-options.json",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/once/config/sodium-options.json",
-      "sha256": "f09468be641e78189437f3db02b2d6f549861d7333983398b4ef3ca79ec3d770",
-      "size": 789,
+      "sha256": "4056d1df6ceaf99ce534f5f61bf978bc2f6d62381deed617cf361e180e1f1ca4",
+      "size": 760,
       "required": true,
       "category": "config",
       "name": "sodium options",
@@ -462,8 +462,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/once/options.txt",
-      "sha256": "c17d11aeaba675933838c061ec6bc82c6c13e0e1b35f1e8bac56bf3f463200a3",
-      "size": 266,
+      "sha256": "7780e3ae42bfcf4b6d87a9bde6e72e15dd7685c4fa70a90200f66bce3e43f79e",
+      "size": 251,
       "required": true,
       "category": "other",
       "name": "options",
@@ -487,8 +487,8 @@
     {
       "path": "config/sodium-extra-options.json",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/config/sodium-extra-options.json",
-      "sha256": "2c3b5f31a7d8f41fad0f550b8ac3a694cfdeeae9283ecfc8abae27394bfcba6d",
-      "size": 2262,
+      "sha256": "29bfcee46d564ac76d1cfa2bb01c76256970a938ba7e556e4acd35c131dc8cba",
+      "size": 2179,
       "required": true,
       "category": "config",
       "name": "sodium extra options",
@@ -500,8 +500,8 @@
     {
       "path": "config/sodium-options.json",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/config/sodium-options.json",
-      "sha256": "f3f0966d1f4dad77c74f9d0e51e8ad4f0d407042fb24f43d2573f05e33bfd1ef",
-      "size": 784,
+      "sha256": "d3d42eddcfdf28d4b4bc4916a590ef8abc5a552a712b2f0cfca4b1ff41933d7e",
+      "size": 755,
       "required": true,
       "category": "config",
       "name": "sodium options",
@@ -513,8 +513,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/options.txt",
-      "sha256": "2188798121f386db2055d3387a7b7e5c0f8577299e4d9fcb3ad98511e9a33a03",
-      "size": 266,
+      "sha256": "4f128561a40635380adc568537984bfaacd7a496eab284e0f114ec34aabc31db",
+      "size": 251,
       "required": true,
       "category": "other",
       "name": "options",
