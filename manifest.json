@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.4.0",
+  "modpackVersion": "1.4.1",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -62,6 +62,15 @@
       "name": "botao"
     },
     {
+      "path": "config/fancymenu/assets/pokedragon/fundo.png",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/fundo.png",
+      "sha256": "353e469a21c651b31b2f20c9fbd46bd83a427fef21db1f14ed83642aac64b6ce",
+      "size": 67998,
+      "required": true,
+      "category": "config",
+      "name": "fundo"
+    },
+    {
       "path": "config/fancymenu/assets/pokedragon/logo.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/logo.png",
       "sha256": "9863e4d2fe729670cd0f3644cbcec266dce5e52db952923b5b4f3322d3a50187",
@@ -71,28 +80,10 @@
       "name": "logo"
     },
     {
-      "path": "config/fancymenu/assets/pokedragon/painel.png",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/painel.png",
-      "sha256": "d5862c233e867a4545ca177720c33be07a058e05187ff990d45b08c8b67773cd",
-      "size": 258,
-      "required": true,
-      "category": "config",
-      "name": "painel"
-    },
-    {
-      "path": "config/fancymenu/assets/pokedragon/veu.png",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/veu.png",
-      "sha256": "d2b846d845df1090377b4f2474a582f6ab1b064603fdaa7486ff1e1e98da1e76",
-      "size": 43800,
-      "required": true,
-      "category": "config",
-      "name": "veu"
-    },
-    {
       "path": "config/fancymenu/customization/pokedragon.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/customization/pokedragon.txt",
-      "sha256": "108b8d525de9b3f0d618fec5d246c42d608671a7938fe228cee91ce6783f4ab3",
-      "size": 69338,
+      "sha256": "3f3df457e2fe29969b6bebab18a9132d83ebe7047a4f7906c617f9446470b578",
+      "size": 65343,
       "required": true,
       "category": "config",
       "name": "pokedragon"
@@ -404,8 +395,16 @@
   ],
   "news": [
     {
-      "id": "v1.4.0",
-      "title": "Modpack v1.4.0",
+      "id": "modpack-pronto",
+      "title": "O modpack está pronto",
+      "date": "2026-12-08",
+      "tag": "Novidade",
+      "summary": "Cobblemon 1.21.1 com os modos Normal e Mobile. Abra o launcher, escolha o seu e clique em Jogar.",
+      "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
+    },
+    {
+      "id": "v1.4.1",
+      "title": "Modpack v1.4.1",
       "date": "2026-12-08",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 23 mods, Mobile com 23."

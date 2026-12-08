@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "modpack-pronto",
+    "title": "O modpack está pronto",
+    "date": "2026-12-08",
+    "tag": "Novidade",
+    "summary": "Cobblemon 1.21.1 com os modos Normal e Mobile. Abra o launcher, escolha o seu e clique em Jogar.",
+    "image": "news/modpack-pronto.png"
+  }
+]
