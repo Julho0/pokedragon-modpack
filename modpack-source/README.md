@@ -11,6 +11,8 @@ modpack-source/
 
 Dentro de cada pasta use `mods/`, `config/`, `shaderpacks/` etc. Um arquivo em `normal/` ou `lite/` com o mesmo caminho de um em `common/` substitui o de `common/` naquele modpack. Por exemplo, `lite/config/sodium-options.json` vale só no Lite e o Normal continua com o de `common/`.
 
+Arquivos dentro de `normal/once/` ou `lite/once/` são configurações do jogador (`options.txt`, `config/sodium-options.json`). O launcher só aplica na primeira vez ou quando o jogador troca de modpack; no `options.txt` ele troca só as chaves listadas, mantendo teclas, volume e skin do jogador.
+
 ## Mods básicos
 
 Baixe a versão **Fabric 1.21.1** de cada um e coloque em `common/mods/`:
@@ -31,6 +33,10 @@ Baixe a versão **Fabric 1.21.1** de cada um e coloque em `common/mods/`:
 | [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) | Voz por proximidade | Sim |
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | Skins em 3D | Não |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | Cabeça no chat | Não |
+| [ModernFix](https://modrinth.com/mod/modernfix) | Abre mais rápido, menos RAM | Sim |
+| [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | FPS em interfaces e entidades | Não |
+| [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) | Reduz FPS com o jogo minimizado | Não |
+| [CustomSkinLoader](https://modrinth.com/mod/customskinloader) | Skin da conta original no modo offline | Não |
 
 Os links são só para baixar. O launcher sempre busca os arquivos no seu GitHub.
 

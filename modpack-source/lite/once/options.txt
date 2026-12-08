@@ -1,0 +1,14 @@
+lang:pt_br
+renderDistance:6
+simulationDistance:5
+graphicsMode:0
+ao:false
+biomeBlendRadius:0
+entityShadows:false
+entityDistanceScaling:0.5
+particles:2
+mipmapLevels:0
+maxFps:60
+enableVsync:false
+renderClouds:"false"
+menuBackgroundBlurriness:0

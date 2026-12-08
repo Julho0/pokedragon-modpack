@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.0.0",
+  "modpackVersion": "1.1.0",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -26,6 +26,24 @@
       "name": "Cobblemon fabric 1.8.4+1.21.1"
     },
     {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/CustomSkinLoader_Universal-15.1.jar",
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "size": 222917,
+      "required": true,
+      "category": "mod",
+      "name": "CustomSkinLoader Universal 15.1"
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar",
+      "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
+      "size": 342235,
+      "required": true,
+      "category": "mod",
+      "name": "ImmediatelyFast Fabric 1.6.15+1.21.1"
+    },
+    {
       "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
       "sha256": "5edab210a283ac66ae1126adf8f43d7f30a8bdcf54ee5fafcf127ad5ddbb0a2a",
@@ -42,6 +60,15 @@
       "required": true,
       "category": "mod",
       "name": "architectury 13.0.12 fabric"
+    },
+    {
+      "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/dynamic-fps-3.11.4%2Bminecraft-1.21.0-fabric.jar",
+      "sha256": "f66b13835282603bd6f8902faa5142e1311bb6393496b04a5df7008415b2fdf8",
+      "size": 217532,
+      "required": true,
+      "category": "mod",
+      "name": "dynamic fps 3.11.4+minecraft 1.21.0 fabric"
     },
     {
       "path": "mods/entityculling-fabric-1.12.2-mc1.21.1.jar",
@@ -71,6 +98,24 @@
       "name": "fabric language kotlin 1.14.4+kotlin.2.5.0"
     },
     {
+      "path": "mods/ferritecore-7.0.3-fabric.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/ferritecore-7.0.3-fabric.jar",
+      "sha256": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
+      "size": 123450,
+      "required": true,
+      "category": "mod",
+      "name": "ferritecore 7.0.3 fabric"
+    },
+    {
+      "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+      "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
+      "size": 797454,
+      "required": true,
+      "category": "mod",
+      "name": "lithium fabric 0.15.4+mc1.21.1"
+    },
+    {
       "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar",
       "sha256": "15d7dd9b713e14d9533962267996de6fed897800ce4294af11b0c3157d725661",
@@ -78,6 +123,15 @@
       "required": true,
       "category": "mod",
       "name": "mega showdown fabric 1.4+1.8.4+1.21.1 release"
+    },
+    {
+      "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/modernfix-fabric-5.25.1%2Bmc1.21.1.jar",
+      "sha256": "3ce5a9ce75066961b7fa5382692bb1387cc3536cc984b064ab7d70b97f3c674c",
+      "size": 471258,
+      "required": true,
+      "category": "mod",
+      "name": "modernfix fabric 5.25.1+mc1.21.1"
     },
     {
       "path": "mods/owo-lib-0.12.15.4+1.21.jar",
@@ -105,15 +159,67 @@
       "required": true,
       "category": "other",
       "name": "servers"
+    },
+    {
+      "path": "config/sodium-options.json",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/once/config/sodium-options.json",
+      "sha256": "4056d1df6ceaf99ce534f5f61bf978bc2f6d62381deed617cf361e180e1f1ca4",
+      "size": 760,
+      "required": true,
+      "category": "config",
+      "name": "sodium options",
+      "profiles": [
+        "normal"
+      ],
+      "once": true
+    },
+    {
+      "path": "options.txt",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/once/options.txt",
+      "sha256": "919279e5152ff695ada0788cc26bafa162a9a20f49623c0cc2c3a0affd19d597",
+      "size": 240,
+      "required": true,
+      "category": "other",
+      "name": "options",
+      "profiles": [
+        "normal"
+      ],
+      "once": true
+    },
+    {
+      "path": "config/sodium-options.json",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/config/sodium-options.json",
+      "sha256": "d3d42eddcfdf28d4b4bc4916a590ef8abc5a552a712b2f0cfca4b1ff41933d7e",
+      "size": 755,
+      "required": true,
+      "category": "config",
+      "name": "sodium options",
+      "profiles": [
+        "lite"
+      ],
+      "once": true
+    },
+    {
+      "path": "options.txt",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/options.txt",
+      "sha256": "2f94466b5805071686e8d01af69e103dcc3a9fbebf65b328e6b810edb5795127",
+      "size": 241,
+      "required": true,
+      "category": "other",
+      "name": "options",
+      "profiles": [
+        "lite"
+      ],
+      "once": true
     }
   ],
   "news": [
     {
-      "id": "v1.0.0",
-      "title": "Modpack v1.0.0",
+      "id": "v1.1.0",
+      "title": "Modpack v1.1.0",
       "date": "2026-12-08",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 9 mods, Lite com 9."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 15 mods, Lite com 15."
     }
   ]
 }

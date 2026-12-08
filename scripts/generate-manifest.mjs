@@ -107,7 +107,13 @@ const PROFILES = ['normal', 'lite'];
 const layers = [
   { dir: 'common', profiles: PROFILES },
   ...PROFILES.map((p) => ({ dir: p, profiles: [p] }))
-].map((layer) => ({ ...layer, files: walkFiles(path.join(rootDir, layer.dir), path.join(rootDir, layer.dir)) }));
+].map((layer) => ({
+  ...layer,
+  // Arquivos em <camada>/once/ são configurações do jogador: o launcher só aplica na primeira vez ou ao trocar de modpack
+  files: walkFiles(path.join(rootDir, layer.dir), path.join(rootDir, layer.dir)).map((f) =>
+    f.rel.startsWith('once/') ? { ...f, src: f.rel, rel: f.rel.slice(5), once: true } : { ...f, src: f.rel }
+  )
+}));
 
 const overridden = new Map(); // rel -> perfis que têm versão própria
 for (const layer of layers.slice(1)) {
@@ -116,12 +122,12 @@ for (const layer of layers.slice(1)) {
 
 const files = [];
 for (const layer of layers) {
-  for (const { full, rel } of layer.files) {
+  for (const { full, rel, src, once } of layer.files) {
     const profiles = layer.dir === 'common' ? PROFILES.filter((p) => !overridden.get(rel)?.includes(p)) : layer.profiles;
     if (profiles.length === 0) continue;
 
     const { sha256, size } = sha256File(full);
-    const encodedRel = `${layer.dir}/${rel}`.split('/').map(encodeURIComponent).join('/');
+    const encodedRel = `${layer.dir}/${src}`.split('/').map(encodeURIComponent).join('/');
     let fileUrl = `${args.baseUrl}/${encodedRel}`;
     if (args.largeUrl && size >= largeThresholdBytes) {
       // shortcut: assets da Release ficam todos na raiz da tag; dois arquivos grandes com o mesmo nome e conteúdo diferente colidem
@@ -143,7 +149,8 @@ for (const layer of layers) {
       required: true,
       category: inferCategory(rel),
       name: prettify(rel),
-      ...(profiles.length < PROFILES.length ? { profiles } : {})
+      ...(profiles.length < PROFILES.length ? { profiles } : {}),
+      ...(once ? { once: true } : {})
     });
   }
 }
