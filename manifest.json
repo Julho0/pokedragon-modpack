@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.2.1",
+  "modpackVersion": "1.3.0",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -116,6 +116,15 @@
       "name": "fabric language kotlin 1.14.4+kotlin.2.5.0"
     },
     {
+      "path": "mods/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/fancymenu_fabric_3.11.1_MC_1.21.1.jar",
+      "sha256": "238d82b4b3ecd096c9304d18943360c29f6bff0a1b49c6ec140e5bde3b4b0d25",
+      "size": 38544780,
+      "required": true,
+      "category": "mod",
+      "name": "fancymenu fabric 3.11.1 MC 1.21.1"
+    },
+    {
       "path": "mods/ferritecore-7.0.3-fabric.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/ferritecore-7.0.3-fabric.jar",
       "sha256": "98c3ab1d5aab8f14b5d082d3f1a467727fd335f02d124555c94339761c4c18f2",
@@ -123,6 +132,15 @@
       "required": true,
       "category": "mod",
       "name": "ferritecore 7.0.3 fabric"
+    },
+    {
+      "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "sha256": "06e912f99d59bf81c0676f1db936150ad4443d5674f59b3c55604540ba620841",
+      "size": 786695,
+      "required": true,
+      "category": "mod",
+      "name": "konkrete fabric 1.9.9 MC 1.21"
     },
     {
       "path": "mods/krypton-0.2.8.jar",
@@ -150,6 +168,15 @@
       "required": true,
       "category": "mod",
       "name": "mega showdown fabric 1.4+1.8.4+1.21.1 release"
+    },
+    {
+      "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "sha256": "223ab859b9cc246d8d6e5cec5e734f97be3aac545de6cda7743750262428ed83",
+      "size": 188035,
+      "required": true,
+      "category": "mod",
+      "name": "melody fabric 1.0.10 MC 1.21"
     },
     {
       "path": "mods/modernfix-fabric-5.25.1+mc1.21.1.jar",
@@ -286,11 +313,11 @@
   ],
   "news": [
     {
-      "id": "v1.2.1",
-      "title": "Modpack v1.2.1",
+      "id": "v1.3.0",
+      "title": "Modpack v1.3.0",
       "date": "2026-12-08",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 20 mods, Lite com 20."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 23 mods, Lite com 23."
     }
   ]
 }

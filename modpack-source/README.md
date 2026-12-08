@@ -41,6 +41,7 @@ Baixe a versão **Fabric 1.21.1** de cada um e coloque em `common/mods/`:
 | [More Culling](https://modrinth.com/mod/moreculling) + [Cloth Config](https://modrinth.com/mod/cloth-config) | Deixa de desenhar blocos escondidos | Não |
 | [BadOptimizations](https://modrinth.com/mod/badoptimizations) | Pequenas otimizações de render | Não |
 | [Krypton](https://modrinth.com/mod/krypton) | Rede mais leve | Sim |
+| [FancyMenu](https://modrinth.com/mod/fancymenu) + [Konkrete](https://modrinth.com/mod/konkrete) + [Melody](https://modrinth.com/mod/melody) | Menus personalizados | Não |
 
 O Sodium está na 0.8.13 porque o Sodium Extra exige exatamente essa versão.
 
