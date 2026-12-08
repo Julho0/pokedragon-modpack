@@ -3,7 +3,7 @@ type = fancymenu_layout
 layout-meta {
   identifier = title_screen
   render_custom_elements_behind_vanilla = false
-  last_edited_time = 1796709626383
+  last_edited_time = 1796709701493
   is_enabled = true
   widget_identifier_revision = 2
   randommode = false
@@ -1337,72 +1337,7 @@ vanilla_button {
 
 element {
   element_type = image
-  instance_identifier = 24f88811-c925-4c2a-84c8-e0c5226b65b0-1796709626384
-  appearance_delay = no_delay
-  disappearance_delay = no_delay
-  fade_in_v2 = no_fading
-  fade_out = no_fading
-  auto_sizing = false
-  auto_sizing_base_screen_width = 1920
-  auto_sizing_base_screen_height = 1060
-  auto_sizing_base_gui_scale = 4
-  auto_sizing_base_gui_width = 480
-  auto_sizing_base_gui_height = 265
-  sticky_anchor = false
-  anchor_point = mid-centered
-  x = -89
-  y = -70
-  width = 196
-  height = 242
-  stay_on_screen = false
-  element_loading_requirement_container_identifier = c0355bf2-9c34-47d4-b513-918375edc7b6-1796709626384
-  [loading_requirement_container_meta:c0355bf2-9c34-47d4-b513-918375edc7b6-1796709626384] = [groups:][instances:]
-  enable_parallax = false
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  layer_hidden_in_editor = false
-  advanced_rotation_mode = false
-  advanced_vertical_tilt_mode = false
-  advanced_horizontal_tilt_mode = false
-  should_be_affected_by_decoration_overlays = false
-  in_editor_color = #FFC800FF
-  advanced_posx = -2147483648
-  advanced_posy = -2147483648
-  advanced_width = -2147483648
-  advanced_height = -2147483648
-  stretch_x = false
-  stretch_y = false
-  appearance_delay_seconds = 1.0
-  disappearance_delay_seconds = 1.0
-  fade_in_speed = 1.0
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  parallax_intensity_x = 0.5
-  parallax_intensity_y = 0.5
-  rotation_degrees = 0.0
-  advanced_rotation_degrees = 0.0
-  vertical_tilt_degrees = 0.0
-  advanced_vertical_tilt_degrees = 0.0
-  horizontal_tilt_degrees = 0.0
-  advanced_horizontal_tilt_degrees = 0.0
-  source = [source:local]/config/fancymenu/assets/pokedragon/rayzinho.png
-  repeat_texture = false
-  nine_slice_texture = false
-  nine_slice_texture_border_x = 5
-  nine_slice_texture_border_y = 5
-  restart_animated_on_menu_load = false
-  image_tint = #FFFFFF
-  rounding_radius_top_left = 0.0
-  rounding_radius_top_right = 0.0
-  rounding_radius_bottom_right = 0.0
-  rounding_radius_bottom_left = 0.0
-}
-
-element {
-  element_type = image
-  instance_identifier = 654f4a13-97b7-495d-bf87-9c6504ff4551-1796709626384
+  instance_identifier = ae426bb3-a720-48ce-b005-bc7284d1b51f-1796709701495
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -1420,8 +1355,8 @@ element {
   width = 160
   height = 47
   stay_on_screen = false
-  element_loading_requirement_container_identifier = a5ff04c3-6d6f-4f4b-af25-b8ffb132745e-1796709626384
-  [loading_requirement_container_meta:a5ff04c3-6d6f-4f4b-af25-b8ffb132745e-1796709626384] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 5e2027b9-0efb-4537-9c54-a9f91410c90f-1796709701494
+  [loading_requirement_container_meta:5e2027b9-0efb-4537-9c54-a9f91410c90f-1796709701494] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -1466,8 +1401,8 @@ element {
 }
 
 vanilla_button {
-  button_element_executable_block_identifier = 2a9b9d9c-0bbe-4c95-af9d-d2e05789cf62-1796709626384
-  [executable_block:2a9b9d9c-0bbe-4c95-af9d-d2e05789cf62-1796709626384][type:generic] = [executables:]
+  button_element_executable_block_identifier = 56847d68-be8d-4252-9f41-6e2df5880171-1796709701495
+  [executable_block:56847d68-be8d-4252-9f41-6e2df5880171-1796709701495][type:generic] = [executables:]
   backgroundnormal = [source:local]/config/fancymenu/assets/pokedragon/botao-principal.png
   backgroundhovered = [source:local]/config/fancymenu/assets/pokedragon/botao-principal-hover.png
   underline_label_on_hover = false
@@ -1476,8 +1411,8 @@ vanilla_button {
   nine_slice_custom_background = true
   label = §0Jogar no PokeDragon
   navigatable = true
-  widget_active_state_requirement_container_identifier = 9ea47a56-f26b-41a4-87d2-1e7e6503759c-1796709626384
-  [loading_requirement_container_meta:9ea47a56-f26b-41a4-87d2-1e7e6503759c-1796709626384] = [groups:][instances:]
+  widget_active_state_requirement_container_identifier = 941831e7-b75b-43a7-8db7-b2917f97e419-1796709701495
+  [loading_requirement_container_meta:941831e7-b75b-43a7-8db7-b2917f97e419-1796709701495] = [groups:][instances:]
   is_template = false
   template_apply_width = false
   template_apply_height = false
@@ -1508,8 +1443,8 @@ vanilla_button {
   width = 200
   height = 28
   stay_on_screen = false
-  element_loading_requirement_container_identifier = fac940aa-3a5e-4f15-8960-9305290b73cb-1796709626384
-  [loading_requirement_container_meta:fac940aa-3a5e-4f15-8960-9305290b73cb-1796709626384] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 9761df45-5a76-4f14-86e8-67cdc419c012-1796709701495
+  [loading_requirement_container_meta:9761df45-5a76-4f14-86e8-67cdc419c012-1796709701495] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -1559,8 +1494,8 @@ vanilla_button {
 }
 
 vanilla_button {
-  button_element_executable_block_identifier = 1d09da6c-55be-4666-8974-210bd0a9c4cf-1796709626385
-  [executable_block:1d09da6c-55be-4666-8974-210bd0a9c4cf-1796709626385][type:generic] = [executables:]
+  button_element_executable_block_identifier = e42bf787-9e3c-43d4-8a39-2f2b93aa2606-1796709701496
+  [executable_block:e42bf787-9e3c-43d4-8a39-2f2b93aa2606-1796709701496][type:generic] = [executables:]
   backgroundnormal = [source:local]/config/fancymenu/assets/pokedragon/botao.png
   backgroundhovered = [source:local]/config/fancymenu/assets/pokedragon/botao-hover.png
   underline_label_on_hover = false
@@ -1569,8 +1504,8 @@ vanilla_button {
   nine_slice_custom_background = true
   label = Um jogador
   navigatable = true
-  widget_active_state_requirement_container_identifier = 0891483d-8ab8-483c-9c4f-85f7fdb08d41-1796709626385
-  [loading_requirement_container_meta:0891483d-8ab8-483c-9c4f-85f7fdb08d41-1796709626385] = [groups:][instances:]
+  widget_active_state_requirement_container_identifier = 068c329b-1878-4eac-9ce7-b3107d06c407-1796709701496
+  [loading_requirement_container_meta:068c329b-1878-4eac-9ce7-b3107d06c407-1796709701496] = [groups:][instances:]
   is_template = false
   template_apply_width = false
   template_apply_height = false
@@ -1601,8 +1536,8 @@ vanilla_button {
   width = 200
   height = 22
   stay_on_screen = false
-  element_loading_requirement_container_identifier = f3108d6e-d6c7-4259-9b61-b1d8ffd58b82-1796709626385
-  [loading_requirement_container_meta:f3108d6e-d6c7-4259-9b61-b1d8ffd58b82-1796709626385] = [groups:][instances:]
+  element_loading_requirement_container_identifier = a190ec7a-4c62-457b-9f74-93578edadf8a-1796709701496
+  [loading_requirement_container_meta:a190ec7a-4c62-457b-9f74-93578edadf8a-1796709701496] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -1652,8 +1587,8 @@ vanilla_button {
 }
 
 vanilla_button {
-  button_element_executable_block_identifier = 50d8301a-16d5-4b8a-b052-2212e5ab58d7-1796709626386
-  [executable_block:50d8301a-16d5-4b8a-b052-2212e5ab58d7-1796709626386][type:generic] = [executables:]
+  button_element_executable_block_identifier = 9a5c0635-12b9-4315-b9e0-c0138049669e-1796709701497
+  [executable_block:9a5c0635-12b9-4315-b9e0-c0138049669e-1796709701497][type:generic] = [executables:]
   backgroundnormal = [source:local]/config/fancymenu/assets/pokedragon/botao.png
   backgroundhovered = [source:local]/config/fancymenu/assets/pokedragon/botao-hover.png
   underline_label_on_hover = false
@@ -1662,8 +1597,8 @@ vanilla_button {
   nine_slice_custom_background = true
   label = Opções
   navigatable = true
-  widget_active_state_requirement_container_identifier = c34ff3a1-43d0-4a5a-bcbe-d3df948e0929-1796709626386
-  [loading_requirement_container_meta:c34ff3a1-43d0-4a5a-bcbe-d3df948e0929-1796709626386] = [groups:][instances:]
+  widget_active_state_requirement_container_identifier = e1683847-1c6a-4f37-8d85-6db992d0c43a-1796709701497
+  [loading_requirement_container_meta:e1683847-1c6a-4f37-8d85-6db992d0c43a-1796709701497] = [groups:][instances:]
   is_template = false
   template_apply_width = false
   template_apply_height = false
@@ -1694,8 +1629,8 @@ vanilla_button {
   width = 200
   height = 22
   stay_on_screen = false
-  element_loading_requirement_container_identifier = 727a61cc-08b6-40ab-af57-e71f18bc18e2-1796709626386
-  [loading_requirement_container_meta:727a61cc-08b6-40ab-af57-e71f18bc18e2-1796709626386] = [groups:][instances:]
+  element_loading_requirement_container_identifier = c92f8538-c05a-4314-8950-88114ed04ad9-1796709701497
+  [loading_requirement_container_meta:c92f8538-c05a-4314-8950-88114ed04ad9-1796709701497] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -1745,8 +1680,8 @@ vanilla_button {
 }
 
 element {
-  button_element_executable_block_identifier = c341a212-8f08-4d38-bf61-9496b4a7837e-1796709626386
-  [executable_block:c341a212-8f08-4d38-bf61-9496b4a7837e-1796709626386][type:generic] = [executables:9afb8d03-cd06-4859-ae1e-b8aca2b8296b;]
+  button_element_executable_block_identifier = e64ffa9e-a28f-4552-92f4-af7b5d97c623-1796709701497
+  [executable_block:e64ffa9e-a28f-4552-92f4-af7b5d97c623-1796709701497][type:generic] = [executables:fd880362-5cb2-4a73-87fd-6d938c90169b;]
   backgroundnormal = [source:local]/config/fancymenu/assets/pokedragon/botao.png
   backgroundhovered = [source:local]/config/fancymenu/assets/pokedragon/botao-hover.png
   underline_label_on_hover = false
@@ -1755,8 +1690,8 @@ element {
   nine_slice_custom_background = true
   label = Discord
   navigatable = true
-  widget_active_state_requirement_container_identifier = a249c785-bc76-46e7-8578-4eca59bf70c1-1796709626386
-  [loading_requirement_container_meta:a249c785-bc76-46e7-8578-4eca59bf70c1-1796709626386] = [groups:][instances:]
+  widget_active_state_requirement_container_identifier = 29fcd036-f004-4ffa-8dd2-be4f0e8843b3-1796709701497
+  [loading_requirement_container_meta:29fcd036-f004-4ffa-8dd2-be4f0e8843b3-1796709701497] = [groups:][instances:]
   is_template = false
   template_apply_width = false
   template_apply_height = false
@@ -1768,7 +1703,7 @@ element {
   template_share_with = buttons
   nine_slice_slider_handle = false
   element_type = custom_button
-  instance_identifier = f63c1ff5-06e7-46b5-a5bd-3877a1389cd8-1796709626386
+  instance_identifier = 86022ee5-8a4b-4dbc-b059-92825358ad8d-1796709701498
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -1787,8 +1722,8 @@ element {
   width = 98
   height = 22
   stay_on_screen = false
-  element_loading_requirement_container_identifier = ac25c592-1680-49aa-a01e-92145e6171df-1796709626386
-  [loading_requirement_container_meta:ac25c592-1680-49aa-a01e-92145e6171df-1796709626386] = [groups:][instances:]
+  element_loading_requirement_container_identifier = d3bc4600-d755-4c5c-8536-b0990eaefee6-1796709701497
+  [loading_requirement_container_meta:d3bc4600-d755-4c5c-8536-b0990eaefee6-1796709701497] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -1832,14 +1767,14 @@ element {
   nine_slice_slider_handle_border_y = 5
   unhover_sound_volume = 1.0
   unhover_sound_channel = master
-  [executable_action_instance:9afb8d03-cd06-4859-ae1e-b8aca2b8296b][action_type:openlink] = https://discord.gg/PrynbHZVu3
+  [executable_action_instance:fd880362-5cb2-4a73-87fd-6d938c90169b][action_type:openlink] = https://discord.gg/PrynbHZVu3
   background_texture_inactive = [source:local]/config/fancymenu/assets/pokedragon/botao-desativado.png
   is_hidden = false
 }
 
 vanilla_button {
-  button_element_executable_block_identifier = 86afd1c1-6dc4-4451-a3a3-93e79d312718-1796709626387
-  [executable_block:86afd1c1-6dc4-4451-a3a3-93e79d312718-1796709626387][type:generic] = [executables:]
+  button_element_executable_block_identifier = 5b53c6d6-ab3c-47e2-8886-7ea785c6f425-1796709701499
+  [executable_block:5b53c6d6-ab3c-47e2-8886-7ea785c6f425-1796709701499][type:generic] = [executables:]
   backgroundnormal = [source:local]/config/fancymenu/assets/pokedragon/botao.png
   backgroundhovered = [source:local]/config/fancymenu/assets/pokedragon/botao-hover.png
   underline_label_on_hover = false
@@ -1848,8 +1783,8 @@ vanilla_button {
   nine_slice_custom_background = true
   label = Sair
   navigatable = true
-  widget_active_state_requirement_container_identifier = ea694e74-f62a-4bb7-9368-de0a509f0aea-1796709626387
-  [loading_requirement_container_meta:ea694e74-f62a-4bb7-9368-de0a509f0aea-1796709626387] = [groups:][instances:]
+  widget_active_state_requirement_container_identifier = 38e345bf-5f1e-4938-85fa-e3340824b1de-1796709701499
+  [loading_requirement_container_meta:38e345bf-5f1e-4938-85fa-e3340824b1de-1796709701499] = [groups:][instances:]
   is_template = false
   template_apply_width = false
   template_apply_height = false
@@ -1880,8 +1815,8 @@ vanilla_button {
   width = 98
   height = 22
   stay_on_screen = false
-  element_loading_requirement_container_identifier = 131c486e-1899-45af-8ad1-66d0844674f1-1796709626387
-  [loading_requirement_container_meta:131c486e-1899-45af-8ad1-66d0844674f1-1796709626387] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 29573fb4-3db7-49b3-8910-865337e601a0-1796709701499
+  [loading_requirement_container_meta:29573fb4-3db7-49b3-8910-865337e601a0-1796709701499] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -1932,7 +1867,7 @@ vanilla_button {
 
 element {
   element_type = image
-  instance_identifier = a89e58dc-90f9-4cab-be9d-00fec0ba943a-1796709626387
+  instance_identifier = cc5cc481-e0eb-4e59-a42a-ce206f004ddc-1796709701499
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -1950,8 +1885,8 @@ element {
   width = 184
   height = 252
   stay_on_screen = false
-  element_loading_requirement_container_identifier = 2da78422-159d-4d4c-8589-9ea2222f36bc-1796709626387
-  [loading_requirement_container_meta:2da78422-159d-4d4c-8589-9ea2222f36bc-1796709626387] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 8b961052-0855-4c39-a469-d08d808f4416-1796709701499
+  [loading_requirement_container_meta:8b961052-0855-4c39-a469-d08d808f4416-1796709701499] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
@@ -1997,7 +1932,7 @@ element {
 
 element {
   element_type = text_v2
-  instance_identifier = 7f874abe-d864-4d71-9b2c-b579f3e83f64-1796709626387
+  instance_identifier = d61f7fdf-207f-446f-b2c6-46c9f6f8da31-1796709701500
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -2015,8 +1950,8 @@ element {
   width = 300
   height = 12
   stay_on_screen = false
-  element_loading_requirement_container_identifier = a7fc3273-c750-46d4-aec8-b511cdbe5d4e-1796709626387
-  [loading_requirement_container_meta:a7fc3273-c750-46d4-aec8-b511cdbe5d4e-1796709626387] = [groups:][instances:]
+  element_loading_requirement_container_identifier = 75bb6c9e-90ce-4748-b2ab-73e0c522d9e6-1796709701499
+  [loading_requirement_container_meta:75bb6c9e-90ce-4748-b2ab-73e0c522d9e6-1796709701499] = [groups:][instances:]
   enable_parallax = false
   invert_parallax = false
   animated_offset_x = 0
