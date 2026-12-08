@@ -12,3 +12,4 @@ maxFps:60
 enableVsync:false
 renderClouds:"fast"
 menuBackgroundBlurriness:0
+guiScale:3

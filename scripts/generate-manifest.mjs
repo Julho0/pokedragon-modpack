@@ -95,6 +95,13 @@ async function latestFabricLoader(mc) {
 
 const args = parseArgs(process.argv.slice(2));
 const rootDir = path.resolve(process.cwd(), args.sourceDir);
+// Rodapé do menu do jogo (FancyMenu) com a versão: um arquivo para cada modo
+for (const [dir, nome] of [['normal', 'Normal'], ['lite', 'Mobile']]) {
+  const alvo = path.join(rootDir, dir, 'config/fancymenu/assets/pokedragon/rodape.txt');
+  fs.mkdirSync(path.dirname(alvo), { recursive: true });
+  fs.writeFileSync(alvo, `Modpack ${args.version} · Minecraft ${args.minecraft} · ${nome}`, 'utf8');
+}
+
 const loaderVersion = args.loaderVersion || (await latestFabricLoader(args.minecraft));
 console.log(`Minecraft ${args.minecraft} · Fabric Loader ${loaderVersion}`);
 

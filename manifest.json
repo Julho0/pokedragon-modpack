@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.4.1",
+  "modpackVersion": "1.4.2",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -19,8 +19,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/botao-desativado.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/botao-desativado.png",
-      "sha256": "65c044927d5fafe5476c66eca86f68051f713e2c381ac83486b3b43cd01ad81d",
-      "size": 211,
+      "sha256": "f4653f86b3171065e15ad3bbee77116e33aa0f71a61d79fd9b4238eb779a1ca8",
+      "size": 200,
       "required": true,
       "category": "config",
       "name": "botao desativado"
@@ -28,8 +28,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/botao-hover.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/botao-hover.png",
-      "sha256": "3077cb788560f13744e0f3562f19c7936aed7dac5e88ff0d33f146f263d35a01",
-      "size": 207,
+      "sha256": "24ede4216ecf192f538381202364c1fdb3b98426c6110e1d527dcaf3745615fa",
+      "size": 204,
       "required": true,
       "category": "config",
       "name": "botao hover"
@@ -37,8 +37,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/botao-principal-hover.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/botao-principal-hover.png",
-      "sha256": "8f478242c1b7d8fd617e90bb3daf650dd33d6cb0276dad57366cc9c02dd9e7f7",
-      "size": 208,
+      "sha256": "7b0f7c991c2e2d3380a4a91b26bd632a0186fbcd37ed824c853104d563fea314",
+      "size": 201,
       "required": true,
       "category": "config",
       "name": "botao principal hover"
@@ -46,8 +46,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/botao-principal.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/botao-principal.png",
-      "sha256": "718afc0427e2912a4c6d9bc1958a95a8b8f9a5c44d225e5d50d7be94bab58938",
-      "size": 211,
+      "sha256": "9d01d7b55b09aee79db294b0a04478f513ddae560a762e1f66c56ffb158e6fa5",
+      "size": 203,
       "required": true,
       "category": "config",
       "name": "botao principal"
@@ -55,8 +55,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/botao.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/botao.png",
-      "sha256": "265b4553e3973b8e5ae0f833e70d11578d8721f922335bf5150ce5736f045941",
-      "size": 212,
+      "sha256": "81578ce0bc2cd3093aff5646c1677c2cc75ca1528a90a297744a04aca9d22f46",
+      "size": 208,
       "required": true,
       "category": "config",
       "name": "botao"
@@ -64,8 +64,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/fundo.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/fundo.png",
-      "sha256": "353e469a21c651b31b2f20c9fbd46bd83a427fef21db1f14ed83642aac64b6ce",
-      "size": 67998,
+      "sha256": "2500de436211da52e6d64e07fc68355bb38c8b58ec6144608c319053d9621d55",
+      "size": 414830,
       "required": true,
       "category": "config",
       "name": "fundo"
@@ -82,8 +82,8 @@
     {
       "path": "config/fancymenu/customization/pokedragon.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/customization/pokedragon.txt",
-      "sha256": "3f3df457e2fe29969b6bebab18a9132d83ebe7047a4f7906c617f9446470b578",
-      "size": 65343,
+      "sha256": "e3ba805cab91c7560f1866374e33969efa55b6cabafbc8a35e3fc3394e75948f",
+      "size": 67330,
       "required": true,
       "category": "config",
       "name": "pokedragon"
@@ -298,8 +298,8 @@
     {
       "path": "config/fancymenu/options.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/once/config/fancymenu/options.txt",
-      "sha256": "01384dc21b2674b9da92596efdefb1da87e0edf160ce97e8e815f0e065f93acf",
-      "size": 4723,
+      "sha256": "b2bdfc22811e5752a6a9ead2c6954bdde960e8f83f625230aa6b63ab5e8ed877",
+      "size": 4722,
       "required": true,
       "category": "config",
       "name": "options",
@@ -313,6 +313,18 @@
       "required": true,
       "category": "other",
       "name": "servers"
+    },
+    {
+      "path": "config/fancymenu/assets/pokedragon/rodape.txt",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.txt",
+      "sha256": "77bc132a7fe2cdbc80189d70b8fafee7dc62125c887eaea69b54efa40a2df020",
+      "size": 43,
+      "required": true,
+      "category": "config",
+      "name": "rodape",
+      "profiles": [
+        "normal"
+      ]
     },
     {
       "path": "config/sodium-extra-options.json",
@@ -343,8 +355,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/once/options.txt",
-      "sha256": "919279e5152ff695ada0788cc26bafa162a9a20f49623c0cc2c3a0affd19d597",
-      "size": 240,
+      "sha256": "7780e3ae42bfcf4b6d87a9bde6e72e15dd7685c4fa70a90200f66bce3e43f79e",
+      "size": 251,
       "required": true,
       "category": "other",
       "name": "options",
@@ -352,6 +364,18 @@
         "normal"
       ],
       "once": true
+    },
+    {
+      "path": "config/fancymenu/assets/pokedragon/rodape.txt",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.txt",
+      "sha256": "c5f4145dc770790c1b846775901f90729ea01d00cfbf87c73f8b7956e0e2975d",
+      "size": 43,
+      "required": true,
+      "category": "config",
+      "name": "rodape",
+      "profiles": [
+        "lite"
+      ]
     },
     {
       "path": "config/sodium-extra-options.json",
@@ -382,8 +406,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/options.txt",
-      "sha256": "a394a0faf65207eb371eeaaf78dc0becd84e2cb26dbec312aef3964ae69cd99f",
-      "size": 240,
+      "sha256": "4f128561a40635380adc568537984bfaacd7a496eab284e0f114ec34aabc31db",
+      "size": 251,
       "required": true,
       "category": "other",
       "name": "options",
@@ -403,8 +427,8 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.4.1",
-      "title": "Modpack v1.4.1",
+      "id": "v1.4.2",
+      "title": "Modpack v1.4.2",
       "date": "2026-12-08",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 23 mods, Mobile com 23."

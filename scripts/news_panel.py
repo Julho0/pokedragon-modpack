@@ -61,5 +61,6 @@ for item in news:
     y += 18
 
 d.text((PAD, H - 56), 'Mais novidades no Discord', font=font('Medium', 22), fill=(0x1e, 0x4a, 0x3d))
-img.save(os.path.join(root, 'news-panel.png'))
+# 516x708 = 172x236 da GUI em escala 3: um pixel da imagem por pixel da tela
+img.resize((516, 708), Image.LANCZOS).save(os.path.join(root, 'news-panel.png'))
 print('news-panel.png gerado')
