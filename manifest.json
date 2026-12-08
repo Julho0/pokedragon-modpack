@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.1.0",
+  "modpackVersion": "1.2.0",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -16,6 +16,15 @@
     "shaderpacks"
   ],
   "files": [
+    {
+      "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
+      "sha256": "383006ac08cbe11ca778e5bc0eefbc651523e54977f4cae2de2328e1ec9137aa",
+      "size": 122050,
+      "required": true,
+      "category": "mod",
+      "name": "BadOptimizations 3.0.1 1.20.6 1.21.8"
+    },
     {
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
       "url": "https://github.com/Julho0/pokedragon-modpack/releases/download/modpack-1.0.0/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
@@ -60,6 +69,15 @@
       "required": true,
       "category": "mod",
       "name": "architectury 13.0.12 fabric"
+    },
+    {
+      "path": "mods/cloth-config-15.0.140-fabric.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cloth-config-15.0.140-fabric.jar",
+      "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
+      "size": 1157166,
+      "required": true,
+      "category": "mod",
+      "name": "cloth config 15.0.140 fabric"
     },
     {
       "path": "mods/dynamic-fps-3.11.4+minecraft-1.21.0-fabric.jar",
@@ -107,6 +125,15 @@
       "name": "ferritecore 7.0.3 fabric"
     },
     {
+      "path": "mods/krypton-0.2.8.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/krypton-0.2.8.jar",
+      "sha256": "94f195819b24e5da64effdc9da15cdd84836cc75e8ff0fd098bab6bc2f49e3fe",
+      "size": 161045,
+      "required": true,
+      "category": "mod",
+      "name": "krypton 0.2.8"
+    },
+    {
       "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
       "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
@@ -134,6 +161,15 @@
       "name": "modernfix fabric 5.25.1+mc1.21.1"
     },
     {
+      "path": "mods/moreculling-fabric-1.21.1-1.0.11.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/moreculling-fabric-1.21.1-1.0.11.jar",
+      "sha256": "a011424fffad3780b7f7480697f8c81aa513a7622d202ea95d852de3efdb06bc",
+      "size": 333742,
+      "required": true,
+      "category": "mod",
+      "name": "moreculling fabric 1.21.1 1.0.11"
+    },
+    {
       "path": "mods/owo-lib-0.12.15.4+1.21.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/owo-lib-0.12.15.4%2B1.21.jar",
       "sha256": "825180ce17bc012fb450653b14df9f32479dcdd073fc3f133bb47462f5a63cec",
@@ -143,13 +179,22 @@
       "name": "owo lib 0.12.15.4+1.21"
     },
     {
-      "path": "mods/sodium-fabric-0.8.14+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/sodium-fabric-0.8.14%2Bmc1.21.1.jar",
-      "sha256": "ff733ae431db38eb491f90ea84357b3c63f075c81ff008a42ee3aff8f1526507",
-      "size": 1578357,
+      "path": "mods/sodium-extra-fabric-0.9.5+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/sodium-extra-fabric-0.9.5%2Bmc1.21.1.jar",
+      "sha256": "ca02f490cf28be9077078f5145d39f1415d2e6ba67acc6c037ad49009d10a7b0",
+      "size": 492939,
       "required": true,
       "category": "mod",
-      "name": "sodium fabric 0.8.14+mc1.21.1"
+      "name": "sodium extra fabric 0.9.5+mc1.21.1"
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
+      "sha256": "3d43c14985a4deb19c654aad3393b454cf57e1ebcbba86c4ae6a98dfc60eca2d",
+      "size": 1574609,
+      "required": true,
+      "category": "mod",
+      "name": "sodium fabric 0.8.13+mc1.21.1"
     },
     {
       "path": "servers.dat",
@@ -215,11 +260,11 @@
   ],
   "news": [
     {
-      "id": "v1.1.0",
-      "title": "Modpack v1.1.0",
+      "id": "v1.2.0",
+      "title": "Modpack v1.2.0",
       "date": "2026-12-08",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 15 mods, Lite com 15."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 20 mods, Lite com 20."
     }
   ]
 }

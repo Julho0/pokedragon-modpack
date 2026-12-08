@@ -37,6 +37,12 @@ Baixe a versão **Fabric 1.21.1** de cada um e coloque em `common/mods/`:
 | [ImmediatelyFast](https://modrinth.com/mod/immediatelyfast) | FPS em interfaces e entidades | Não |
 | [Dynamic FPS](https://modrinth.com/mod/dynamic-fps) | Reduz FPS com o jogo minimizado | Não |
 | [CustomSkinLoader](https://modrinth.com/mod/customskinloader) | Skin da conta original no modo offline | Não |
+| [Sodium Extra](https://modrinth.com/mod/sodium-extra) | Mais opções de desempenho no menu do Sodium | Não |
+| [More Culling](https://modrinth.com/mod/moreculling) + [Cloth Config](https://modrinth.com/mod/cloth-config) | Deixa de desenhar blocos escondidos | Não |
+| [BadOptimizations](https://modrinth.com/mod/badoptimizations) | Pequenas otimizações de render | Não |
+| [Krypton](https://modrinth.com/mod/krypton) | Rede mais leve | Sim |
+
+O Sodium está na 0.8.13 porque o Sodium Extra exige exatamente essa versão.
 
 Os links são só para baixar. O launcher sempre busca os arquivos no seu GitHub.
 
