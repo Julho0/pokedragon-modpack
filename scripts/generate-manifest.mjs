@@ -182,10 +182,17 @@ const manifest = {
       title: `Modpack v${args.version}`,
       date: new Date().toISOString().slice(0, 10),
       tag: 'Atualização',
-      summary: `Cobblemon em Minecraft ${args.minecraft} com Fabric ${loaderVersion} · Normal com ${modCount('normal')} mods, Lite com ${modCount('lite')}.`
+      summary: `Cobblemon em Minecraft ${args.minecraft} com Fabric ${loaderVersion} · Normal com ${modCount('normal')} mods, Mobile com ${modCount('lite')}.`
     }
   ]
 };
+
+// Mesmas novidades em Markdown para o painel do menu do jogo (FancyMenu lê este arquivo do GitHub)
+const newsMd = ['# Novidades', ''];
+for (const n of manifest.news) {
+  newsMd.push(`**${n.tag}** · ${n.date}`, '', `## ${n.title}`, n.summary, '', '---', '');
+}
+fs.writeFileSync(path.resolve(process.cwd(), 'news.md'), newsMd.join('\n'), 'utf8');
 
 const outPath = path.resolve(process.cwd(), args.outFile);
 fs.writeFileSync(outPath, JSON.stringify(manifest, null, 2), 'utf8');
