@@ -1,0 +1,171 @@
+# Presença no Discord (Simple RPC). Gerado pelo modpack: o launcher sobrescreve este arquivo.
+[general]
+	# troque pelo ID do app "PokeDragon" do Discord Developer Portal para aparecer "Jogando PokeDragon"
+	applicationID = "762726289341677668"
+	enabled = true
+	debugging = false
+	launcherIntegration = false
+	rpcImageServer = false
+	rpcImageServerUrl = "https://rpcavatar.firstdark.dev"
+	version = 27
+
+[init]
+	enabled = true
+
+[[init.presence]]
+	type = "PLAYING"
+	description = "Abrindo o PokeDragon"
+	state = "Carregando o jogo"
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[init.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[main_menu]
+	enabled = true
+
+[[main_menu.presence]]
+	type = "PLAYING"
+	description = "No menu"
+	state = "Se preparando para a aventura"
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[main_menu.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[server_list]
+	enabled = true
+
+[[server_list.presence]]
+	type = "PLAYING"
+	description = "Escolhendo o servidor"
+	state = ""
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[server_list.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[realms_list]
+	enabled = true
+
+[[realms_list.presence]]
+	type = "PLAYING"
+	description = "No menu"
+	state = ""
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[realms_list.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[join_game]
+	enabled = true
+
+[[join_game.presence]]
+	type = "PLAYING"
+	description = "Entrando no PokeDragon"
+	state = ""
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[join_game.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[single_player]
+	enabled = true
+
+[[single_player.presence]]
+	type = "PLAYING"
+	description = "Jogando no mundo solo"
+	state = ""
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[single_player.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[multi_player]
+	enabled = true
+
+[[multi_player.presence]]
+	type = "PLAYING"
+	description = "Jogando no PokeDragon"
+	state = "{{server.players.count}} de {{server.players.max}} treinadores online"
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[multi_player.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[realms]
+	enabled = true
+
+[[realms.presence]]
+	type = "PLAYING"
+	description = "Jogando no PokeDragon"
+	state = ""
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[realms.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[paused]
+	enabled = true
+
+[[paused.presence]]
+	type = "PLAYING"
+	description = "Jogando no PokeDragon"
+	state = "{{server.players.count}} de {{server.players.max}} treinadores online"
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[paused.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[[generic.presence]]
+	type = "PLAYING"
+	description = "Jogando PokeDragon"
+	state = ""
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageText = "PokeDragon Cobblemon"
+	smallImageKey = ["{{images.player.head}}"]
+	smallImageText = "{{player.name}}"
+	streamingActivityUrl = ""
+	[[generic.presence.buttons]]
+		label = "Entrar no Discord"
+		url = "https://discord.gg/PrynbHZVu3"
+
+[dimension_overrides]
+	enabled = false
+	dimensions = []

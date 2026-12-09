@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.5.5",
+  "modpackVersion": "1.5.6",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -170,6 +170,15 @@
       "name": "options"
     },
     {
+      "path": "config/simple-rpc/simple-rpc.toml",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/simple-rpc/simple-rpc.toml",
+      "sha256": "23f884d5259f05fff6d904dddd040fba2feea74a5cfb06a63a14e4c94957b42f",
+      "size": 5499,
+      "required": true,
+      "category": "config",
+      "name": "simple rpc"
+    },
+    {
       "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
       "sha256": "5edab210a283ac66ae1126adf8f43d7f30a8bdcf54ee5fafcf127ad5ddbb0a2a",
@@ -303,6 +312,15 @@
       "required": true,
       "category": "mod",
       "name": "cobblenav fabric 2.4.4"
+    },
+    {
+      "path": "mods/CraterLib-Fabric-1.21-3.1.3.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/CraterLib-Fabric-1.21-3.1.3.jar",
+      "sha256": "b95445cfa4571b00e2935e9879a155ce00d319d5b3514f1793da7007d275f102",
+      "size": 1490673,
+      "required": true,
+      "category": "mod",
+      "name": "CraterLib Fabric 1.21 3.1.3"
     },
     {
       "path": "mods/CustomSkinLoader_Universal-15.1.jar",
@@ -541,8 +559,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "53d73f924269d096323806960f4b70effdddb8c8f54f183556dfb16f658b21ae",
-      "size": 99041,
+      "sha256": "7e1d38c922f6fd63b22d9510cda0d448a5f025d3758c83698375ab85f9899a99",
+      "size": 99261,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -573,6 +591,15 @@
       "required": true,
       "category": "mod",
       "name": "resourcefullib fabric 1.21 3.0.12"
+    },
+    {
+      "path": "mods/SimpleRPC-4.1.4.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/SimpleRPC-4.1.4.jar",
+      "sha256": "0ea2d26bb7037edeb6199af562c185bd27211ffbea5ee16b5200b50c4d361cf1",
+      "size": 716599,
+      "required": true,
+      "category": "mod",
+      "name": "SimpleRPC 4.1.4"
     },
     {
       "path": "mods/SimpleTMs-fabric-2.3.3.jar",
@@ -679,8 +706,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "eeb5370d98fc4ae426b528428a7b2a080133e9ebcef7d094c39075bad0189d88",
-      "size": 3464,
+      "sha256": "5d9fe5e0a78bfc57138896622f7270a8538f9bbc09c95db876ee6e5b9de64132",
+      "size": 3742,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -754,8 +781,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "c2351b876093522857ff9e890c200d4a0407c70db9a8b01aa829420b5f1aec1b",
-      "size": 3241,
+      "sha256": "cb639fd2c353a961d43144a1376f20364d02d0fdfd577e4fef763077144b8fdf",
+      "size": 3518,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -813,11 +840,11 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.5.5",
-      "title": "Modpack v1.5.5",
+      "id": "v1.5.6",
+      "title": "Modpack v1.5.6",
       "date": "2026-12-09",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 55 mods, Mobile com 54."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 57 mods, Mobile com 56."
     }
   ]
 }
