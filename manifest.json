@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.4.6",
+  "modpackVersion": "1.5.0",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -179,6 +179,15 @@
       "name": "accessories fabric 1.1.0 beta.54+1.21.1"
     },
     {
+      "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/appleskin-fabric-mc1.21-3.0.6.jar",
+      "sha256": "9a19cec1294b1bc708392a08e6926dcb85d7378ec5ad909a4b6fcb8bc3bfeaa2",
+      "size": 1082585,
+      "required": true,
+      "category": "mod",
+      "name": "appleskin fabric mc1.21 3.0.6"
+    },
+    {
       "path": "mods/architectury-13.0.12-fabric.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/architectury-13.0.12-fabric.jar",
       "sha256": "6caac47b3cdae0bcc6ccfbe31dbecc87dab5f43ac461a87f21c63498e8e90ca5",
@@ -186,6 +195,15 @@
       "required": true,
       "category": "mod",
       "name": "architectury 13.0.12 fabric"
+    },
+    {
+      "path": "mods/athena-fabric-1.21.1-4.0.6.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/athena-fabric-1.21.1-4.0.6.jar",
+      "sha256": "e17aad84c690ac4e46300a4180b3ae4077ffa4f526dbc82d117afbbff4ee83e4",
+      "size": 88425,
+      "required": true,
+      "category": "mod",
+      "name": "athena fabric 1.21.1 4.0.6"
     },
     {
       "path": "mods/BadOptimizations-3.0.1-1.20.6-1.21.8.jar",
@@ -197,6 +215,24 @@
       "name": "BadOptimizations 3.0.1 1.20.6 1.21.8"
     },
     {
+      "path": "mods/cardinal-components-api-6.1.3.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cardinal-components-api-6.1.3.jar",
+      "sha256": "302a8a4bc2e34cbffaf61af75ab5de47c06bfa159436665870ae61092b0f69a2",
+      "size": 229645,
+      "required": true,
+      "category": "mod",
+      "name": "cardinal components api 6.1.3"
+    },
+    {
+      "path": "mods/chipped-fabric-1.21.1-4.0.2.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/chipped-fabric-1.21.1-4.0.2.jar",
+      "sha256": "1721c94365fd8d2d3c3fdcac7efbfd7e605daa7dfb8adc4c126c5bbde2820c79",
+      "size": 15016830,
+      "required": true,
+      "category": "mod",
+      "name": "chipped fabric 1.21.1 4.0.2"
+    },
+    {
       "path": "mods/cloth-config-15.0.140-fabric.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cloth-config-15.0.140-fabric.jar",
       "sha256": "33894e95da3af59014b39d126586d5241e07ea39f8618763e30dab637405f95f",
@@ -206,6 +242,15 @@
       "name": "cloth config 15.0.140 fabric"
     },
     {
+      "path": "mods/cobblemon-battle-extras-fabric-1.13.47.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cobblemon-battle-extras-fabric-1.13.47.jar",
+      "sha256": "8c489add554a5c9c08a2bf0e19f619d0b4d5def928f1206f58fcbd6c067ef24f",
+      "size": 1520770,
+      "required": true,
+      "category": "mod",
+      "name": "cobblemon battle extras fabric 1.13.47"
+    },
+    {
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
       "url": "https://github.com/Julho0/pokedragon-modpack/releases/download/modpack-1.0.0/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
       "sha256": "77c4866b2e4c38afb488ed09b62ffd2729ce291dc793fca9c055c087f0b03978",
@@ -213,6 +258,51 @@
       "required": true,
       "category": "mod",
       "name": "Cobblemon fabric 1.8.4+1.21.1"
+    },
+    {
+      "path": "mods/cobblemonintegrations-fabric-1.21.1-1.1.8.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cobblemonintegrations-fabric-1.21.1-1.1.8.jar",
+      "sha256": "c11481b0d77f3fbe7d8b16fe94a9448ae1608c07fc5800ae2bcc1f5cd000f088",
+      "size": 385418,
+      "required": true,
+      "category": "mod",
+      "name": "cobblemonintegrations fabric 1.21.1 1.1.8"
+    },
+    {
+      "path": "mods/cobblemonpokemonbadges-fabric-0.1.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cobblemonpokemonbadges-fabric-0.1.1.jar",
+      "sha256": "a5011078a804bdff0d299fe2e0e33010c92c976408524d9b0df041030d73f941",
+      "size": 129759,
+      "required": true,
+      "category": "mod",
+      "name": "cobblemonpokemonbadges fabric 0.1.1"
+    },
+    {
+      "path": "mods/cobblemonstonestatues-fabric-1.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cobblemonstonestatues-fabric-1.1.jar",
+      "sha256": "aa6b3fab40f6c0b475b1fb3521bed410d70447aae12207577bd0c5d962683ec6",
+      "size": 170393,
+      "required": true,
+      "category": "mod",
+      "name": "cobblemonstonestatues fabric 1.1"
+    },
+    {
+      "path": "mods/cobblemon_knowlogy-fabric-1.5.0-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cobblemon_knowlogy-fabric-1.5.0-1.21.1.jar",
+      "sha256": "cfe6a9d5c528fa2fadf8a1083e07382cf13c568ffffdef8a67cd6ec775a447dc",
+      "size": 6037214,
+      "required": true,
+      "category": "mod",
+      "name": "cobblemon knowlogy fabric 1.5.0 1.21.1"
+    },
+    {
+      "path": "mods/cobblenav-fabric-2.4.4.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cobblenav-fabric-2.4.4.jar",
+      "sha256": "1d04e5e2862b4fe8f4c429092e35c6202148be7fbceaa4f239bfa66e6c2680e1",
+      "size": 1186301,
+      "required": true,
+      "category": "mod",
+      "name": "cobblenav fabric 2.4.4"
     },
     {
       "path": "mods/CustomSkinLoader_Universal-15.1.jar",
@@ -278,6 +368,15 @@
       "name": "ferritecore 7.0.3 fabric"
     },
     {
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "sha256": "2e3a8f0e3bda85a7d722720e7ce879cbd9d028d9395c6fc224d329b3c982d9b1",
+      "size": 633065,
+      "required": true,
+      "category": "mod",
+      "name": "ForgeConfigAPIPort v21.1.6 1.21.1 Fabric"
+    },
+    {
       "path": "mods/ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/ImmediatelyFast-Fabric-1.6.15%2B1.21.1.jar",
       "sha256": "9c391f0864caf9083cac98e44b1ab6235e45fbf340efda5ba75e0a21929d05d5",
@@ -285,6 +384,24 @@
       "required": true,
       "category": "mod",
       "name": "ImmediatelyFast Fabric 1.6.15+1.21.1"
+    },
+    {
+      "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/Jade-1.21.1-Fabric-15.10.6.jar",
+      "sha256": "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a",
+      "size": 740746,
+      "required": true,
+      "category": "mod",
+      "name": "Jade 1.21.1 Fabric 15.10.6"
+    },
+    {
+      "path": "mods/knowlogy-fabric-0.9.1-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/knowlogy-fabric-0.9.1-1.21.1.jar",
+      "sha256": "35737c0c002efacfcf27a98a26795200682167be993766c8fcdd7c997d43b6ca",
+      "size": 6110584,
+      "required": true,
+      "category": "mod",
+      "name": "knowlogy fabric 0.9.1 1.21.1"
     },
     {
       "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
@@ -305,6 +422,24 @@
       "name": "krypton 0.2.8"
     },
     {
+      "path": "mods/lavender-0.1.15+1.21.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/lavender-0.1.15%2B1.21.jar",
+      "sha256": "ad46db048ef9241bf00281ceaf52699c5733b00b9d36bdb7a2ab6274fe9fac4a",
+      "size": 539500,
+      "required": true,
+      "category": "mod",
+      "name": "lavender 0.1.15+1.21"
+    },
+    {
+      "path": "mods/legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/legendarymonuments-fabric-1.21.1-8.2-Keep-Fighting.jar",
+      "sha256": "6a0af09321964db6a2406631851f326d99c03dc419779e70ef3f7bd834ec6296",
+      "size": 16931202,
+      "required": true,
+      "category": "mod",
+      "name": "legendarymonuments fabric 1.21.1 8.2 Keep Fighting"
+    },
+    {
       "path": "mods/lithium-fabric-0.15.4+mc1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
       "sha256": "92329d98c57f5a22091a0adb509fdb1d60113a5602c708b799b13134bad13baa",
@@ -312,6 +447,33 @@
       "required": true,
       "category": "mod",
       "name": "lithium fabric 0.15.4+mc1.21.1"
+    },
+    {
+      "path": "mods/lithostitched-1.8.1-fabric-21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/lithostitched-1.8.1-fabric-21.1.jar",
+      "sha256": "04980f7e667032fc89c61c4c264565c1564b2808c57da52dcfe427fea1fee1d1",
+      "size": 1015426,
+      "required": true,
+      "category": "mod",
+      "name": "lithostitched 1.8.1 fabric 21.1"
+    },
+    {
+      "path": "mods/lootr-fabric-1.21.1-1.11.38.127.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/lootr-fabric-1.21.1-1.11.38.127.jar",
+      "sha256": "2b33fa73a28c14f0983459c165e8c7b491cd1d798c947b967207f66194fb531d",
+      "size": 1111591,
+      "required": true,
+      "category": "mod",
+      "name": "lootr fabric 1.21.1 1.11.38.127"
+    },
+    {
+      "path": "mods/lootrmon-fabric-1.21.1-0.0.0.3.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/lootrmon-fabric-1.21.1-0.0.0.3.jar",
+      "sha256": "b00c1164518dc57759dab617dde8ac3a1ed8c88fe7c1ba3fc0a3729091c21fe5",
+      "size": 107470,
+      "required": true,
+      "category": "mod",
+      "name": "lootrmon fabric 1.21.1 0.0.0.3"
     },
     {
       "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
@@ -341,6 +503,15 @@
       "name": "modernfix fabric 5.25.1+mc1.21.1"
     },
     {
+      "path": "mods/modmenu-11.0.5.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/modmenu-11.0.5.jar",
+      "sha256": "afa55fe4e7c48560126dbe654fa9647f141bc6ffd3ce35525b65dd65d88251b5",
+      "size": 975846,
+      "required": true,
+      "category": "mod",
+      "name": "modmenu 11.0.5"
+    },
+    {
       "path": "mods/moreculling-fabric-1.21.1-1.0.11.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/moreculling-fabric-1.21.1-1.0.11.jar",
       "sha256": "a011424fffad3780b7f7480697f8c81aa513a7622d202ea95d852de3efdb06bc",
@@ -359,6 +530,51 @@
       "name": "owo lib 0.12.15.4+1.21"
     },
     {
+      "path": "mods/placeholder-api-2.4.2+1.21.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/placeholder-api-2.4.2%2B1.21.jar",
+      "sha256": "c0187ee299527ac7a3e0b1e83601dcdc0de631e286fe41e6be1a75958ea8e443",
+      "size": 232325,
+      "required": true,
+      "category": "mod",
+      "name": "placeholder api 2.4.2+1.21"
+    },
+    {
+      "path": "mods/puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/puzzleslib-v21.1.66-mc1.21.1%2Bfabric.jar",
+      "sha256": "1a2a15f46bff3585ed2be60fb2bf46ff547187d8d5cc6c8f51fa4322802188ab",
+      "size": 1507756,
+      "required": true,
+      "category": "mod",
+      "name": "puzzleslib v21.1.66 mc1.21.1+fabric"
+    },
+    {
+      "path": "mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/rctapi-fabric-1.21.1-0.16.2-beta.jar",
+      "sha256": "02534113700d1ddfcdd1c1b00fdf42637413804773f8e67437a823150809bd15",
+      "size": 267864,
+      "required": true,
+      "category": "mod",
+      "name": "rctapi fabric 1.21.1 0.16.2 beta"
+    },
+    {
+      "path": "mods/resourcefullib-fabric-1.21-3.0.12.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/resourcefullib-fabric-1.21-3.0.12.jar",
+      "sha256": "93064c5aff85bf5e6385470f311fd1c7de172f58b02fefb1d2920db76f8cd8b5",
+      "size": 485586,
+      "required": true,
+      "category": "mod",
+      "name": "resourcefullib fabric 1.21 3.0.12"
+    },
+    {
+      "path": "mods/SimpleTMs-fabric-2.3.3.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/SimpleTMs-fabric-2.3.3.jar",
+      "sha256": "c5baa07f405433f62218fc3916360d4cda37558d01d493df7a618ac7d78d22c1",
+      "size": 821382,
+      "required": true,
+      "category": "mod",
+      "name": "SimpleTMs fabric 2.3.3"
+    },
+    {
       "path": "mods/sodium-extra-fabric-0.9.5+mc1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/sodium-extra-fabric-0.9.5%2Bmc1.21.1.jar",
       "sha256": "ca02f490cf28be9077078f5145d39f1415d2e6ba67acc6c037ad49009d10a7b0",
@@ -375,6 +591,60 @@
       "required": true,
       "category": "mod",
       "name": "sodium fabric 0.8.13+mc1.21.1"
+    },
+    {
+      "path": "mods/structurify-fabric-2.0.43+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/structurify-fabric-2.0.43%2Bmc1.21.1.jar",
+      "sha256": "54ad3c1fff74d13f13a112d5d9e27842b4d0d5925f43413b4bfa045321eb74d6",
+      "size": 539339,
+      "required": true,
+      "category": "mod",
+      "name": "structurify fabric 2.0.43+mc1.21.1"
+    },
+    {
+      "path": "mods/TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/TerraBlender-fabric-1.21.1-4.1.0.8.jar",
+      "sha256": "f87e94a7fa1227711c3f8aea9ffac7a14e0c7be212fe50ddee95d2c6ba723cac",
+      "size": 337990,
+      "required": true,
+      "category": "mod",
+      "name": "TerraBlender fabric 1.21.1 4.1.0.8"
+    },
+    {
+      "path": "mods/toms_storage_fabric-1.21-2.4.2.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/toms_storage_fabric-1.21-2.4.2.jar",
+      "sha256": "a5e806feef6f538ecaf030dd812d0f7d377188b7673697af08c671b0c500311e",
+      "size": 1971384,
+      "required": true,
+      "category": "mod",
+      "name": "toms storage fabric 1.21 2.4.2"
+    },
+    {
+      "path": "mods/travelersbackpack-fabric-1.21.1-10.1.40.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/travelersbackpack-fabric-1.21.1-10.1.40.jar",
+      "sha256": "99aa02d697ecba5aafd069ad8b3d362ec1255c0fc301722432a8c2d34638bf73",
+      "size": 1529427,
+      "required": true,
+      "category": "mod",
+      "name": "travelersbackpack fabric 1.21.1 10.1.40"
+    },
+    {
+      "path": "mods/VisualWorkbench-v21.1.2-1.21.1-Fabric.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/VisualWorkbench-v21.1.2-1.21.1-Fabric.jar",
+      "sha256": "d44dcf0d796624d8a46413c674d5a40c1e559b56d2c7982ba6df745c8f210891",
+      "size": 75226,
+      "required": true,
+      "category": "mod",
+      "name": "VisualWorkbench v21.1.2 1.21.1 Fabric"
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
+      "sha256": "6ab420b7d1326fc9851b96a8967504bd644da421ed6438ceb9a9d9c993a408b1",
+      "size": 1131265,
+      "required": true,
+      "category": "mod",
+      "name": "yet another config lib v3 3.8.2+1.21.1 fabric"
     },
     {
       "path": "servers.dat",
@@ -400,8 +670,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "5404fad1517fd36a10378c9cbda4db91b36064a3b181a4d1b2ddd5c387587916",
-      "size": 3675,
+      "sha256": "40487b4d9dc0c92e9b4287cf34ce2c1e36ce7cfe58ee4e4ebda59b4df7b7fe61",
+      "size": 3683,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -475,8 +745,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "a3e37ed5ad018c53813a263a858931e9c6a14049f5a40ce037a57aa7066d0d11",
-      "size": 3450,
+      "sha256": "8eb576722de3c3e6c33863f8352b4439f435ce108125a9a677d4bcf8365b0f34",
+      "size": 3469,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -534,11 +804,11 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.4.6",
-      "title": "Modpack v1.4.6",
-      "date": "2026-12-08",
+      "id": "v1.5.0",
+      "title": "Modpack v1.5.0",
+      "date": "2026-12-09",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 24 mods, Mobile com 23."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 54 mods, Mobile com 53."
     }
   ]
 }
