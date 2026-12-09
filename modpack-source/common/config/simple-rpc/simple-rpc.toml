@@ -1,7 +1,6 @@
 # Presença no Discord (Simple RPC). Gerado pelo modpack: o launcher sobrescreve este arquivo.
 [general]
-	# troque pelo ID do app "PokeDragon" do Discord Developer Portal para aparecer "Jogando PokeDragon"
-	applicationID = "762726289341677668"
+	applicationID = "1342603970446626861"
 	enabled = true
 	debugging = false
 	launcherIntegration = false
