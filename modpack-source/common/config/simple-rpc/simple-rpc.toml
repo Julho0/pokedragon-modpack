@@ -15,7 +15,7 @@
 	type = "PLAYING"
 	description = "Abrindo o PokeDragon"
 	state = "Carregando o jogo"
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
@@ -31,7 +31,7 @@
 	type = "PLAYING"
 	description = "No menu"
 	state = "Se preparando para a aventura"
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
@@ -47,7 +47,7 @@
 	type = "PLAYING"
 	description = "Escolhendo o servidor"
 	state = ""
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
@@ -63,7 +63,7 @@
 	type = "PLAYING"
 	description = "No menu"
 	state = ""
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
@@ -79,7 +79,7 @@
 	type = "PLAYING"
 	description = "Entrando no PokeDragon"
 	state = ""
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
@@ -95,7 +95,7 @@
 	type = "PLAYING"
 	description = "Jogando no mundo solo"
 	state = ""
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
@@ -111,7 +111,7 @@
 	type = "PLAYING"
 	description = "Jogando no PokeDragon"
 	state = "{{server.players.count}} de {{server.players.max}} treinadores online"
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
@@ -127,7 +127,7 @@
 	type = "PLAYING"
 	description = "Jogando no PokeDragon"
 	state = ""
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
@@ -143,7 +143,7 @@
 	type = "PLAYING"
 	description = "Jogando no PokeDragon"
 	state = "{{server.players.count}} de {{server.players.max}} treinadores online"
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
@@ -156,7 +156,7 @@
 	type = "PLAYING"
 	description = "Jogando PokeDragon"
 	state = ""
-	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/logo.png"]
+	largeImageKey = ["https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/discord/mascote.png"]
 	largeImageText = "PokeDragon Cobblemon"
 	smallImageKey = ["{{images.player.head}}"]
 	smallImageText = "{{player.name}}"
