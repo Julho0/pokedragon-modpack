@@ -179,7 +179,7 @@ const manifest = {
   serverHost: args.serverHost,
   serverPort: args.serverPort,
   discordUrl: 'https://discord.gg/PrynbHZVu3',
-  websiteUrl: 'https://pokedragon.centralcart.com.br/',
+  websiteUrl: 'https://loja.pokedragon.workers.dev/',
   managedDirs: ['mods', 'config', 'resourcepacks', 'shaderpacks'],
   files,
   news: [
