@@ -13,3 +13,4 @@ enableVsync:false
 renderClouds:"fast"
 menuBackgroundBlurriness:0
 guiScale:3
+resourcePacks:["vanilla","fabric","file/pokedragon-gui.zip"]
