@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.6.8",
+  "modpackVersion": "1.6.9",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -422,6 +422,15 @@
       "name": "ImmediatelyFast Fabric 1.6.15+1.21.1"
     },
     {
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
+      "size": 2791343,
+      "required": true,
+      "category": "mod",
+      "name": "iris fabric 1.8.14 beta.1+mc1.21.1"
+    },
+    {
       "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/Jade-1.21.1-Fabric-15.10.6.jar",
       "sha256": "fb834cc77804a6f509690c54b4af56305ce7a7f3171f8616310710f0af1f673a",
@@ -719,6 +728,24 @@
       "name": "servers"
     },
     {
+      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "sha256": "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206",
+      "size": 406863,
+      "required": true,
+      "category": "shaderpack",
+      "name": "MakeUp UltraFast 9.6b"
+    },
+    {
+      "path": "shaderpacks/photon_v1.4.zip",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/shaderpacks/photon_v1.4.zip",
+      "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd",
+      "size": 3857333,
+      "required": true,
+      "category": "shaderpack",
+      "name": "photon v1.4"
+    },
+    {
       "path": "config/fancymenu/assets/pokedragon/carregando.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/carregando.png",
       "sha256": "09f488a62382ca3a2f350fd90fdd405b62bc7201a44b083cdc1f18322a92f190",
@@ -733,8 +760,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "5f219bbf71ada3bd052965f2d788b61c08dc921798a1348cd05ad723e740d6f0",
-      "size": 3849,
+      "sha256": "fdc480df277477c60fa03b54cc247591693f0b449894a1216e802721682afdd5",
+      "size": 3823,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -808,8 +835,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "0db564930b80a0f8a93d12943a38c653d4f3d0ae54fe269da7598edbbf2f5ed1",
-      "size": 3626,
+      "sha256": "63128ddc4203c1d2f24c44ffd18bc49bf63e446824342584c75e4a3f1636076c",
+      "size": 3597,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -855,6 +882,15 @@
         "lite"
       ],
       "once": true
+    },
+    {
+      "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
+      "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
+      "size": 567666,
+      "required": true,
+      "category": "shaderpack",
+      "name": "ComplementaryReimagined r5.10.1"
     }
   ],
   "news": [
@@ -867,11 +903,11 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.6.8",
-      "title": "Modpack v1.6.8",
+      "id": "v1.6.9",
+      "title": "Modpack v1.6.9",
       "date": "2026-12-10",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 56 mods, Mobile com 55."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 57 mods, Mobile com 56."
     }
   ]
 }
