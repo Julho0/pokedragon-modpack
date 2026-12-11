@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.3",
+  "modpackVersion": "1.7.4",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -766,8 +766,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "db770259fa94ac720ed4633d502b5ab462815aa8cb9ef5b1bbc993a021be812e",
-      "size": 155286,
+      "sha256": "8d496fd6cb60c8fbb4767983618ccdb82fc8a7705d011f4e5be08bcdbc27b34e",
+      "size": 214941,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -949,8 +949,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "eb1fef195a654d4546b8f6685afd0d39f8e978f3e9354ced84e0d00422ec758f",
-      "size": 3618,
+      "sha256": "958918f4149aeea257d561e53eb6ed1e068b0eb694fdfc5faae9731d1c37082b",
+      "size": 3485,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1096,8 +1096,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "05d61583cadb4fd89c854cb5b1ee1e1b2339926b4e09c7006566952250bd1364",
-      "size": 3404,
+      "sha256": "c4b3a6ea1fa683d2b4d992ab20d137a89975e8c4e4466a07a44f0518025b08f8",
+      "size": 3281,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1188,8 +1188,8 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.3",
-      "title": "Modpack v1.7.3",
+      "id": "v1.7.4",
+      "title": "Modpack v1.7.4",
       "date": "2026-12-11",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 74 mods, Mobile com 71."
