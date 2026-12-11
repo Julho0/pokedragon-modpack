@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.6",
+  "modpackVersion": "1.7.7",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -19,8 +19,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-discord-hover.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-discord-hover.png",
-      "sha256": "84376d84b91601e06f30e2958eaf647f41cdc51b55128d2e50d3f0abfae229c1",
-      "size": 4581,
+      "sha256": "ca94334d599bbc5c7211701c5b4a222aa248e137b78629d6ad46121aefeee282",
+      "size": 4272,
       "required": true,
       "category": "config",
       "name": "btn discord hover"
@@ -28,8 +28,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-discord.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-discord.png",
-      "sha256": "d76e906633d0aae94fde060c3fcaccb7a16397690d7a8f0102203903a74642fa",
-      "size": 4672,
+      "sha256": "bcc4d7d6cb243869a3ef6f097132d29fe335a00639496ed666cd5fc8b4730710",
+      "size": 4349,
       "required": true,
       "category": "config",
       "name": "btn discord"
@@ -37,8 +37,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-jogar-hover.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-jogar-hover.png",
-      "sha256": "349687ee97a8d94f80977473fac76e5f1a28529509e771b9ec1b4f91f653b2b1",
-      "size": 5823,
+      "sha256": "777c36a947e80806492263aa732492fa93f87a5687e510a75feee7fe158f1728",
+      "size": 5349,
       "required": true,
       "category": "config",
       "name": "btn jogar hover"
@@ -46,8 +46,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-jogar.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-jogar.png",
-      "sha256": "2edb2d723b5cc8501d7b460dee0149531949bddc6274f73b1a2e0f65335651e8",
-      "size": 5726,
+      "sha256": "a34314c7c687450262ab26e53c8fad79a02c32398e19c2f7137325fb457298b7",
+      "size": 5270,
       "required": true,
       "category": "config",
       "name": "btn jogar"
@@ -55,8 +55,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-opcoes-hover.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-opcoes-hover.png",
-      "sha256": "8175a69668f2d71fcf90c12aeed368d7c15e1b9c4ddd44c52e103f5e8204d6b5",
-      "size": 5486,
+      "sha256": "f7fda71baf8593be70bf58f93461bf5b78af1d747f2f7f449470948aa0a4299f",
+      "size": 5034,
       "required": true,
       "category": "config",
       "name": "btn opcoes hover"
@@ -64,8 +64,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-opcoes.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-opcoes.png",
-      "sha256": "582859d146e251942b7fdf6c0a9c4f1e186dd202cedfd73193d9807937a7c4d5",
-      "size": 5466,
+      "sha256": "b8f29da05600ac32537a27313be86190feddd7c5dec500e48209aa16bb5ffdec",
+      "size": 5038,
       "required": true,
       "category": "config",
       "name": "btn opcoes"
@@ -73,8 +73,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-sair-hover.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-sair-hover.png",
-      "sha256": "fdfea0a6190552d1c3c3a9898f9afc3900b892c00e3a4950d838592814f062b8",
-      "size": 3274,
+      "sha256": "455c8e5269948903e4b3f34e14a9e2713e00811ba2554b61e300b27b89308213",
+      "size": 3134,
       "required": true,
       "category": "config",
       "name": "btn sair hover"
@@ -82,8 +82,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-sair.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-sair.png",
-      "sha256": "6482d73e820689e9adcbffb13d521c34227d45b89fdc598ca068309deb7a52a6",
-      "size": 3360,
+      "sha256": "35f21939de78009d5c7cd1cb9c19c1feee1a20d634dfdb18c4b2521834351a15",
+      "size": 3211,
       "required": true,
       "category": "config",
       "name": "btn sair"
@@ -91,8 +91,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-um-jogador-hover.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-um-jogador-hover.png",
-      "sha256": "6e9cb7e9470471ac5fee3c17c9616cb421157c8f0aa37af67cdc22b8bb065bfb",
-      "size": 4447,
+      "sha256": "58b5ffa4800317a94c543ca1df8664e36f167da0b882f805df0eeafa9714fa54",
+      "size": 4184,
       "required": true,
       "category": "config",
       "name": "btn um jogador hover"
@@ -100,8 +100,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/btn-um-jogador.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/btn-um-jogador.png",
-      "sha256": "2b93e86fe9622cfe9174055d1ad8fe52daccacc0ae276a441b459e6db3027289",
-      "size": 4548,
+      "sha256": "a021105315df2146800561e2ee5347b764294040c1b2056cdf691122c1797c4a",
+      "size": 4260,
       "required": true,
       "category": "config",
       "name": "btn um jogador"
@@ -109,8 +109,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/faixa-sair-hover.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/faixa-sair-hover.png",
-      "sha256": "7cf757ed171407cb57a61e4a4c6782f35150958b83c901730232d5bdad9ef2ab",
-      "size": 1956,
+      "sha256": "f20aaf43268fda2d54fce27fdb738a22ce77eaa02a819e85a68b77c6c3b279d1",
+      "size": 1896,
       "required": true,
       "category": "config",
       "name": "faixa sair hover"
@@ -118,8 +118,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/faixa-sair.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/faixa-sair.png",
-      "sha256": "f0e0addf0a0cd5a9858eaa99734f44db789f68885d620388b04f3fc22001038b",
-      "size": 1957,
+      "sha256": "e4610acb47df9f9bc9faee3b1bd561692852408f4aac530f04b5da6df2afd757",
+      "size": 1895,
       "required": true,
       "category": "config",
       "name": "faixa sair"
@@ -127,8 +127,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/faixa-voltar-hover.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/faixa-voltar-hover.png",
-      "sha256": "24a5645c5e3aed2742c6c767f2186ff2c27c7b4649f16b57f5fee0fa3ba7fb70",
-      "size": 1943,
+      "sha256": "1cae54caedb7c91c0e1453b05f945db3cedd8d14b3492964b7443e16dd132761",
+      "size": 1884,
       "required": true,
       "category": "config",
       "name": "faixa voltar hover"
@@ -136,8 +136,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/faixa-voltar.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/faixa-voltar.png",
-      "sha256": "08ab41a9e32a514a4740dcc78a336c948d1808aa5019098c34b365ad6e030414",
-      "size": 1934,
+      "sha256": "dfa5a7f8f65eeeb905ac5570da1f10e9dd3637b78b272de55a6b653460621236",
+      "size": 1879,
       "required": true,
       "category": "config",
       "name": "faixa voltar"
@@ -181,8 +181,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/logo-asas.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/logo-asas.png",
-      "sha256": "773781e664410d11e8e5515e2943046484d431fbbe0e6f85c0bd6625b5d3ff7f",
-      "size": 168144,
+      "sha256": "b3f411bb33684551b567b3c5dc5a8eefd66e35d9c3770ca89b31e39ea1abc71e",
+      "size": 174074,
       "required": true,
       "category": "config",
       "name": "logo asas"
@@ -199,8 +199,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/painel-menu.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/painel-menu.png",
-      "sha256": "24479e0b8db21fa04cd3e01e92d94fbbad47399c330438246016b86f17d857a6",
-      "size": 16994,
+      "sha256": "f7f434c449ff6f2503a2cdb79c8bc9c9a9ee3f50c56c31cee5ec3b5a92e0d766",
+      "size": 16612,
       "required": true,
       "category": "config",
       "name": "painel menu"
@@ -208,8 +208,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/painel-pausa.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/assets/pokedragon/painel-pausa.png",
-      "sha256": "cd665d3dbc854a800fd0e73f6f9dcaddcdc09dd9f595c24d577797f77483160e",
-      "size": 9924,
+      "sha256": "160a4371b89897b14147a5f59c301d450d805e2fd2b76953a715877a8657f456",
+      "size": 9625,
       "required": true,
       "category": "config",
       "name": "painel pausa"
@@ -766,8 +766,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "a8f4cd69823487203045713a1251ced2699393c7217a75a38e28aacdbef95fc7",
-      "size": 278022,
+      "sha256": "8599db613ec3f2cc0be5596cbc8876c4bd1a8c6758eefef6d6ffa6b429569b4b",
+      "size": 332858,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -946,8 +946,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/carregando.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/carregando.png",
-      "sha256": "4454a35673f745949f7f649808c27855be2c817b93fab968da01f92f1b55a6ae",
-      "size": 3107,
+      "sha256": "09f488a62382ca3a2f350fd90fdd405b62bc7201a44b083cdc1f18322a92f190",
+      "size": 2987,
       "required": true,
       "category": "config",
       "name": "carregando",
@@ -958,8 +958,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "5c62939f64a3a3aaacc50212ad343006d46ad23fd9844e78afdf5861ad0d6616",
-      "size": 3847,
+      "sha256": "f7dd8827feb107dad9378cd94c7a5a4d30b32df533d8807b9279a8ffc26d4ccd",
+      "size": 3364,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1105,8 +1105,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "1d46dfc392a861c72dbe524c18bf7429724924e8785066804f107600f007ecad",
-      "size": 3639,
+      "sha256": "2be21caa4739232fb0f36e81261a8aa7e079a9c565dbc20a93cf6274a86e4f84",
+      "size": 3156,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1188,6 +1188,13 @@
     }
   ],
   "news": [
+    {
+      "id": "v1.7.7",
+      "title": "Modpack v1.7.7: ranqueada",
+      "date": "2026-12-11",
+      "tag": "Atualização",
+      "summary": "Batalhas ranqueadas com /ranked: suba de Cobre a Mestre e ganhe recompensas no fim da temporada. Veja os ranks com /ranked ranks."
+    },
     {
       "id": "v1.7.6",
       "title": "Modpack v1.7.6: tokens",
