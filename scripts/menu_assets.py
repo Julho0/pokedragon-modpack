@@ -5,6 +5,7 @@ Chamado pelo generate-manifest.mjs: python3 scripts/menu_assets.py <versão do m
 Tudo é desenhado em 3x (escala 3 da GUI), um pixel da imagem por pixel da tela.
 """
 import os, sys
+import moldura
 from PIL import Image, ImageDraw, ImageFont
 
 S = 3
@@ -18,7 +19,7 @@ root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 src = os.path.join(root, 'modpack-source')
 ASSETS = 'config/fancymenu/assets/pokedragon'
 
-def icon(d, kind, x, y, c):
+def icon(d, kind, x, y, c, bg=(0, 0, 0, 0)):
     # ícones de linha num quadrado de 30 px, traço de 4 px
     w = 4
     if kind == 'play':
@@ -33,7 +34,7 @@ def icon(d, kind, x, y, c):
         for dx, dy in [(-1, -1), (1, -1), (-1, 1), (1, 1)]:
             d.line((cx + dx * 4, cy + dy * 4, cx + dx * 11, cy + dy * 11), fill=c, width=6)
         d.ellipse((cx - 10, cy - 10, cx + 10, cy + 10), fill=c)
-        d.ellipse((cx - 4, cy - 4, cx + 4, cy + 4), fill=(0, 0, 0, 0))
+        d.ellipse((cx - 4, cy - 4, cx + 4, cy + 4), fill=bg)
     elif kind == 'chat':
         d.rounded_rectangle((x + 1, y + 3, x + 29, y + 23), radius=7, outline=c, width=w)
         d.polygon([(x + 7, y + 21), (x + 15, y + 21), (x + 7, y + 30)], fill=c)
@@ -44,26 +45,16 @@ def icon(d, kind, x, y, c):
         d.line((x + 12, y + 15, x + 29, y + 15), fill=c, width=w)
         d.polygon([(x + 30, y + 15), (x + 22, y + 7), (x + 22, y + 23)], fill=c)
 
-def button(name, label, kind, w, h, primary, hover):
-    W, H = w * S, h * S
-    img = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+def button(name, label, kind, w, h, primary, hover, out=True):
+    H = h * S
+    img = moldura.botao(w, h, primary, hover)  # fundo em pixel art, igual aos botões do pack de interface
     d = ImageDraw.Draw(img)
-    r = 4 * S
-    if primary:
-        face, deep, text = (ORANGE_HI if hover else ORANGE), ORANGE_DEEP, INK
-    else:
-        face, deep, text = (GREEN_HI if hover else GREEN) + (235,), GREEN_DEEP + (235,), CREAM
-    # base mais escura 4 px abaixo dá a profundidade de botão de jogo
-    d.rounded_rectangle((0, 4, W - 1, H - 1), radius=r, fill=deep)
-    d.rounded_rectangle((0, 0, W - 1, H - 5), radius=r, fill=face)
-    if primary:
-        d.line((r, 2, W - r, 2), fill=(255, 220, 190, 150), width=2)
-    else:
-        d.rounded_rectangle((0, 0, W - 1, H - 5), radius=r, outline=(ORANGE if hover else CREAM + (40,)), width=3 if hover else 2)
+    text = INK if primary else CREAM
     f = font('Bold' if primary else 'Medium', 30 if primary else 27)
-    cy = (H - 4) // 2
-    icon(d, kind, 26, cy - 15, (INK if primary else (ORANGE if hover else CREAM + (200,))))
-    d.text((74, cy), label, font=f, fill=text, anchor='lm')
+    cy = H // 2
+    icon(d, kind, 36, cy - 15, (INK if primary else (ORANGE_HI if hover else CREAM + (220,))), img.getpixel((34, cy)))
+    d.text((84, cy), label, font=f, fill=text, anchor='lm')
+    if not out: return img
     img.save(os.path.join(src, 'common', ASSETS, f'btn-{name}{"-hover" if hover else ""}.png'))
 
 BUTTONS = [('jogar', 'Jogar no PokeDragon', 'play', 32, True),
@@ -83,6 +74,19 @@ def footer(version, mc):
         old = os.path.join(out, 'rodape.txt')
         if os.path.exists(old): os.remove(old)
 
+def paineis():
+    pasta = os.path.join(src, 'common', ASSETS)
+    # menu de entrada (pokedragon.txt): painel atrás da logo e dos botões
+    moldura.moldura(236, 222, 'menu').save(os.path.join(pasta, 'painel-menu.png'))
+    # menu de pausa (pausa.txt): pergaminho no meio e as duas faixas grandes (Voltar ao jogo e Desconectar)
+    moldura.moldura(248, 124, 'pausa').save(os.path.join(pasta, 'painel-pausa.png'))
+    for nome, prim in (('faixa-voltar', True), ('faixa-sair', False)):
+        moldura.botao(240, 28, prim).save(os.path.join(pasta, f'{nome}.png'))
+        moldura.botao(240, 28, prim, hover=True).save(os.path.join(pasta, f'{nome}-hover.png'))
+    logo = Image.open(os.path.join(root, 'discord', 'logo.png')).convert('RGBA')
+    logo = logo.crop(logo.getbbox())
+    logo.resize((528, round(logo.height * 528 / logo.width)), Image.LANCZOS).save(os.path.join(pasta, 'logo-asas.png'))
+
 def loading():
     # texto da tela de carregamento (Drippy), só no Normal: no Mobile o Drippy não entra para abrir mais rápido
     img = Image.new('RGBA', (240 * S, 12 * S), (0, 0, 0, 0))
@@ -96,6 +100,7 @@ if __name__ == '__main__':
     for name, label, kind, h, primary in BUTTONS:
         for hover in (False, True):
             button(name, label, kind, 200, h, primary, hover)
+    paineis()
     footer(version, mc)
     loading()
     assert os.path.exists(os.path.join(src, 'lite', ASSETS, 'rodape.png'))

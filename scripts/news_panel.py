@@ -7,8 +7,9 @@ Precisa de Pillow e da fonte Poppins instalada.
 """
 import json, os, re, textwrap
 from PIL import Image, ImageDraw, ImageFont
+import moldura
 
-W, H, PAD = 640, 821, 32
+W, H, PAD = 640, 821, 48  # PAD maior: o texto fica por dentro da moldura
 CREAM, INK, MUTED, LINE = (0xef, 0xe8, 0xdc), (0x18, 0x24, 0x1f), (0x4b, 0x5a, 0x53), (0xd6, 0xcd, 0xbd)
 ORANGE, YELLOW, SAGE = (0xd8, 0x62, 0x14), (0xf2, 0xcf, 0x5b), (0x7f, 0xa8, 0x6e)
 FONTS = '/usr/share/fonts/truetype/google-fonts/'
@@ -20,16 +21,15 @@ news = json.load(open(os.path.join(root, 'manifest.json'), encoding='utf8'))['ne
 
 img = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 d = ImageDraw.Draw(img)
-d.rounded_rectangle((0, 0, W - 1, H - 1), radius=28, fill=CREAM + (244,))
-d.text((PAD, 28), 'Novidades', font=font('Bold', 40), fill=INK)
-d.line((PAD, 96, W - PAD, 96), fill=LINE, width=2)
+d.text((PAD, 40), 'Novidades', font=font('Bold', 40), fill=INK)
+d.line((PAD, 104, W - PAD, 104), fill=LINE, width=2)
 
 def spot(x, y):
     d.ellipse((x, y, x + 20, y + 22), fill=YELLOW)
     d.ellipse((x + 5, y + 5, x + 15, y + 17), fill=SAGE)
 
-y = 116
-footer = H - 70
+y = 124
+footer = H - 84
 for item in news:
     pic = None
     if item.get('image'):
@@ -60,7 +60,9 @@ for item in news:
     d.line((PAD, y, W - PAD, y), fill=LINE, width=2)
     y += 18
 
-d.text((PAD, H - 56), 'Mais novidades no Discord', font=font('Medium', 22), fill=(0x1e, 0x4a, 0x3d))
+d.text((PAD, H - 74), 'Mais novidades no Discord', font=font('Medium', 22), fill=(0x1e, 0x4a, 0x3d))
 # 552x708 = 184x236 da GUI em escala 3: um pixel da imagem por pixel da tela
-img.resize((552, 708), Image.LANCZOS).save(os.path.join(root, 'news-panel.png'))
+painel = moldura.moldura(184, 236, 'novidades')  # mesma moldura em pixel art do menu
+painel.alpha_composite(img.resize((552, 708), Image.LANCZOS))
+painel.save(os.path.join(root, 'news-panel.png'))
 print('news-panel.png gerado')

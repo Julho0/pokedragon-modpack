@@ -2,7 +2,7 @@ type = fancymenu_layout
 
 layout-meta {
   identifier = title_screen
-  render_custom_elements_behind_vanilla = false
+  render_custom_elements_behind_vanilla = true
   last_edited_time = 1796710056187
   is_enabled = true
   widget_identifier_revision = 2
@@ -1337,6 +1337,71 @@ vanilla_button {
 
 element {
   element_type = image
+  instance_identifier = 6cb8af08-3771-43a8-821a-9a0217ed398e-1796900000000
+  appearance_delay = no_delay
+  disappearance_delay = no_delay
+  fade_in_v2 = no_fading
+  fade_out = no_fading
+  auto_sizing = false
+  auto_sizing_base_screen_width = 1920
+  auto_sizing_base_screen_height = 1060
+  auto_sizing_base_gui_scale = 4
+  auto_sizing_base_gui_width = 480
+  auto_sizing_base_gui_height = 265
+  sticky_anchor = false
+  anchor_point = mid-centered
+  x = -318
+  y = -88
+  width = 236
+  height = 222
+  stay_on_screen = false
+  element_loading_requirement_container_identifier = 0c875996-ac41-4b00-be09-67a0b70267e0-1796900000000
+  [loading_requirement_container_meta:0c875996-ac41-4b00-be09-67a0b70267e0-1796900000000] = [groups:][instances:]
+  enable_parallax = false
+  invert_parallax = false
+  animated_offset_x = 0
+  animated_offset_y = 0
+  load_once_per_session = false
+  layer_hidden_in_editor = false
+  advanced_rotation_mode = false
+  advanced_vertical_tilt_mode = false
+  advanced_horizontal_tilt_mode = false
+  should_be_affected_by_decoration_overlays = false
+  in_editor_color = #FFC800FF
+  advanced_posx = -2147483648
+  advanced_posy = -2147483648
+  advanced_width = -2147483648
+  advanced_height = -2147483648
+  stretch_x = false
+  stretch_y = false
+  appearance_delay_seconds = 1.0
+  disappearance_delay_seconds = 1.0
+  fade_in_speed = 1.0
+  fade_out_speed = 1.0
+  base_opacity = 1.0
+  parallax_intensity_x = 0.5
+  parallax_intensity_y = 0.5
+  rotation_degrees = 0.0
+  advanced_rotation_degrees = 0.0
+  vertical_tilt_degrees = 0.0
+  advanced_vertical_tilt_degrees = 0.0
+  horizontal_tilt_degrees = 0.0
+  advanced_horizontal_tilt_degrees = 0.0
+  source = [source:local]/config/fancymenu/assets/pokedragon/painel-menu.png
+  repeat_texture = false
+  nine_slice_texture = false
+  nine_slice_texture_border_x = 5
+  nine_slice_texture_border_y = 5
+  restart_animated_on_menu_load = false
+  image_tint = #FFFFFF
+  rounding_radius_top_left = 0.0
+  rounding_radius_top_right = 0.0
+  rounding_radius_bottom_right = 0.0
+  rounding_radius_bottom_left = 0.0
+}
+
+element {
+  element_type = image
   instance_identifier = 94736436-f982-499c-beeb-42525358d812-1796710056188
   appearance_delay = no_delay
   disappearance_delay = no_delay
@@ -1350,10 +1415,10 @@ element {
   auto_sizing_base_gui_height = 265
   sticky_anchor = false
   anchor_point = mid-centered
-  x = -300
-  y = -118
-  width = 160
-  height = 47
+  x = -288
+  y = -140
+  width = 176
+  height = 82
   stay_on_screen = false
   element_loading_requirement_container_identifier = 5ce06279-55f9-4152-a5de-606e3f88bcc3-1796710056188
   [loading_requirement_container_meta:5ce06279-55f9-4152-a5de-606e3f88bcc3-1796710056188] = [groups:][instances:]
@@ -1387,7 +1452,7 @@ element {
   advanced_vertical_tilt_degrees = 0.0
   horizontal_tilt_degrees = 0.0
   advanced_horizontal_tilt_degrees = 0.0
-  source = [source:local]/config/fancymenu/assets/pokedragon/logo.png
+  source = [source:local]/config/fancymenu/assets/pokedragon/logo-asas.png
   repeat_texture = false
   nine_slice_texture = false
   nine_slice_texture_border_x = 5
@@ -1532,7 +1597,7 @@ vanilla_button {
   anchor_point = mid-centered
   anchor_point_element = 4224e81d-e6a3-4a21-9bbd-79c77ce9e4c41753588995140
   x = -300
-  y = -10
+  y = -12
   width = 200
   height = 26
   stay_on_screen = false
@@ -1718,7 +1783,7 @@ element {
   anchor_point = mid-centered
   anchor_point_element = 4224e81d-e6a3-4a21-9bbd-79c77ce9e4c41753588995140
   x = -300
-  y = 60
+  y = 56
   width = 200
   height = 26
   stay_on_screen = false
@@ -1811,7 +1876,7 @@ vanilla_button {
   anchor_point = mid-centered
   anchor_point_element = 4224e81d-e6a3-4a21-9bbd-79c77ce9e4c41753588995140
   x = -300
-  y = 92
+  y = 90
   width = 200
   height = 26
   stay_on_screen = false
