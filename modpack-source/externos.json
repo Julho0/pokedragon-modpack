@@ -5,5 +5,25 @@
     "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
     "size": 567666,
     "_obs": "Complementary: a licen\u00e7a s\u00f3 permite baixar pelo Modrinth"
+  },
+  {
+    "path": "mods/reactivemusic-fabric-1.3.5+1.21.1.jar",
+    "url": "https://cdn.modrinth.com/data/Bqnfeesx/versions/CdeSdetl/reactivemusic-fabric-1.3.5%2B1.21.1.jar",
+    "sha256": "beb9de3cd82d1ddebbba9baae65456f48c6f3be34712e946d782364b1bf6fdc0",
+    "size": 294710534,
+    "profiles": [
+      "normal"
+    ],
+    "_obs": "295 MB: baixa direto do Modrinth, s\u00f3 no Normal"
+  },
+  {
+    "path": "resourcepacks/jor'sCobbelemonMuiscPack2.1.zip",
+    "url": "https://cdn.modrinth.com/data/8Ly9MKJa/versions/JgH8a30Q/jor%27sCobbelemonMuiscPack2.1.zip",
+    "sha256": "34305efab71dd2b5ff421fe4d903dd5f5d21a60a11016d93305a85925f21023b",
+    "size": 341632899,
+    "profiles": [
+      "normal"
+    ],
+    "_obs": "342 MB: m\u00fasicas do Reactive Music, s\u00f3 no Normal"
   }
 ]

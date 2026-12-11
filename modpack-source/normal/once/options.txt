@@ -13,4 +13,4 @@ enableVsync:true
 renderClouds:"true"
 menuBackgroundBlurriness:5
 guiScale:3
-resourcePacks:["vanilla","fabric","file/pokedragon-gui.zip"]
+resourcePacks:["vanilla", "fabric", "file/Cobblemon Classic Grass Pack v2.1 MC1.21.1.zip", "file/Cobblemon 3D Poké Rods 1.0.zip", "file/Canon PC Wallpapers.zip", "file/TB Textures Cobblemon-fabric-1.5.zip", "file/Redone Shinies V2 1.0.zip", "file/Cobblemotion v1.6.zip", "file/jor'sCobbelemonMuiscPack2.1.zip", "file/pokedragon-gui.zip"]

@@ -164,7 +164,7 @@ for (const layer of layers) {
 const externosPath = path.join(rootDir, 'externos.json');
 if (fs.existsSync(externosPath)) {
   for (const e of JSON.parse(fs.readFileSync(externosPath, 'utf8'))) {
-    files.push({ path: e.path, url: e.url, sha256: e.sha256, size: e.size, required: true, category: inferCategory(e.path), name: prettify(e.path) });
+    files.push({ path: e.path, url: e.url, sha256: e.sha256, size: e.size, required: true, category: inferCategory(e.path), name: prettify(e.path), ...(e.profiles ? { profiles: e.profiles } : {}) });
   }
 }
 

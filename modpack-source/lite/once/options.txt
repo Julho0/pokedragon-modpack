@@ -13,4 +13,4 @@ enableVsync:false
 renderClouds:"fast"
 menuBackgroundBlurriness:0
 guiScale:3
-resourcePacks:["vanilla","fabric","file/pokedragon-gui.zip"]
+resourcePacks:["vanilla","fabric","file/TB Textures Cobblemon-fabric-1.5.zip", "file/pokedragon-gui.zip"]
