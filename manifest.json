@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.11",
+  "modpackVersion": "1.7.12",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -775,8 +775,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "a8e0e8cabf5000a3fcde1f842f1f6e547ef92f44887c98ff16b2595ea1e3566d",
-      "size": 361631,
+      "sha256": "ed70ad7ef9cc5f7f01bce0d58fffee38416b4b0e20c3f25273e92b6f342708d5",
+      "size": 366254,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -967,8 +967,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "ead62de824ef8c85b406f4fc751e257027814d1ba57d234ba12b441e4478d166",
-      "size": 3345,
+      "sha256": "d552dccad2e39ff395b82f5f8b3c96d18c290db218b9c8958d93767e22d1c6ee",
+      "size": 3419,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1114,8 +1114,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "2879299fad2a499df8cafe92df7871319b121338f43b8a039d2cfe8b7219711c",
-      "size": 3141,
+      "sha256": "a86ae53449b11080a0621cbf7148dc4ba178a05bf65cab19fa5a5aec51882612",
+      "size": 3199,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1197,6 +1197,13 @@
     }
   ],
   "news": [
+    {
+      "id": "v1.7.12",
+      "title": "Modpack v1.7.12: banner de raid",
+      "date": "2026-12-12",
+      "tag": "Atualização",
+      "summary": "Banner RAID quando as raids renovam, surtos traduzidos e /panorama funcionando com shader."
+    },
     {
       "id": "v1.7.11",
       "title": "Modpack v1.7.11: banners e saldo",
