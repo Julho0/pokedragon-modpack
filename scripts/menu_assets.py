@@ -45,9 +45,25 @@ def icon(d, kind, x, y, c, bg=(0, 0, 0, 0)):
         d.line((x + 12, y + 15, x + 29, y + 15), fill=c, width=w)
         d.polygon([(x + 30, y + 15), (x + 22, y + 7), (x + 22, y + 23)], fill=c)
 
+def botao(w, h, primary, hover):
+    """Botão limpo igual aos do jogo e dos menus do servidor: contorno escuro arredondado, luz em cima e sombra
+    embaixo; desenhado em pixel da GUI e ampliado 3x."""
+    if primary: cor = ORANGE_HI if hover else ORANGE
+    else: cor = GREEN_HI if hover else GREEN
+    clarear = lambda c, f: tuple(max(0, min(255, round(v * f if f < 1 else v + (255 - v) * (f - 1)))) for v in c)
+    img = Image.new('RGBA', (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((0, 0, w - 1, h - 1), 3, fill=GREEN_DEEP)
+    d.rounded_rectangle((1, 1, w - 2, h - 2), 2, fill=clarear(cor, 0.72))  # sombra embaixo
+    d.rounded_rectangle((1, 1, w - 2, h - 4), 2, fill=cor)
+    d.line((3, 1, w - 4, 1), fill=clarear(cor, 1.35))
+    if hover and not primary:  # passando o mouse: borda laranja, como a seleção da hotbar
+        d.rounded_rectangle((0, 0, w - 1, h - 1), 3, outline=ORANGE)
+    return img.resize((w * S, h * S), Image.NEAREST)
+
 def button(name, label, kind, w, h, primary, hover, out=True):
     H = h * S
-    img = moldura.botao(w, h, primary, hover)  # fundo em pixel art, igual aos botões do pack de interface
+    img = botao(w, h, primary, hover)
     d = ImageDraw.Draw(img)
     text = INK if primary else CREAM
     f = font('Bold' if primary else 'Medium', 30 if primary else 27)
@@ -81,8 +97,8 @@ def paineis():
     # menu de pausa (pausa.txt): pergaminho no meio e as duas faixas grandes (Voltar ao jogo e Desconectar)
     moldura.moldura(248, 124, 'pausa').save(os.path.join(pasta, 'painel-pausa.png'))
     for nome, prim in (('faixa-voltar', True), ('faixa-sair', False)):
-        moldura.botao(240, 28, prim).save(os.path.join(pasta, f'{nome}.png'))
-        moldura.botao(240, 28, prim, hover=True).save(os.path.join(pasta, f'{nome}-hover.png'))
+        botao(240, 28, prim, False).save(os.path.join(pasta, f'{nome}.png'))
+        botao(240, 28, prim, True).save(os.path.join(pasta, f'{nome}-hover.png'))
     logo = Image.open(os.path.join(root, 'discord', 'logo.png')).convert('RGBA')
     logo = logo.crop(logo.getbbox())
     logo.resize((528, round(logo.height * 528 / logo.width)), Image.LANCZOS).save(os.path.join(pasta, 'logo-asas.png'))

@@ -1,0 +1,8 @@
+type = panorama
+
+panorama-meta {
+  name = spawn
+  speed = 0.6
+  fov = 85.0
+  angle = 8.0
+}
