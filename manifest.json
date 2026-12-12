@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.13",
+  "modpackVersion": "1.7.14",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -235,8 +235,8 @@
     {
       "path": "config/fancymenu/customization/pokedragon.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/customization/pokedragon.txt",
-      "sha256": "4bab1bbfa3e2b3b1998edb8cbd2d555e1655815ea5c96ca28dccf8dad5139933",
-      "size": 71690,
+      "sha256": "ad7e054d41a406169eeeb0c3cce46740eee92f2bbaf408ae7d632b5607850f48",
+      "size": 71775,
       "required": true,
       "category": "config",
       "name": "pokedragon"
@@ -838,8 +838,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "b0767de82ee16136bca583b4bfb8e1b4719566ada6a2f97c9a0bfc946bec8d60",
-      "size": 368644,
+      "sha256": "dff4c51adb39f1d454e6445a2bdca23f0023f52140d2aadea55bdd4a80167036",
+      "size": 7692610,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -1030,8 +1030,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "ac7c7fdf13016fe7669589010100d2b6bc71ccf1067361837f2fc967f22a1caa",
-      "size": 3631,
+      "sha256": "f0114d6cf200565751eaf1df193a138ccbc5bab9a1e81c4673e9604daaf9aa09",
+      "size": 3487,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1177,8 +1177,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "1d9fc1e483f860d7864e022ab3aa3a9713d7122d0ac24a28de186348f2aa362b",
-      "size": 3418,
+      "sha256": "b2ad5fd6959a85731e9c81cad7e116e01f0bdb127941f4d5dbc70cc0fe89c007",
+      "size": 3304,
       "required": true,
       "category": "config",
       "name": "rodape",
