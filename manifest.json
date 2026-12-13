@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.21",
+  "modpackVersion": "1.7.22",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -838,8 +838,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "61534efa525b209afb1eb9176eadebc7d001dc364d4fd91ef8301c42a999aa84",
-      "size": 7749063,
+      "sha256": "145677444d9596cd5a74d245b921138e7a08170f45bf6599f24182f63c22f5e4",
+      "size": 7801319,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -1030,8 +1030,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "bf40bc297ff60c070cdb67d1c2d3eae798b13236d835f0f53bffa072d80c1ee2",
-      "size": 3406,
+      "sha256": "2341745ec1ca941a0444940040ed4ee0eff49c2d7eac23a56f1c147f67cd707d",
+      "size": 3431,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1177,8 +1177,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "f94cdd2402c3b75c5c56c0e1a0dab2485f59da90e536db2b4b70ea67709a2f48",
-      "size": 3183,
+      "sha256": "08410276726ec6ae7b743680730589c0701493851c7ab78730d5a2bc3c1e2244",
+      "size": 3219,
       "required": true,
       "category": "config",
       "name": "rodape",
