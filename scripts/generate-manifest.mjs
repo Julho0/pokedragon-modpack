@@ -21,8 +21,8 @@ function parseArgs(argv) {
     largeMb: 0,
     version: '1.0.0',
     loaderVersion: '',
-    serverHost: 'enx-cirion-20.enx.host',
-    serverPort: 10084,
+    serverHost: 'pokedragon.minesrv.net',
+    serverPort: 25565,
     ramMb: 6144
   };
 

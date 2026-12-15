@@ -1,12 +1,12 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.24",
+  "modpackVersion": "1.7.25",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
   "recommendedRamMb": 6144,
-  "serverHost": "enx-cirion-20.enx.host",
-  "serverPort": 10084,
+  "serverHost": "pokedragon.minesrv.net",
+  "serverPort": 25565,
   "discordUrl": "https://discord.gg/PrynbHZVu3",
   "websiteUrl": "https://loja.pokedragon.workers.dev/",
   "managedDirs": [
@@ -991,8 +991,8 @@
     {
       "path": "servers.dat",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/servers.dat",
-      "sha256": "ba7d87d8ed16f8fe08d3bd0cdce93e601218b154dc57193e1408297f6dc11910",
-      "size": 49480,
+      "sha256": "80453c01e71f71536bd2f72631c428732583a4bb933f7069a4907d15e374df68",
+      "size": 16827,
       "required": true,
       "category": "other",
       "name": "servers"
@@ -1030,8 +1030,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "796b6731ce1f6cb31be601fdef839f54191a4167353190acad404b2a6a99101f",
-      "size": 3542,
+      "sha256": "7fe10d3a320c1e94e89d2657fa7e7aecd2d16cd6c0cf6a76efcf1089b5b5cb43",
+      "size": 3608,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1177,8 +1177,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "ed392430250f6aca9e296ad4f9166f92dce9bf7b5ba7666a059266a5ef9b47aa",
-      "size": 3340,
+      "sha256": "cf29b771b4e3939839e6560a359e76115b03a03ae0431f80c133ce661d5f6f20",
+      "size": 3388,
       "required": true,
       "category": "config",
       "name": "rodape",
