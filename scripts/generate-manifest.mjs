@@ -22,7 +22,7 @@ function parseArgs(argv) {
     version: '1.0.0',
     loaderVersion: '',
     serverHost: 'pokedragon.minesrv.net',
-    serverPort: 25565,
+    serverPort: 25577, // porta real: o app mobile não consulta o SRV do domínio
     ramMb: 6144
   };
 

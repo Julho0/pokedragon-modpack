@@ -6,7 +6,7 @@
   "loaderVersion": "0.20.1",
   "recommendedRamMb": 6144,
   "serverHost": "pokedragon.minesrv.net",
-  "serverPort": 25565,
+  "serverPort": 25577,
   "discordUrl": "https://discord.gg/PrynbHZVu3",
   "websiteUrl": "https://loja.pokedragon.workers.dev/",
   "managedDirs": [
