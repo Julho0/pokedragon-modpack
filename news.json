@@ -1,11 +1,11 @@
 [
   {
-    "id": "equipamentos-vip",
-    "title": "Equipamentos VIP e professor de ataques",
+    "id": "kits-e-armaduras",
+    "title": "Kits novos e armaduras VIP",
     "date": "2026-12-16",
     "tag": "Novidade",
-    "summary": "Escudeiro, Ninja e Mítico têm equipamento 3D exclusivo no /kits. Na warp loja, aprenda ataques e compre TMs.",
-    "image": "news/equipamentos-vip.png"
+    "summary": "Herói, Mago e Dragão ganharam armadura 3D, e todos os kits mudaram. Agora dá para vender suas cartas em /warp sts.",
+    "image": "news/kits-e-armaduras.png"
   },
   {
     "id": "cartas",
