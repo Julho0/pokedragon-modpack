@@ -1,5 +1,13 @@
 [
   {
+    "id": "caixas-gts-ev",
+    "title": "Caixas novas, GTS e treino de EV",
+    "date": "2026-12-16",
+    "tag": "Novidade",
+    "summary": "Abra as caixas Raid e Pódio, negocie Pokémon na nova /gts e treine EVs em /warps. Baixe o launcher 2.0.2 no site.",
+    "image": "news/caixas-novas.png"
+  },
+  {
     "id": "modpack-pronto",
     "title": "O modpack está pronto",
     "date": "2026-12-08",

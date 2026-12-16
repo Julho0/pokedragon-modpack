@@ -12,9 +12,9 @@ import moldura
 W, H, PAD = 640, 821, 48  # PAD maior: o texto fica por dentro da moldura
 CREAM, INK, MUTED, LINE = (0xef, 0xe8, 0xdc), (0x18, 0x24, 0x1f), (0x4b, 0x5a, 0x53), (0xd6, 0xcd, 0xbd)
 ORANGE, YELLOW, SAGE = (0xd8, 0x62, 0x14), (0xf2, 0xcf, 0x5b), (0x7f, 0xa8, 0x6e)
-FONTS = '/usr/share/fonts/truetype/google-fonts/'
+FONTS = os.environ.get('POPPINS_DIR', '/usr/share/fonts/truetype/google-fonts').rstrip('/') + '/'
 def font(weight, size): return ImageFont.truetype(f'{FONTS}Poppins-{weight}.ttf', size)
-MONO = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', 18)
+MONO = ImageFont.truetype('C:/Windows/Fonts/consola.ttf' if os.name == 'nt' else '/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', 18)
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 news = json.load(open(os.path.join(root, 'manifest.json'), encoding='utf8'))['news']
@@ -41,7 +41,7 @@ for item in news:
     summary = textwrap.wrap(item['summary'], 46)[:3]
     need = (pic.height + 16 if pic else 0) + 70 + 26 * len(summary) + 28
     if y + need > footer:
-        break
+        continue
     if pic:
         mask = Image.new('L', pic.size, 0)
         ImageDraw.Draw(mask).rounded_rectangle((0, 0, pic.width - 1, pic.height - 1), radius=16, fill=255)

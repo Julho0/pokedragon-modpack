@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.29",
+  "modpackVersion": "1.7.30",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -1030,8 +1030,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "efd078b663f224220f9bf828b3e13945bbd9a0a52539286924365ea497aa370b",
-      "size": 3693,
+      "sha256": "94f8b96ec81ad336f2ac41637d9af3cd2388633e86a8d1be7bb36a5c3376a427",
+      "size": 3867,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1226,8 +1226,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "ea561637ecd7274d50986fc7541a80c3c0abaeaf7f3fb17fa5890e0c794c5815",
-      "size": 3466,
+      "sha256": "49f000139034cbaf130b8ecbb10babd9f4f6fd064a89ca195d526303b2253ea6",
+      "size": 3663,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1334,6 +1334,14 @@
   ],
   "news": [
     {
+      "id": "caixas-gts-ev",
+      "title": "Caixas novas, GTS e treino de EV",
+      "date": "2026-12-16",
+      "tag": "Novidade",
+      "summary": "Abra as caixas Raid e Pódio, negocie Pokémon na nova /gts e treine EVs em /warps. Baixe o launcher 2.0.2 no site.",
+      "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/caixas-novas.png"
+    },
+    {
       "id": "modpack-pronto",
       "title": "O modpack está pronto",
       "date": "2026-12-08",
@@ -1342,8 +1350,8 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.29",
-      "title": "Modpack v1.7.29",
+      "id": "v1.7.30",
+      "title": "Modpack v1.7.30",
       "date": "2026-12-16",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 79 mods, Mobile com 72."
