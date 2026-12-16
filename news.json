@@ -1,5 +1,13 @@
 [
   {
+    "id": "equipamentos-vip",
+    "title": "Equipamentos VIP e professor de ataques",
+    "date": "2026-12-16",
+    "tag": "Novidade",
+    "summary": "Escudeiro, Ninja e Mítico têm equipamento 3D exclusivo no /kits. Na warp loja, aprenda ataques e compre TMs.",
+    "image": "news/equipamentos-vip.png"
+  },
+  {
     "id": "cartas",
     "title": "Chegaram as cartas Pokémon",
     "date": "2026-12-16",
