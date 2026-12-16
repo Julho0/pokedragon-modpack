@@ -1,0 +1,18 @@
+{
+  "enableCardStats": false,
+  "enablePlayerStats": false,
+  "enableSpawnBoostStats": false,
+  "enableTrainerStats": false,
+  "enableTrainerStatGrading": false,
+  "cardDropChance": 0.0,
+  "godPackTicketChance": 0.2,
+  "enableBoosterChestSpawn": false,
+  "gradingStationDustCost": 20,
+  "rustlingSpotsEnabled": false,
+  "raidDensEnabled": false,
+  "cobbledGachaEnabled": false,
+  "fishingLootEnabled": false,
+  "partingGiftsEnabled": false,
+  "radGymsEnabled": false,
+  "rctEnabled": false
+}
