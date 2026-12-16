@@ -1,5 +1,13 @@
 [
   {
+    "id": "cartas",
+    "title": "Chegaram as cartas Pokémon",
+    "date": "2026-12-16",
+    "tag": "Novidade",
+    "summary": "Compre boosters na warp loja, abra a Caixa de Cartas e troque com os amigos. Da caixa, só sai carta nota 10!",
+    "image": "news/cartas.png"
+  },
+  {
     "id": "caixas-gts-ev",
     "title": "Caixas novas, GTS e treino de EV",
     "date": "2026-12-16",

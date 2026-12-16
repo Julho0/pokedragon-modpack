@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.37",
+  "modpackVersion": "1.7.38",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -856,8 +856,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "24108231f1557a5a049f92817cb333a593ebc8d21554e1710acba417010a3739",
-      "size": 9696743,
+      "sha256": "5381c2badb4a98043b95cbadc7f8c70a79937a50b80d523102056dabaa621ecc",
+      "size": 9696714,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -1048,8 +1048,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "8a210aeb3c165f78f45e687ab56d14d6610ef9032bf6eaaa34737594cd35dff6",
-      "size": 3666,
+      "sha256": "997b2ed99faeab4c25ef20089027d17dac0bf1a140503e6ec19c106f98986d4f",
+      "size": 3914,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1244,8 +1244,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "04a5b492c5ed6bceacd0296ff1859ebde5515d8102470a7c3badff9d1b4f3e03",
-      "size": 3452,
+      "sha256": "0855668f54898b4b4dbd200f54d04cee70b57da71e05891092af06657adc7d9b",
+      "size": 3707,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1352,6 +1352,14 @@
   ],
   "news": [
     {
+      "id": "cartas",
+      "title": "Chegaram as cartas Pokémon",
+      "date": "2026-12-16",
+      "tag": "Novidade",
+      "summary": "Compre boosters na warp loja, abra a Caixa de Cartas e troque com os amigos. Da caixa, só sai carta nota 10!",
+      "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/cartas.png"
+    },
+    {
       "id": "caixas-gts-ev",
       "title": "Caixas novas, GTS e treino de EV",
       "date": "2026-12-16",
@@ -1368,8 +1376,8 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.37",
-      "title": "Modpack v1.7.37",
+      "id": "v1.7.38",
+      "title": "Modpack v1.7.38",
       "date": "2026-12-16",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 80 mods, Mobile com 73."
