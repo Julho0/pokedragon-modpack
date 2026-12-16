@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.25",
+  "modpackVersion": "1.7.26",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -838,8 +838,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "e8e4ad969216914670f0d0d54d6c6bbf0de033e4731f33b654d980bec33cfc84",
-      "size": 7863077,
+      "sha256": "d2a7c77573d4bd3bc26b3f5f0fe740212fddf7a1c80e9894569b0fdaae0e1096",
+      "size": 8788548,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -847,8 +847,8 @@
     {
       "path": "mods/pokedragon-loja-1.2.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-loja-1.2.0.jar",
-      "sha256": "a0c100e88edf4c7abc8f13aceabd48a046abbdb163d37bc03f1027296541658f",
-      "size": 51842,
+      "sha256": "21606f7a1e5200f98ef1b1acf7e42c5ae4b8606093254542c0bde0718f672d33",
+      "size": 51947,
       "required": true,
       "category": "mod",
       "name": "pokedragon loja 1.2.0"
@@ -1030,8 +1030,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "7fe10d3a320c1e94e89d2657fa7e7aecd2d16cd6c0cf6a76efcf1089b5b5cb43",
-      "size": 3608,
+      "sha256": "a6c7d4abf3fac0c8704aab8733dfbbc3a254344ccef5c56c8b6edd904d4cae31",
+      "size": 3697,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1047,6 +1047,18 @@
       "required": true,
       "category": "config",
       "name": "pokedragon carregamento",
+      "profiles": [
+        "normal"
+      ]
+    },
+    {
+      "path": "config/xaero/minimap/default_radar_categories_client.json",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/xaero/minimap/default_radar_categories_client.json",
+      "sha256": "efcc60da824dea0891dae4176312f23dc6f795a1ae6134ba1d75e1f28b218731",
+      "size": 4470,
+      "required": true,
+      "category": "config",
+      "name": "default radar categories client",
       "profiles": [
         "normal"
       ]
@@ -1071,6 +1083,18 @@
       "required": true,
       "category": "mod",
       "name": "drippyloadingscreen fabric 3.2.0 MC 1.21.1",
+      "profiles": [
+        "normal"
+      ]
+    },
+    {
+      "path": "mods/e19-icones-do-mapa-1.5.10.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/mods/e19-icones-do-mapa-1.5.10.jar",
+      "sha256": "e61e34a2e73df51d56b818d137d1b37194a5780918bfc3934f162de6caed0ae8",
+      "size": 6828483,
+      "required": true,
+      "category": "mod",
+      "name": "e19 icones do mapa 1.5.10",
       "profiles": [
         "normal"
       ]
@@ -1177,8 +1201,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "cf29b771b4e3939839e6560a359e76115b03a03ae0431f80c133ce661d5f6f20",
-      "size": 3388,
+      "sha256": "372a8f57b063ca3c47f55bfd847e446b0e2b6a96615be1aa463538d5e3ecd155",
+      "size": 3483,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1257,32 +1281,33 @@
       "profiles": [
         "normal"
       ]
+    },
+    {
+      "path": "mods/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "url": "https://cdn.modrinth.com/data/1bokaNcj/versions/W4dcLcUs/xaerominimap-fabric-1.21.1-26.6.0.jar",
+      "sha256": "86bdc4282a73ed55e6a4903a7ba65940a6aed20404f7ab7c96f8d94078accd1b",
+      "size": 2234556,
+      "required": true,
+      "category": "mod",
+      "name": "xaerominimap fabric 1.21.1 26.6.0",
+      "profiles": [
+        "normal"
+      ]
+    },
+    {
+      "path": "mods/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "url": "https://cdn.modrinth.com/data/NcUtCpym/versions/XIR7GzC3/xaeroworldmap-fabric-1.21.1-1.47.0.jar",
+      "sha256": "3e8211e02681f8bc17e1a066b3fcffddfa969cff03f48a5400016f587ba5f8f2",
+      "size": 1456162,
+      "required": true,
+      "category": "mod",
+      "name": "xaeroworldmap fabric 1.21.1 1.47.0",
+      "profiles": [
+        "normal"
+      ]
     }
   ],
   "news": [
-    {
-      "id": "banners-saldo",
-      "title": "Banners e saldo na tela",
-      "date": "2026-12-12",
-      "tag": "Novidade",
-      "summary": "Avisos no alto da tela e seu dinheiro e tokens sempre à vista.",
-      "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/banners-saldo.png"
-    },
-    {
-      "id": "menus-novos",
-      "title": "Menu e kits novos",
-      "date": "2026-12-11",
-      "tag": "Novidade",
-      "summary": "Clique na estrela da hotbar: passe, ranked, kits e editor num lugar só.",
-      "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/menus.png"
-    },
-    {
-      "id": "ranqueada",
-      "title": "Ranqueada chegou",
-      "date": "2026-12-11",
-      "tag": "Novidade",
-      "summary": "Batalhe no /ranked, suba de elo e ganhe recompensas."
-    },
     {
       "id": "modpack-pronto",
       "title": "O modpack está pronto",
@@ -1290,6 +1315,13 @@
       "tag": "Novidade",
       "summary": "Cobblemon 1.21.1 com os modos Normal e Mobile. Abra o launcher, escolha o seu e clique em Jogar.",
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
+    },
+    {
+      "id": "v1.7.26",
+      "title": "Modpack v1.7.26",
+      "date": "2026-12-16",
+      "tag": "Atualização",
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 78 mods, Mobile com 72."
     }
   ]
 }
