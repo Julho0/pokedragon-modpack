@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.48",
+  "modpackVersion": "1.7.49",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -323,6 +323,15 @@
       "name": "properties"
     },
     {
+      "path": "config/xaero/minimap/default_radar_categories_client.json",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/xaero/minimap/default_radar_categories_client.json",
+      "sha256": "efcc60da824dea0891dae4176312f23dc6f795a1ae6134ba1d75e1f28b218731",
+      "size": 4470,
+      "required": true,
+      "category": "config",
+      "name": "default radar categories client"
+    },
+    {
       "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
       "sha256": "5edab210a283ac66ae1126adf8f43d7f30a8bdcf54ee5fafcf127ad5ddbb0a2a",
@@ -564,6 +573,15 @@
       "required": true,
       "category": "mod",
       "name": "dynamic fps 3.11.4+minecraft 1.21.0 fabric"
+    },
+    {
+      "path": "mods/e19-icones-do-mapa-1.5.10.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/e19-icones-do-mapa-1.5.10.jar",
+      "sha256": "e61e34a2e73df51d56b818d137d1b37194a5780918bfc3934f162de6caed0ae8",
+      "size": 6828483,
+      "required": true,
+      "category": "mod",
+      "name": "e19 icones do mapa 1.5.10"
     },
     {
       "path": "mods/entityculling-fabric-1.12.2-mc1.21.1.jar",
@@ -881,6 +899,15 @@
       "name": "resourcefullib fabric 1.21 3.0.12"
     },
     {
+      "path": "mods/RoughlyEnoughItems-16.0.799-fabric.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/RoughlyEnoughItems-16.0.799-fabric.jar",
+      "sha256": "098c840780940010f2ba48cb758b77c1b991e69ab3fbec8725af099351653c9d",
+      "size": 2451799,
+      "required": true,
+      "category": "mod",
+      "name": "RoughlyEnoughItems 16.0.799 fabric"
+    },
+    {
       "path": "mods/SimpleTMs-fabric-2.3.3.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/SimpleTMs-fabric-2.3.3.jar",
       "sha256": "c5baa07f405433f62218fc3916360d4cda37558d01d493df7a618ac7d78d22c1",
@@ -1003,8 +1030,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "989f38b059ea4fedecfd619708996723b54394a1f7aeda590b8ac4358c2b7e07",
-      "size": 3799,
+      "sha256": "f506685a7a1f459c95e9426c1e3364b5f802f783dc296409f6ebbb85346a2255",
+      "size": 3780,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1032,18 +1059,6 @@
       "required": true,
       "category": "config",
       "name": "simple rpc",
-      "profiles": [
-        "normal"
-      ]
-    },
-    {
-      "path": "config/xaero/minimap/default_radar_categories_client.json",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/xaero/minimap/default_radar_categories_client.json",
-      "sha256": "efcc60da824dea0891dae4176312f23dc6f795a1ae6134ba1d75e1f28b218731",
-      "size": 4470,
-      "required": true,
-      "category": "config",
-      "name": "default radar categories client",
       "profiles": [
         "normal"
       ]
@@ -1085,18 +1100,6 @@
       ]
     },
     {
-      "path": "mods/e19-icones-do-mapa-1.5.10.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/mods/e19-icones-do-mapa-1.5.10.jar",
-      "sha256": "e61e34a2e73df51d56b818d137d1b37194a5780918bfc3934f162de6caed0ae8",
-      "size": 6828483,
-      "required": true,
-      "category": "mod",
-      "name": "e19 icones do mapa 1.5.10",
-      "profiles": [
-        "normal"
-      ]
-    },
-    {
       "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/mods/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
       "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
@@ -1104,18 +1107,6 @@
       "required": true,
       "category": "mod",
       "name": "iris fabric 1.8.14 beta.1+mc1.21.1",
-      "profiles": [
-        "normal"
-      ]
-    },
-    {
-      "path": "mods/RoughlyEnoughItems-16.0.799-fabric.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/mods/RoughlyEnoughItems-16.0.799-fabric.jar",
-      "sha256": "098c840780940010f2ba48cb758b77c1b991e69ab3fbec8725af099351653c9d",
-      "size": 2451799,
-      "required": true,
-      "category": "mod",
-      "name": "RoughlyEnoughItems 16.0.799 fabric",
       "profiles": [
         "normal"
       ]
@@ -1271,8 +1262,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "eb55450db2f17a27bf74e9396ec35e5c785e6035bae2c4de4e416d647bb798f8",
-      "size": 3599,
+      "sha256": "41deac08e562637f69c281ee5fc0db5f2faf3a51325277b6e5991713760c06eb",
+      "size": 3582,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1283,8 +1274,8 @@
     {
       "path": "config/modernfix-mixins.properties",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/modernfix-mixins.properties",
-      "sha256": "b8f05c922170e07fcba4d651cc22947b69e000dc5220d172cd032895176e140d",
-      "size": 100,
+      "sha256": "a185c0242dd280fe1dbfc0d7059dcba67c8f48894e5ab79c3879b0b45087d97c",
+      "size": 182,
       "required": true,
       "category": "config",
       "name": "modernfix mixins",
@@ -1293,13 +1284,13 @@
       ]
     },
     {
-      "path": "mods/pokedragon-leve-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/pokedragon-leve-1.0.0.jar",
-      "sha256": "1b19777087fb0358011c12d6c2be477e8d9cc587ab99d590c81e507571586dd7",
-      "size": 584014,
+      "path": "mods/pokedragon-leve-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/pokedragon-leve-1.1.0.jar",
+      "sha256": "ad37fbacf2ba242af93b6797474b7a633ef6a872b416b46d050e9cb4be48fac0",
+      "size": 606049,
       "required": true,
       "category": "mod",
-      "name": "pokedragon leve 1.0.0",
+      "name": "pokedragon leve 1.1.0",
       "profiles": [
         "lite"
       ]
@@ -1325,6 +1316,19 @@
       "required": true,
       "category": "config",
       "name": "sodium options",
+      "profiles": [
+        "lite"
+      ],
+      "once": true
+    },
+    {
+      "path": "config/xaerohud.txt",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/config/xaerohud.txt",
+      "sha256": "4147a703e8cb87ff954c89ad28fac7adfd0dfb76c8fce8218d11aee3e3ced137",
+      "size": 122,
+      "required": true,
+      "category": "config",
+      "name": "xaerohud",
       "profiles": [
         "lite"
       ],
@@ -1388,6 +1392,7 @@
       "category": "mod",
       "name": "xaerominimap fabric 1.21.1 26.6.0",
       "profiles": [
+        "lite",
         "normal"
       ]
     },
@@ -1400,6 +1405,7 @@
       "category": "mod",
       "name": "xaeroworldmap fabric 1.21.1 1.47.0",
       "profiles": [
+        "lite",
         "normal"
       ]
     }
