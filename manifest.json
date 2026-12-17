@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.41",
+  "modpackVersion": "1.7.42",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -323,15 +323,6 @@
       "name": "properties"
     },
     {
-      "path": "config/simple-rpc/simple-rpc.toml",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/simple-rpc/simple-rpc.toml",
-      "sha256": "2ad99e5a42f5cff7cab5048aaa289c75d780e12aecf92af2341eac0a2a8b6d3d",
-      "size": 5258,
-      "required": true,
-      "category": "config",
-      "name": "simple rpc"
-    },
-    {
       "path": "mods/accessories-fabric-1.1.0-beta.54+1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
       "sha256": "5edab210a283ac66ae1126adf8f43d7f30a8bdcf54ee5fafcf127ad5ddbb0a2a",
@@ -557,15 +548,6 @@
       "name": "Cobbreeding fabric 2.4.1"
     },
     {
-      "path": "mods/CraterLib-Fabric-1.21-3.1.3.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/CraterLib-Fabric-1.21-3.1.3.jar",
-      "sha256": "b95445cfa4571b00e2935e9879a155ce00d319d5b3514f1793da7007d275f102",
-      "size": 1490673,
-      "required": true,
-      "category": "mod",
-      "name": "CraterLib Fabric 1.21 3.1.3"
-    },
-    {
       "path": "mods/CustomSkinLoader_Universal-15.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/CustomSkinLoader_Universal-15.1.jar",
       "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
@@ -663,15 +645,6 @@
       "required": true,
       "category": "mod",
       "name": "ImmediatelyFast Fabric 1.6.15+1.21.1"
-    },
-    {
-      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
-      "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
-      "size": 2791343,
-      "required": true,
-      "category": "mod",
-      "name": "iris fabric 1.8.14 beta.1+mc1.21.1"
     },
     {
       "path": "mods/Jade-1.21.1-Fabric-15.10.6.jar",
@@ -899,15 +872,6 @@
       "name": "resourcefullib fabric 1.21 3.0.12"
     },
     {
-      "path": "mods/SimpleRPC-4.1.4.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/SimpleRPC-4.1.4.jar",
-      "sha256": "0ea2d26bb7037edeb6199af562c185bd27211ffbea5ee16b5200b50c4d361cf1",
-      "size": 716599,
-      "required": true,
-      "category": "mod",
-      "name": "SimpleRPC 4.1.4"
-    },
-    {
       "path": "mods/SimpleTMs-fabric-2.3.3.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/SimpleTMs-fabric-2.3.3.jar",
       "sha256": "c5baa07f405433f62218fc3916360d4cda37558d01d493df7a618ac7d78d22c1",
@@ -1016,24 +980,6 @@
       "name": "servers"
     },
     {
-      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/shaderpacks/MakeUp-UltraFast-9.6b.zip",
-      "sha256": "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206",
-      "size": 406863,
-      "required": true,
-      "category": "shaderpack",
-      "name": "MakeUp UltraFast 9.6b"
-    },
-    {
-      "path": "shaderpacks/photon_v1.4.zip",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/shaderpacks/photon_v1.4.zip",
-      "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd",
-      "size": 3857333,
-      "required": true,
-      "category": "shaderpack",
-      "name": "photon v1.4"
-    },
-    {
       "path": "config/fancymenu/assets/pokedragon/carregando.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/carregando.png",
       "sha256": "09f488a62382ca3a2f350fd90fdd405b62bc7201a44b083cdc1f18322a92f190",
@@ -1048,8 +994,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "dc991e75f457ac6d9317755626201939257d4a4b7ed7683549b8a9b0dfed3946",
-      "size": 3489,
+      "sha256": "c867021e7815e89092aa2afa4bc48867ea5394eca47b8bf9cdfdee9537527c5b",
+      "size": 3554,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1065,6 +1011,18 @@
       "required": true,
       "category": "config",
       "name": "pokedragon carregamento",
+      "profiles": [
+        "normal"
+      ]
+    },
+    {
+      "path": "config/simple-rpc/simple-rpc.toml",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/simple-rpc/simple-rpc.toml",
+      "sha256": "2ad99e5a42f5cff7cab5048aaa289c75d780e12aecf92af2341eac0a2a8b6d3d",
+      "size": 5258,
+      "required": true,
+      "category": "config",
+      "name": "simple rpc",
       "profiles": [
         "normal"
       ]
@@ -1094,6 +1052,18 @@
       ]
     },
     {
+      "path": "mods/CraterLib-Fabric-1.21-3.1.3.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/mods/CraterLib-Fabric-1.21-3.1.3.jar",
+      "sha256": "b95445cfa4571b00e2935e9879a155ce00d319d5b3514f1793da7007d275f102",
+      "size": 1490673,
+      "required": true,
+      "category": "mod",
+      "name": "CraterLib Fabric 1.21 3.1.3",
+      "profiles": [
+        "normal"
+      ]
+    },
+    {
       "path": "mods/drippyloadingscreen_fabric_3.2.0_MC_1.21.1.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/mods/drippyloadingscreen_fabric_3.2.0_MC_1.21.1.jar",
       "sha256": "6da8774ac75f4f6aa8a551e6dfd86b7b0c5d67936a00a3074b70ef2093ec2de1",
@@ -1118,6 +1088,18 @@
       ]
     },
     {
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/mods/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha256": "0ceb694040b4628bf3fa02286cfe5f0db833195669ab07f8caa4001359763eff",
+      "size": 2791343,
+      "required": true,
+      "category": "mod",
+      "name": "iris fabric 1.8.14 beta.1+mc1.21.1",
+      "profiles": [
+        "normal"
+      ]
+    },
+    {
       "path": "mods/RoughlyEnoughItems-16.0.799-fabric.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/mods/RoughlyEnoughItems-16.0.799-fabric.jar",
       "sha256": "098c840780940010f2ba48cb758b77c1b991e69ab3fbec8725af099351653c9d",
@@ -1125,6 +1107,18 @@
       "required": true,
       "category": "mod",
       "name": "RoughlyEnoughItems 16.0.799 fabric",
+      "profiles": [
+        "normal"
+      ]
+    },
+    {
+      "path": "mods/SimpleRPC-4.1.4.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/mods/SimpleRPC-4.1.4.jar",
+      "sha256": "0ea2d26bb7037edeb6199af562c185bd27211ffbea5ee16b5200b50c4d361cf1",
+      "size": 716599,
+      "required": true,
+      "category": "mod",
+      "name": "SimpleRPC 4.1.4",
       "profiles": [
         "normal"
       ]
@@ -1242,10 +1236,34 @@
       ]
     },
     {
+      "path": "shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/shaderpacks/MakeUp-UltraFast-9.6b.zip",
+      "sha256": "c5c864c7865e5161e6dcd806f18b430fe94be5c9611a3f96644eb475f1454206",
+      "size": 406863,
+      "required": true,
+      "category": "shaderpack",
+      "name": "MakeUp UltraFast 9.6b",
+      "profiles": [
+        "normal"
+      ]
+    },
+    {
+      "path": "shaderpacks/photon_v1.4.zip",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/shaderpacks/photon_v1.4.zip",
+      "sha256": "da0929b38f5fd99befaaa8cd141cbf60e1fad05b92d916d0eeeee7c79f86c0fd",
+      "size": 3857333,
+      "required": true,
+      "category": "shaderpack",
+      "name": "photon v1.4",
+      "profiles": [
+        "normal"
+      ]
+    },
+    {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "6f3d7687bbd36e1ee50135406f2eb516838066b42e54b2fc726d1172e37a5529",
-      "size": 3295,
+      "sha256": "dab64f9d5643bc6a96daa59abc31a0f086177bd187df64f5ee83da10d6c0c88a",
+      "size": 3345,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1299,7 +1317,10 @@
       "size": 567666,
       "required": true,
       "category": "shaderpack",
-      "name": "ComplementaryReimagined r5.10.1"
+      "name": "ComplementaryReimagined r5.10.1",
+      "profiles": [
+        "normal"
+      ]
     },
     {
       "path": "mods/reactivemusic-fabric-1.3.5+1.21.1.jar",
