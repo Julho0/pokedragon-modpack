@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.40",
+  "modpackVersion": "1.7.41",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -856,8 +856,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "e5a615da9605b63c1ee72ff5316f4e36e559ccca837258fda60ab978a26539c8",
-      "size": 10343221,
+      "sha256": "8d727a193019229d03281f7ec2b787a230bc6488676a6839c2249e2859d1cd6d",
+      "size": 10344474,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -1048,8 +1048,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "50044f069ae5ad390970ce1a5fe5b8370e408a96c7aad90ab7230839421c2993",
-      "size": 3733,
+      "sha256": "dc991e75f457ac6d9317755626201939257d4a4b7ed7683549b8a9b0dfed3946",
+      "size": 3489,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1244,8 +1244,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "117317c7c869841e69f6416589ed1502cb932ed13c4eb4cbcbb5f8b304b8b1b1",
-      "size": 3526,
+      "sha256": "6f3d7687bbd36e1ee50135406f2eb516838066b42e54b2fc726d1172e37a5529",
+      "size": 3295,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1356,7 +1356,7 @@
       "title": "Kits novos e armaduras VIP",
       "date": "2026-12-16",
       "tag": "Novidade",
-      "summary": "Herói, Mago e Dragão ganharam armadura 3D, e todos os kits mudaram. Agora dá para vender suas cartas em /warp sts.",
+      "summary": "Herói, Mago e Dragão ganharam armadura 3D, e do Ninja para cima o kit VIP tem Master Ball. Venda suas cartas em /warp sts.",
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/kits-e-armaduras.png"
     },
     {
@@ -1384,9 +1384,9 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.40",
-      "title": "Modpack v1.7.40",
-      "date": "2026-12-16",
+      "id": "v1.7.41",
+      "title": "Modpack v1.7.41",
+      "date": "2026-12-17",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 80 mods, Mobile com 73."
     }
