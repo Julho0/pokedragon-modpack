@@ -1333,8 +1333,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/once/options.txt",
-      "sha256": "abf8a641318dca8a630477fa1daee837f84e4d423337fbd1f9e8d946f6769147",
-      "size": 357,
+      "sha256": "4dbaf1a3c7032d3a4cbf857376fab03ed99370ecd1687564f7ddea412d785db4",
+      "size": 373,
       "required": true,
       "category": "other",
       "name": "options",
