@@ -1,16 +1,16 @@
 lang:pt_br
-renderDistance:6
+renderDistance:5
 simulationDistance:5
 graphicsMode:0
 ao:true
-biomeBlendRadius:1
+biomeBlendRadius:0
 entityShadows:false
-entityDistanceScaling:0.75
-particles:1
+entityDistanceScaling:0.5
+particles:2
 mipmapLevels:2
 maxFps:60
 enableVsync:false
-renderClouds:"fast"
+renderClouds:"false"
 menuBackgroundBlurriness:0
 guiScale:3
 resourcePacks:["vanilla","fabric","file/TB Textures Cobblemon-fabric-1.5.zip", "file/pokedragon-gui.zip"]
