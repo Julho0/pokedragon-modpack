@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.49",
+  "modpackVersion": "1.7.50",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -359,15 +359,6 @@
       "name": "architectury 13.0.12 fabric"
     },
     {
-      "path": "mods/asymmetricbattles-fabric-1.5.5+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/asymmetricbattles-fabric-1.5.5%2B1.21.1.jar",
-      "sha256": "16a2301012912ffe0b4bc4c6edfc6d693c4a4cc884f800adffaa62df396d316e",
-      "size": 1413582,
-      "required": true,
-      "category": "mod",
-      "name": "asymmetricbattles fabric 1.5.5+1.21.1"
-    },
-    {
       "path": "mods/athena-fabric-1.21.1-4.0.6.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/athena-fabric-1.21.1-4.0.6.jar",
       "sha256": "e17aad84c690ac4e46300a4180b3ae4077ffa4f526dbc82d117afbbff4ee83e4",
@@ -510,15 +501,6 @@
       "required": true,
       "category": "mod",
       "name": "cobblemonpokemonbadges fabric 0.1.1"
-    },
-    {
-      "path": "mods/cobblemonraiddens-fabric-0.14.5+1.21.1.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/cobblemonraiddens-fabric-0.14.5%2B1.21.1.jar",
-      "sha256": "34f38a88f210b446016847ca898a0d102ce18f9740ac858d85c4e5ee1f712ef5",
-      "size": 2977527,
-      "required": true,
-      "category": "mod",
-      "name": "cobblemonraiddens fabric 0.14.5+1.21.1"
     },
     {
       "path": "mods/cobblemonstonestatues-fabric-1.1.jar",
@@ -856,8 +838,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "1f3c3e2a84d7b3db21664fdf548c8510c68780eb2a85f7e95e9146a32c7cb710",
-      "size": 11883255,
+      "sha256": "50cf3d85a3b21da4c6343d80431f6939f0612e0ee6abb1fc103417aecbb874ee",
+      "size": 11888568,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -1030,8 +1012,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "f506685a7a1f459c95e9426c1e3364b5f802f783dc296409f6ebbb85346a2255",
-      "size": 3780,
+      "sha256": "581574dd478cef85f315bcfbcb24ac1ee4d57a2f95106c336ae67581167a04f2",
+      "size": 3799,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1262,8 +1244,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "41deac08e562637f69c281ee5fc0db5f2faf3a51325277b6e5991713760c06eb",
-      "size": 3582,
+      "sha256": "7a5dcfa30f6463047199b849abe3859dfc99b829f25b1bb7467358338d9b5891",
+      "size": 3589,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1452,11 +1434,11 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.49",
-      "title": "Modpack v1.7.49",
+      "id": "v1.7.50",
+      "title": "Modpack v1.7.50",
       "date": "2026-12-17",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 81 mods, Mobile com 76."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 79 mods, Mobile com 74."
     }
   ]
 }
