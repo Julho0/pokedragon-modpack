@@ -1,19 +1,19 @@
 [
   {
+    "id": "trajes-vip",
+    "title": "Trajes novos dos VIPs",
+    "date": "2026-12-17",
+    "tag": "Novidade",
+    "summary": "Os seis trajes 3D foram redesenhados, do capuz do Escudeiro à lua do Mítico, e o menu /kits foi consertado. Veja todos em /cosmeticos.",
+    "image": "news/trajes-vip.png"
+  },
+  {
     "id": "passe-e-vips",
     "title": "Passe com skins e VIPs novos",
     "date": "2026-12-17",
     "tag": "Novidade",
     "summary": "O passe agora tem 100 níveis com Pokémon de cor exclusiva, e nada é sorteado. Chegaram também os Z-Moves, a Caixa Z-Move e VIPs refeitos.",
     "image": "news/passe-e-vips.png"
-  },
-  {
-    "id": "kits-e-armaduras",
-    "title": "Kits novos e armaduras VIP",
-    "date": "2026-12-16",
-    "tag": "Novidade",
-    "summary": "Herói, Mago e Dragão ganharam armadura 3D, e do Ninja para cima o kit VIP tem Master Ball. Venda suas cartas em /warp sts.",
-    "image": "news/kits-e-armaduras.png"
   },
   {
     "id": "cartas",
