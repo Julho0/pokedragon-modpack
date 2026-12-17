@@ -856,8 +856,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "211d530fafebace73f25283cb25d708b0cb9616ee577b5153ad5817b9671d56c",
-      "size": 11875853,
+      "sha256": "1f3c3e2a84d7b3db21664fdf548c8510c68780eb2a85f7e95e9146a32c7cb710",
+      "size": 11883255,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -1452,11 +1452,11 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.48",
-      "title": "Modpack v1.7.48",
+      "id": "v1.7.49",
+      "title": "Modpack v1.7.49",
       "date": "2026-12-17",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 81 mods, Mobile com 72."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 81 mods, Mobile com 76."
     }
   ]
 }
