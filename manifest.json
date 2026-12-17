@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.43",
+  "modpackVersion": "1.7.44",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -746,6 +746,15 @@
       "name": "lootrmon fabric 1.21.1 0.0.0.3"
     },
     {
+      "path": "mods/lucky-block-cobblemon-0.2.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/lucky-block-cobblemon-0.2.1.jar",
+      "sha256": "7e3c6db759806c26a8ef0c62e9f609567257efe97a886f2da44b38ff16c3e226",
+      "size": 420422,
+      "required": true,
+      "category": "mod",
+      "name": "lucky block cobblemon 0.2.1"
+    },
+    {
       "path": "mods/mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar",
       "sha256": "15d7dd9b713e14d9533962267996de6fed897800ce4294af11b0c3157d725661",
@@ -829,8 +838,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "a0c1e02d3598e10323373e5ff8a9f9cbe8c12e578c49c11e1ca3680468bc4085",
-      "size": 10347144,
+      "sha256": "b78bba3bd47e0ee0e2793f3661b351a3951f054b9e6a7321731fec37485a2250",
+      "size": 11681410,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -994,8 +1003,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "9c3067ab2d42bdb3119e99645ecd8ddfd8cdb0f80a83ca881aa9dc87418023fc",
-      "size": 3762,
+      "sha256": "842aec28d2f3485eb8ef7fe543a9119cd266a2c63264bdc57c0db9ffab47155b",
+      "size": 3518,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1262,8 +1271,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "5b43056e232e0dbc9bd297acc8ef2a82fc4c6283576b9ad7a53befcc67dbfa53",
-      "size": 3550,
+      "sha256": "dea71a77004a87bcddd7e5e324cca5f083bb39b7afc6b4e417878af3063cbd29",
+      "size": 3305,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1373,6 +1382,14 @@
   ],
   "news": [
     {
+      "id": "passe-e-vips",
+      "title": "Passe com skins e VIPs novos",
+      "date": "2026-12-17",
+      "tag": "Novidade",
+      "summary": "O passe agora tem 100 níveis com Pokémon de cor exclusiva, e nada é sorteado. Chegaram também os Z-Moves, a Caixa Z-Move e VIPs refeitos.",
+      "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/passe-e-vips.png"
+    },
+    {
       "id": "kits-e-armaduras",
       "title": "Kits novos e armaduras VIP",
       "date": "2026-12-16",
@@ -1405,11 +1422,11 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.43",
-      "title": "Modpack v1.7.43",
+      "id": "v1.7.44",
+      "title": "Modpack v1.7.44",
       "date": "2026-12-17",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 80 mods, Mobile com 70."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 81 mods, Mobile com 71."
     }
   ]
 }
