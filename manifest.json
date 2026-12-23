@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.54",
+  "modpackVersion": "1.7.55",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -712,8 +712,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "9a63d027d09db223f15c0302da19bfcf77910132b45c9d5e95a07656ae1eb796",
-      "size": 13396494,
+      "sha256": "708f5a8d45f287649a80161fca640d2a5cc2e4da57a3540a2dda3ec345dcd431",
+      "size": 13396520,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0"
@@ -1388,8 +1388,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "9d4ea31358af009ab6e6b6bac9e2abb845376177ef02ec3cfa841d416a6a81d5",
-      "size": 3485,
+      "sha256": "ebd444be5ae556e0b046293bcba631eb787381b7db02dd58ba1c936459ffcf08",
+      "size": 3377,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1554,7 +1554,7 @@
       "title": "Raids novas e mochila nas costas",
       "date": "2026-12-22",
       "tag": "Novidade",
-      "summary": "Duas arenas novas: entre com /raid entrar às 13h, 17h, 20h e 22h30 e tente capturar o chefe. Chegaram também as mochilas, a roleta do VIP e o /lendario.",
+      "summary": "Duas arenas novas: entre com /raid entrar às 1h, 5h, 9h, 13h, 17h e 21h e tente capturar o chefe. Chegaram também as mochilas, a roleta do VIP e o /lendario.",
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/raids-arenas.png"
     },
     {
@@ -1598,8 +1598,8 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.54",
-      "title": "Modpack v1.7.54",
+      "id": "v1.7.55",
+      "title": "Modpack v1.7.55",
       "date": "2026-12-23",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 77 mods, Mobile com 72."
