@@ -1,0 +1,8 @@
+Menu animado do Normal. Para refazer, dentro desta pasta:
+  node grava.mjs rosto.html rosto 0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17 1
+  python anima.py
+  node grava.mjs "cena.html?limpo" limpo 120
+  node grava.mjs pecas.html pecas 0,1,2,3,4,5,6,7,8,9,10 1
+  python fma.py cena.fma
+  python monta.py ../.. --fma
+monta.py parte do layout do lite (Mobile): se ele mudar, rode de novo. Não envie rosto/, masc/, limpo/, pecas/ para o git.

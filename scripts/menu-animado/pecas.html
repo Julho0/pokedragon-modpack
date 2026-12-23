@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:PoppinsB;src:url(Poppins-Bold.ttf)}body{margin:0}</style><svg id="u" width="1920" height="1080"></svg><span style="font-family:PoppinsB">.</span><script src="letras.js"></script><script>
+const N={cor:'#a86d3c',luz:'#c08650',som:'#7c4a26'},NH={cor:'#c88b52',luz:'#e2ab72',som:'#98602f',tinta:'#ffe28a'},L={cor:'#ee7426',luz:'#ff9d3f',som:'#b34c18'},LH={cor:'#ff9135',luz:'#ffbd63',som:'#cf5f20',tinta:'#fff3b8'};
+const T=[[94,456,612,112,'Jogar',{icone:IC.play,i:0,fs:58}],[124,602,552,88,'Um jogador',{icone:IC.um,i:1}],[114,722,572,88,'Opções',{icone:IC.op,i:2}],[100,842,326,88,'Discord',{icone:IC.dc,i:3,fs:38}],[446,842,254,88,'Sair',{icone:IC.sair,i:4,fs:38}]];
+const corda=x=>`<path d="M${x},380 V880" stroke="${LK}" stroke-width="17"/><path d="M${x},380 V880" stroke="#e3bf83" stroke-width="7"/>`;
+window.quadro=k=>{k=Math.round(k);let h;if(k<1)h=corda(170)+corda(630)+`<g transform="translate(52 104) scale(.9)">${logo()}</g>`;
+ else{const i=(k-1)>>1,on=(k-1)&1,[x,y,w,a,t,o]=T[i];h=`<g transform="translate(0 0)">${tabua(x,y,w,a,t,{...o,...(i?(on?NH:N):(on?LH:L))})}</g>`}
+ document.getElementById('u').innerHTML=h};quadro(0)</script>

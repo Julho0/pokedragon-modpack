@@ -71,7 +71,7 @@ def button(name, label, kind, w, h, primary, hover, out=True):
     icon(d, kind, 36, cy - 15, (INK if primary else (ORANGE_HI if hover else CREAM + (220,))), img.getpixel((34, cy)))
     d.text((84, cy), label, font=f, fill=text, anchor='lm')
     if not out: return img
-    img.save(os.path.join(src, 'common', ASSETS, f'btn-{name}{"-hover" if hover else ""}.png'))
+    img.save(os.path.join(src, 'lite', ASSETS, f'btn-{name}{"-hover" if hover else ""}.png'))
 
 BUTTONS = [('jogar', 'Jogar no PokeDragon', 'play', 32, True),
            ('um-jogador', 'Um jogador', 'user', 26, False),
@@ -80,7 +80,7 @@ BUTTONS = [('jogar', 'Jogar no PokeDragon', 'play', 32, True),
            ('sair', 'Sair', 'exit', 26, False)]
 
 def footer(version, mc):
-    for layer, mode in [('normal', 'Normal'), ('lite', 'Mobile')]:
+    for layer, mode in [('lite', 'Mobile')]:  # o Normal tem menu próprio (menu-animado), sem rodapé
         img = Image.new('RGBA', (300 * S, 12 * S), (0, 0, 0, 0))
         ImageDraw.Draw(img).text((0, 18), f'Modpack {version}  ·  Minecraft {mc}  ·  {mode}',
                                  font=font('Regular', 22), fill=CREAM + (170,), anchor='lm')
@@ -93,7 +93,7 @@ def footer(version, mc):
 def paineis():
     pasta = os.path.join(src, 'common', ASSETS)
     # menu de entrada (pokedragon.txt): painel atrás da logo e dos botões
-    moldura.moldura(236, 222, 'menu').save(os.path.join(pasta, 'painel-menu.png'))
+    moldura.moldura(236, 222, 'menu').save(os.path.join(src, 'lite', ASSETS, 'painel-menu.png'))
     # menu de pausa (pausa.txt): pergaminho no meio e as duas faixas grandes (Voltar ao jogo e Desconectar)
     moldura.moldura(248, 124, 'pausa').save(os.path.join(pasta, 'painel-pausa.png'))
     for nome, prim in (('faixa-voltar', True), ('faixa-sair', False)):
