@@ -5,8 +5,8 @@ Arquivos do modpack do servidor **PokeDragon Cobblemon** (Minecraft 1.21.1 + Fab
 ## Como está organizado
 
 - `manifest.json`: lista que o launcher lê, com o link e o hash de cada arquivo.
-- `modpack-source/common/`: vai para o modpack Normal e o Lite.
-- `modpack-source/normal/` e `modpack-source/lite/`: só para aquele modpack.
+- `modpack-source/common/`: vai para os modpacks Normal, Lite e Ultra.
+- `modpack-source/normal/`: vai para o Normal e o Ultra. `modpack-source/lite/` e `modpack-source/ultra/`: só para aquele modpack.
 - `news.json` e `news/`: novidades (com imagem) que aparecem no launcher e, pelo `news-panel.png`, no menu do jogo.
 - Arquivos de 95 MB ou mais, como o Cobblemon, ficam anexados na Release do modpack.
 

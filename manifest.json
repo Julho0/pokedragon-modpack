@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.63",
+  "modpackVersion": "1.7.64",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -871,7 +871,8 @@
       "category": "config",
       "name": "carregando",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -883,7 +884,8 @@
       "category": "config",
       "name": "logo",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -895,7 +897,8 @@
       "category": "config",
       "name": "cena",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -907,7 +910,8 @@
       "category": "config",
       "name": "menu logo",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -919,7 +923,8 @@
       "category": "config",
       "name": "tabua discord hover",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -931,7 +936,8 @@
       "category": "config",
       "name": "tabua discord",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -943,7 +949,8 @@
       "category": "config",
       "name": "tabua jogar hover",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -955,7 +962,8 @@
       "category": "config",
       "name": "tabua jogar",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -967,7 +975,8 @@
       "category": "config",
       "name": "tabua opcoes hover",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -979,7 +988,8 @@
       "category": "config",
       "name": "tabua opcoes",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -991,7 +1001,8 @@
       "category": "config",
       "name": "tabua sair hover",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1003,7 +1014,8 @@
       "category": "config",
       "name": "tabua sair",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1015,7 +1027,8 @@
       "category": "config",
       "name": "tabua um jogador hover",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1027,7 +1040,8 @@
       "category": "config",
       "name": "tabua um jogador",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1039,7 +1053,8 @@
       "category": "config",
       "name": "pokedragon",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1051,7 +1066,8 @@
       "category": "config",
       "name": "pokedragon carregamento",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1063,7 +1079,8 @@
       "category": "config",
       "name": "simple rpc",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1075,7 +1092,8 @@
       "category": "mod",
       "name": "CrashAssistant fabric 1.20.2 1.21.4 1.11.12",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1087,7 +1105,8 @@
       "category": "mod",
       "name": "CraterLib Fabric 1.21 3.1.3",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1099,7 +1118,8 @@
       "category": "mod",
       "name": "drippyloadingscreen fabric 3.2.0 MC 1.21.1",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1111,7 +1131,8 @@
       "category": "mod",
       "name": "iris fabric 1.8.14 beta.1+mc1.21.1",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1123,8 +1144,22 @@
       "category": "mod",
       "name": "SimpleRPC 4.1.4",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
+    },
+    {
+      "path": "config/iris.properties",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/once/config/iris.properties",
+      "sha256": "b426b6c03b5799c7ed136f6d61642b18b46f0c7bcad0c17a7d0584480115fbe7",
+      "size": 59,
+      "required": true,
+      "category": "config",
+      "name": "iris",
+      "profiles": [
+        "normal"
+      ],
+      "once": true
     },
     {
       "path": "config/sodium-extra-options.json",
@@ -1135,7 +1170,8 @@
       "category": "config",
       "name": "sodium extra options",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ],
       "once": true
     },
@@ -1148,7 +1184,8 @@
       "category": "config",
       "name": "sodium options",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ],
       "once": true
     },
@@ -1161,7 +1198,8 @@
       "category": "config",
       "name": "xaerohud",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ],
       "once": true
     },
@@ -1187,7 +1225,8 @@
       "category": "resourcepack",
       "name": "Canon PC Wallpapers",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1199,7 +1238,8 @@
       "category": "resourcepack",
       "name": "Cobblemon 3D Poké Rods 1.0",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1211,7 +1251,8 @@
       "category": "resourcepack",
       "name": "Cobblemon Classic Grass Pack v2.1 MC1.21.1",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1223,7 +1264,8 @@
       "category": "resourcepack",
       "name": "Cobblemotion v1.6",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1235,7 +1277,8 @@
       "category": "resourcepack",
       "name": "Redone Shinies V2 1.0",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1247,7 +1290,8 @@
       "category": "shaderpack",
       "name": "MakeUp UltraFast 9.6b",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1259,7 +1303,8 @@
       "category": "shaderpack",
       "name": "photon v1.4",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1397,8 +1442,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "a85876651c93ec32a2c454eb3f4ced97f9e3f0f86c043567502903f93f3db5a3",
-      "size": 3701,
+      "sha256": "a201dec09ec416d6070219798e01e182634d297a46d962eef60292b3b5714fdb",
+      "size": 3578,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1495,6 +1540,71 @@
       "once": true
     },
     {
+      "path": "config/DistantHorizons.toml",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/config/DistantHorizons.toml",
+      "sha256": "c517a70a09d6723725fb575ea866510daeddb9398628df67f10b6cc33c06560a",
+      "size": 84,
+      "required": true,
+      "category": "config",
+      "name": "DistantHorizons",
+      "profiles": [
+        "ultra"
+      ],
+      "once": true
+    },
+    {
+      "path": "config/iris.properties",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/config/iris.properties",
+      "sha256": "bf2614d1c3e2b4c2d25fb82cf29a732e53fe418015ff8fba7f2fce65280f9ed5",
+      "size": 90,
+      "required": true,
+      "category": "config",
+      "name": "iris",
+      "profiles": [
+        "ultra"
+      ],
+      "once": true
+    },
+    {
+      "path": "config/notenoughanimations.json",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/config/notenoughanimations.json",
+      "sha256": "974c9ba960395c60366805261fc246a4d8654726ed4dc407f032090710b39555",
+      "size": 134,
+      "required": true,
+      "category": "config",
+      "name": "notenoughanimations",
+      "profiles": [
+        "ultra"
+      ],
+      "once": true
+    },
+    {
+      "path": "options.txt",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/options.txt",
+      "sha256": "1dc25762702586274afb5b4b353c1ef679d734b732bd5958584a9a40321257dd",
+      "size": 695,
+      "required": true,
+      "category": "other",
+      "name": "options",
+      "profiles": [
+        "ultra"
+      ],
+      "once": true
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
+      "sha256": "7b6b7983634dd3907c23fa0d4c5fd111ff0eee40ca5e8917caf99aab84a693d9",
+      "size": 154,
+      "required": true,
+      "category": "shaderpack",
+      "name": "ComplementaryUnbound r5.10.1.zip",
+      "profiles": [
+        "ultra"
+      ],
+      "once": true
+    },
+    {
       "path": "shaderpacks/ComplementaryReimagined_r5.10.1.zip",
       "url": "https://cdn.modrinth.com/data/HVnmMxH1/versions/fokAwHpM/ComplementaryReimagined_r5.10.1.zip",
       "sha256": "f40440916515ce17ce51f86a974b3fcbf40b29a776138ab2d31d3a2a6cc5a928",
@@ -1503,7 +1613,8 @@
       "category": "shaderpack",
       "name": "ComplementaryReimagined r5.10.1",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1515,7 +1626,8 @@
       "category": "mod",
       "name": "reactivemusic fabric 1.3.5+1.21.1",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1527,7 +1639,8 @@
       "category": "resourcepack",
       "name": "jor'sCobbelemonMuiscPack2.1",
       "profiles": [
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1540,7 +1653,8 @@
       "name": "xaerominimap fabric 1.21.1 26.6.0",
       "profiles": [
         "lite",
-        "normal"
+        "normal",
+        "ultra"
       ]
     },
     {
@@ -1553,7 +1667,344 @@
       "name": "xaeroworldmap fabric 1.21.1 1.47.0",
       "profiles": [
         "lite",
-        "normal"
+        "normal",
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/tEprc6zx/DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar",
+      "sha256": "527a083f9b5e4a1c80409321ac05274fff4c47a0cd30e33ffb9172d9481e0a81",
+      "size": 30336220,
+      "required": true,
+      "category": "mod",
+      "name": "DistantHorizons 3.5.0 1.21.1 fabric neoforge",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/Flashback-0.39.10-for-MC1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/4das1Fjq/versions/nPzvTtsX/Flashback-0.39.10-for-MC1.21.1.jar",
+      "sha256": "34e5b1105a7d5496efaec24c7d64d2343b79fd8fa43f5d29cd948aea0dbd2e62",
+      "size": 210786498,
+      "required": true,
+      "category": "mod",
+      "name": "Flashback 0.39.10 for MC1.21.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip",
+      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/6R8q1g3h/ComplementaryUnbound_r5.10.1.zip",
+      "sha256": "1e0f191d15966f70f5369217a61230b2d6b13975921503ff6dd1cd9f7d2759c4",
+      "size": 567670,
+      "required": true,
+      "category": "shaderpack",
+      "name": "ComplementaryUnbound r5.10.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1.10.zip",
+      "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/7va59jcf/BSL_v10.1.10.zip",
+      "sha256": "4a4d282e0adbabc5d4eb6dfabc53c035ddbbf237e1f27fa784d840cb4a8923a9",
+      "size": 1137708,
+      "required": true,
+      "category": "shaderpack",
+      "name": "BSL v10.1.10",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip",
+      "sha256": "f41db92acc585fe9ffe0cc124d6ecaea27cef9ded91129ebc2a8e60226947b2c",
+      "size": 1791406,
+      "required": true,
+      "category": "shaderpack",
+      "name": "Bliss v2.1.2 (Chocapic13 Shaders edit)",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "shaderpacks/Solas Shader V3.10.zip",
+      "url": "https://cdn.modrinth.com/data/EpQFjzrQ/versions/wRYuBRyE/Solas%20Shader%20V3.10.zip",
+      "sha256": "4e0bc08156bf8b1770b93889709ad5e7e67c591a96a0d255aee5caa3c9954cb2",
+      "size": 1274622,
+      "required": true,
+      "category": "shaderpack",
+      "name": "Solas Shader V3.10",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/EvJ02zHJ/EuphoriaPatcher-1.11.8-r5.10.1-fabric.jar",
+      "sha256": "5915364b03cd92b891e71ecf85c74cdab5b93a4d8794729841ed2c3a7313338c",
+      "size": 4198023,
+      "required": true,
+      "category": "mod",
+      "name": "EuphoriaPatcher 1.11.8 r5.10.1 fabric",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/continuity-3.0.0+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
+      "sha256": "99fd46b834874d167ea2349a9a72947cbfa7192f927aa99bbeb4b0637aa208d4",
+      "size": 1014044,
+      "required": true,
+      "category": "mod",
+      "name": "continuity 3.0.0+1.21",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/lambdynamiclights-4.8.12+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/yBW8D80W/versions/bOIG2u1l/lambdynamiclights-4.8.12%2B1.21.1.jar",
+      "sha256": "2f772b6be0efbd7894fb5414a285261c7af301df6ea94596720053ef4722c7bf",
+      "size": 2023379,
+      "required": true,
+      "category": "mod",
+      "name": "lambdynamiclights 4.8.12+1.21.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/fallingleaves-1.17.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/WhbRG4iK/versions/Y0zS16Bk/fallingleaves-1.17.1%2B1.21.1.jar",
+      "sha256": "67e2071d6c25e2638573e6ee91a146b77e38d77edddbb26f45006ab878ebca77",
+      "size": 170056,
+      "required": true,
+      "category": "mod",
+      "name": "fallingleaves 1.17.1+1.21.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/particlerain-4.0.5+1.21.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/vMBORBq4/particlerain-4.0.5%2B1.21.1-fabric.jar",
+      "sha256": "f3aa17aa66e855be146c893afe210f2c5281d86b1440d9035515ec312be15bde",
+      "size": 630809,
+      "required": true,
+      "category": "mod",
+      "name": "particlerain 4.0.5+1.21.1 fabric",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/SubtleEffects-fabric-1.21.1-1.15.3.jar",
+      "url": "https://cdn.modrinth.com/data/4q8UOK1d/versions/MYSPMJrC/SubtleEffects-fabric-1.21.1-1.15.3.jar",
+      "sha256": "1d195c091d30184ae5480bab7972712392c577e3e27a039e7c3fde36de4b557b",
+      "size": 3492627,
+      "required": true,
+      "category": "mod",
+      "name": "SubtleEffects fabric 1.21.1 1.15.3",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/fzzy_config-0.7.7+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zFccjYag/fzzy_config-0.7.7%2B1.21.jar",
+      "sha256": "8183d6bf61e2b222bd628e0d3f6a01da50839244054e27ba4532e1768d709b8f",
+      "size": 2387721,
+      "required": true,
+      "category": "mod",
+      "name": "fzzy config 0.7.7+1.21",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/sound-physics-remastered-fabric-1.21.1-1.5.5.jar",
+      "url": "https://cdn.modrinth.com/data/qyVF9oeo/versions/6O6AtcYQ/sound-physics-remastered-fabric-1.21.1-1.5.5.jar",
+      "sha256": "fa258bf3eb8459ea2cba6cc768007e7dfed864bcc3078df7958a85ae4fe7d0e5",
+      "size": 208729,
+      "required": true,
+      "category": "mod",
+      "name": "sound physics remastered fabric 1.21.1 1.5.5",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/PresenceFootsteps-1.11.2+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/rcTfTZr3/versions/CrvsDgLW/PresenceFootsteps-1.11.2%2B1.21.jar",
+      "sha256": "0108e0df22f395bed4053b20d05663f98ea89db760c0cf0b7fb2d0edecb5af49",
+      "size": 5694024,
+      "required": true,
+      "category": "mod",
+      "name": "PresenceFootsteps 1.11.2+1.21",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/notenoughanimations-fabric-1.12.8-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/MPCX6s5C/versions/9CfN3uQ6/notenoughanimations-fabric-1.12.8-mc1.21.1.jar",
+      "sha256": "c74c8583ebf659b9be72d26810f04d8e0f1aa0f75f81cf3344515a099636a8aa",
+      "size": 1878956,
+      "required": true,
+      "category": "mod",
+      "name": "notenoughanimations fabric 1.12.8 mc1.21.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/zV5r3pPn/versions/F3qZNvUC/skinlayers3d-fabric-1.12.0-mc1.21.1.jar",
+      "sha256": "c5103d5542ee1d3d5e72c2bee07b989069c8cf6efb2ce17a476f07035d5bb9a5",
+      "size": 1915293,
+      "required": true,
+      "category": "mod",
+      "name": "skinlayers3d fabric 1.12.0 mc1.21.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/entity_texture_features-7.2.11-1.21-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/O5yHc5yn/entity_texture_features-7.2.11-1.21-fabric.jar",
+      "sha256": "4cd69cd19752eba1d003cd0ed45bc20b492f227cc0e4f8f6c93341428d613372",
+      "size": 830397,
+      "required": true,
+      "category": "mod",
+      "name": "entity texture features 7.2.11 1.21 fabric",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/entity_model_features-3.3.17-1.21-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/VE3yM5zj/entity_model_features-3.3.17-1.21-fabric.jar",
+      "sha256": "ae7f21b5db94ae10ebe86eccca9a04faaae3d7f6a22934894c6d3340c0c8489a",
+      "size": 676268,
+      "required": true,
+      "category": "mod",
+      "name": "entity model features 3.3.17 1.21 fabric",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/waveycapes-fabric-1.11.4-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/kYuIpRLv/versions/lun81u7v/waveycapes-fabric-1.11.4-mc1.21.1.jar",
+      "sha256": "ffa6c9cd441cce4706f8fa1ebdcaa1b6c6089372c44d204c86ca8b02704b0011",
+      "size": 1783723,
+      "required": true,
+      "category": "mod",
+      "name": "waveycapes fabric 1.11.4 mc1.21.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/fabrishot-1.14.1.jar",
+      "url": "https://cdn.modrinth.com/data/3qsfQtE9/versions/HfdXLVRy/fabrishot-1.14.1.jar",
+      "sha256": "5fb631325b1c90be35ae40ff0cec200193eea8adec968f8c0a0181df6a86611a",
+      "size": 51708,
+      "required": true,
+      "category": "mod",
+      "name": "fabrishot 1.14.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "resourcepacks/FreshAnimations_v1.11.3_1.20+.zip",
+      "url": "https://cdn.modrinth.com/data/50dA9Sha/versions/Mhvuk1Hn/FreshAnimations_v1.11.3_1.20%2B.zip",
+      "sha256": "8a132df2cebb5c49cc5156c2f2f3342aa90fe13fd8ea513d319e2b850af90cb8",
+      "size": 743111,
+      "required": true,
+      "category": "resourcepack",
+      "name": "FreshAnimations v1.11.3 1.20+",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "resourcepacks/Better-Leaves-9.6.zip",
+      "url": "https://cdn.modrinth.com/data/uvpymuxq/versions/w4ReEpuG/Better-Leaves-9.6.zip",
+      "sha256": "cbeeccd774f910ed270dbe9651d789a8f785d055499f846e466d86f9cae91e90",
+      "size": 1977146,
+      "required": true,
+      "category": "resourcepack",
+      "name": "Better Leaves 9.6",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/firstperson-fabric-2.8.0-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/ccqsqTo1/firstperson-fabric-2.8.0-mc1.21.1.jar",
+      "sha256": "484dc2d3b2ff9e8e25e151f18d30859e987155df22b3cbf695862ae2e0931078",
+      "size": 1546283,
+      "required": true,
+      "category": "mod",
+      "name": "firstperson fabric 2.8.0 mc1.21.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/emf_compat_not_enough_animations_fabric_1.21.1_1.2.2.jar",
+      "url": "https://cdn.modrinth.com/data/IGCrWfL7/versions/NyWqJqgs/emf_compat_not_enough_animations_fabric_1.21.1_1.2.2.jar",
+      "sha256": "97ec948e753af9038eb65cd9b957db9d6d216f3602abce003c7065cebfe0b008",
+      "size": 111857,
+      "required": true,
+      "category": "mod",
+      "name": "emf compat not enough animations fabric 1.21.1 1.2.2",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "mods/emf_compat_core_fabric_1.21.1_2.4.0.jar",
+      "url": "https://cdn.modrinth.com/data/hbGct5uU/versions/7MFYnOJV/emf_compat_core_fabric_1.21.1_2.4.0.jar",
+      "sha256": "538939a85389d82bb897c197bb97e5c59025a32169df3434fb683df7058b4d5e",
+      "size": 194278,
+      "required": true,
+      "category": "mod",
+      "name": "emf compat core fabric 1.21.1 2.4.0",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "resourcepacks/FA+Player-v1.1.zip",
+      "url": "https://cdn.modrinth.com/data/TAIMVZCL/versions/Wj7NeGjP/FA%2BPlayer-v1.1.zip",
+      "sha256": "9ee3ae5b2fe5cd980e4041429dc66d88243f5f2420e2814e5361c746ad937f33",
+      "size": 110203,
+      "required": true,
+      "category": "resourcepack",
+      "name": "FA+Player v1.1",
+      "profiles": [
+        "ultra"
+      ]
+    },
+    {
+      "path": "resourcepacks/Fancy Crops v1.3.zip",
+      "url": "https://cdn.modrinth.com/data/UGEVQ6t9/versions/ZJEBZjg6/Fancy%20Crops%20v1.3.zip",
+      "sha256": "0c26af02ec87d523e195cab9638391febbc0ce39bff3a8978d44b88e28771755",
+      "size": 92779,
+      "required": true,
+      "category": "resourcepack",
+      "name": "Fancy Crops v1.3",
+      "profiles": [
+        "ultra"
       ]
     }
   ],
@@ -1607,11 +2058,11 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.63",
-      "title": "Modpack v1.7.63",
+      "id": "v1.7.64",
+      "title": "Modpack v1.7.64",
       "date": "2026-12-25",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 77 mods, Mobile com 72."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 77 mods, Ultra com 97, Mobile com 72."
     }
   ]
 }

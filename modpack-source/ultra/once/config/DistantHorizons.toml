@@ -1,0 +1,3 @@
+[client.advanced.autoUpdater]
+enableAutoUpdater = false
+enableSilentUpdates = false

@@ -1,0 +1,16 @@
+lang:pt_br
+renderDistance:16
+simulationDistance:12
+graphicsMode:1
+ao:true
+biomeBlendRadius:4
+entityShadows:true
+entityDistanceScaling:2.0
+particles:0
+mipmapLevels:4
+maxFps:120
+enableVsync:true
+renderClouds:"true"
+menuBackgroundBlurriness:5
+guiScale:3
+resourcePacks:["vanilla", "fabric", "continuity:default", "file/FreshAnimations_v1.11.3_1.20+.zip", "file/FA+Player-v1.1.zip", "file/Better-Leaves-9.6.zip", "file/Fancy Crops v1.3.zip", "file/Cobblemon Classic Grass Pack v2.1 MC1.21.1.zip", "file/Cobblemon 3D Poké Rods 1.0.zip", "file/Canon PC Wallpapers.zip", "file/Redone Shinies V2 1.0.zip", "file/Cobblemotion v1.6.zip", "file/jor'sCobbelemonMuiscPack2.1.zip", "file/pokedragon-gui.zip"]

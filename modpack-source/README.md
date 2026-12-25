@@ -1,12 +1,13 @@
 # Arquivos do modpack
 
-Tudo aqui vai para a pasta `.pokedragon` dos jogadores, na mesma estrutura da `.minecraft`. Existem dois modpacks, que o jogador escolhe no launcher:
+Tudo aqui vai para a pasta `.pokedragon` dos jogadores, na mesma estrutura da `.minecraft`. Existem três modpacks, que o jogador escolhe no launcher:
 
 ```text
 modpack-source/
-├── common/   vai para o Normal e o Lite (Cobblemon, Fabric API, servers.dat...)
-├── normal/   só no Normal (mods visuais, shaders, configs mais bonitas)
-└── lite/     só no Lite (configs mais leves)
+├── common/   vai para todos (Cobblemon, Fabric API, servers.dat...)
+├── normal/   vai para o Normal e o Ultra (mods visuais, shaders, configs mais bonitas)
+├── lite/     só no Lite (configs mais leves)
+└── ultra/    só no Ultra, o mais pesado (configs; os mods, shaders e texturas dele estão em externos.json, baixados do Modrinth)
 ```
 
 Dentro de cada pasta use `mods/`, `config/`, `shaderpacks/` etc. Um arquivo em `normal/` ou `lite/` com o mesmo caminho de um em `common/` substitui o de `common/` naquele modpack. Por exemplo, `lite/config/sodium-options.json` vale só no Lite e o Normal continua com o de `common/`.

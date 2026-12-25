@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Gera o manifest.json a partir de modpack-source/{common,normal,lite}/ (mods, configs, shaders...).
+// Gera o manifest.json a partir de modpack-source/{common,normal,ultra,lite}/ (mods, configs, shaders...).
 // Tudo é servido pelo GitHub: arquivos pequenos pelo raw do repositório e os grandes
 // (>= 95 MB, limite do git no GitHub) por uma Release, com --release <tag>.
 import fs from 'node:fs';
@@ -106,12 +106,14 @@ console.log(`Minecraft ${args.minecraft} · Fabric Loader ${loaderVersion}`);
 const largeThresholdBytes = args.largeMb * 1024 * 1024;
 const largeFiles = [];
 
-// common/ vai para os dois perfis; normal/ e lite/ só para o seu perfil.
-// Um arquivo com o mesmo caminho em normal/ ou lite/ substitui o de common/ naquele perfil.
-const PROFILES = ['normal', 'lite'];
+// common/ vai para todos os perfis; o Ultra é o Normal mais o que está em ultra/.
+// Um arquivo com o mesmo caminho numa camada de baixo desta lista substitui o das de cima naquele perfil.
+const PROFILES = ['normal', 'lite', 'ultra'];
 const layers = [
   { dir: 'common', profiles: PROFILES },
-  ...PROFILES.map((p) => ({ dir: p, profiles: [p] }))
+  { dir: 'normal', profiles: ['normal', 'ultra'] },
+  { dir: 'lite', profiles: ['lite'] },
+  { dir: 'ultra', profiles: ['ultra'] }
 ].map((layer) => ({
   ...layer,
   // Arquivos em <camada>/once/ são configurações do jogador: o launcher só aplica na primeira vez ou ao trocar de modpack
@@ -120,15 +122,15 @@ const layers = [
   )
 }));
 
-const overridden = new Map(); // rel -> perfis que têm versão própria
-for (const layer of layers.slice(1)) {
-  for (const { rel } of layer.files) overridden.set(rel, [...(overridden.get(rel) ?? []), ...layer.profiles]);
+const winner = new Map(); // "perfil:rel" -> camada que vale naquele perfil
+for (const layer of layers) {
+  for (const { rel } of layer.files) for (const p of layer.profiles) winner.set(`${p}:${rel}`, layer);
 }
 
 const files = [];
 for (const layer of layers) {
   for (const { full, rel, src, once } of layer.files) {
-    const profiles = layer.dir === 'common' ? PROFILES.filter((p) => !overridden.get(rel)?.includes(p)) : layer.profiles;
+    const profiles = layer.profiles.filter((p) => winner.get(`${p}:${rel}`) === layer);
     if (profiles.length === 0) continue;
 
     const { sha256, size } = sha256File(full);
@@ -195,7 +197,7 @@ const manifest = {
       title: `Modpack v${args.version}`,
       date: new Date().toISOString().slice(0, 10),
       tag: 'Atualização',
-      summary: `Cobblemon em Minecraft ${args.minecraft} com Fabric ${loaderVersion} · Normal com ${modCount('normal')} mods, Mobile com ${modCount('lite')}.`
+      summary: `Cobblemon em Minecraft ${args.minecraft} com Fabric ${loaderVersion} · Normal com ${modCount('normal')} mods, Ultra com ${modCount('ultra')}, Mobile com ${modCount('lite')}.`
     }
   ]
 };
