@@ -287,16 +287,6 @@
     "_obs": "Motschen's Better Leaves"
   },
   {
-    "path": "mods/firstperson-fabric-2.8.0-mc1.21.1.jar",
-    "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/ccqsqTo1/firstperson-fabric-2.8.0-mc1.21.1.jar",
-    "sha256": "484dc2d3b2ff9e8e25e151f18d30859e987155df22b3cbf695862ae2e0931078",
-    "size": 1546283,
-    "profiles": [
-      "ultra"
-    ],
-    "_obs": "First-person Model"
-  },
-  {
     "path": "mods/emf_compat_not_enough_animations_fabric_1.21.1_1.2.2.jar",
     "url": "https://cdn.modrinth.com/data/IGCrWfL7/versions/NyWqJqgs/emf_compat_not_enough_animations_fabric_1.21.1_1.2.2.jar",
     "sha256": "97ec948e753af9038eb65cd9b957db9d6d216f3602abce003c7065cebfe0b008",

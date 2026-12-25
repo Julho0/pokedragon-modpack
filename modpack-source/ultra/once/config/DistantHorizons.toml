@@ -1,3 +1,10 @@
+[common.logging.warning]
+showReplayWarningOnStartup = false
+showGarbageCollectorWarning = false
+
 [client.advanced.autoUpdater]
 enableAutoUpdater = false
 enableSilentUpdates = false
+
+[client.advanced.graphics.quality]
+lodChunkRenderDistanceRadius = 128

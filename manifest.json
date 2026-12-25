@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.64",
+  "modpackVersion": "1.7.65",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -1442,8 +1442,8 @@
     {
       "path": "config/fancymenu/assets/pokedragon/rodape.png",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/config/fancymenu/assets/pokedragon/rodape.png",
-      "sha256": "a201dec09ec416d6070219798e01e182634d297a46d962eef60292b3b5714fdb",
-      "size": 3578,
+      "sha256": "735fec2f3c1712e44792c1cf915de3e6e7c88a3868302256170340708a716c6a",
+      "size": 3648,
       "required": true,
       "category": "config",
       "name": "rodape",
@@ -1542,8 +1542,8 @@
     {
       "path": "config/DistantHorizons.toml",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/config/DistantHorizons.toml",
-      "sha256": "c517a70a09d6723725fb575ea866510daeddb9398628df67f10b6cc33c06560a",
-      "size": 84,
+      "sha256": "725c06512550b173837daaf68c31949113cf5a972db84bd4afa0c9eead400dba",
+      "size": 252,
       "required": true,
       "category": "config",
       "name": "DistantHorizons",
@@ -1566,6 +1566,19 @@
       "once": true
     },
     {
+      "path": "config/lambdynlights.toml",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/config/lambdynlights.toml",
+      "sha256": "46ba345b29c28b078248a023a5c8927e952ce52535e6fc561bb72541e7db334a",
+      "size": 1447,
+      "required": true,
+      "category": "config",
+      "name": "lambdynlights",
+      "profiles": [
+        "ultra"
+      ],
+      "once": true
+    },
+    {
       "path": "config/notenoughanimations.json",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/config/notenoughanimations.json",
       "sha256": "974c9ba960395c60366805261fc246a4d8654726ed4dc407f032090710b39555",
@@ -1581,8 +1594,8 @@
     {
       "path": "options.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/options.txt",
-      "sha256": "1dc25762702586274afb5b4b353c1ef679d734b732bd5958584a9a40321257dd",
-      "size": 695,
+      "sha256": "10736d5968581b39e9b33f30e631427d746996820f937f53e7f0e464afb32cba",
+      "size": 762,
       "required": true,
       "category": "other",
       "name": "options",
@@ -1594,8 +1607,8 @@
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
-      "sha256": "7b6b7983634dd3907c23fa0d4c5fd111ff0eee40ca5e8917caf99aab84a693d9",
-      "size": 154,
+      "sha256": "24c974154f8c111e89be9d86b488a7f483ced3df410b8966bf3e9163c49c6cf1",
+      "size": 91,
       "required": true,
       "category": "shaderpack",
       "name": "ComplementaryUnbound r5.10.1.zip",
@@ -1948,18 +1961,6 @@
       ]
     },
     {
-      "path": "mods/firstperson-fabric-2.8.0-mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/H5XMjpHi/versions/ccqsqTo1/firstperson-fabric-2.8.0-mc1.21.1.jar",
-      "sha256": "484dc2d3b2ff9e8e25e151f18d30859e987155df22b3cbf695862ae2e0931078",
-      "size": 1546283,
-      "required": true,
-      "category": "mod",
-      "name": "firstperson fabric 2.8.0 mc1.21.1",
-      "profiles": [
-        "ultra"
-      ]
-    },
-    {
       "path": "mods/emf_compat_not_enough_animations_fabric_1.21.1_1.2.2.jar",
       "url": "https://cdn.modrinth.com/data/IGCrWfL7/versions/NyWqJqgs/emf_compat_not_enough_animations_fabric_1.21.1_1.2.2.jar",
       "sha256": "97ec948e753af9038eb65cd9b957db9d6d216f3602abce003c7065cebfe0b008",
@@ -2058,11 +2059,11 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.64",
-      "title": "Modpack v1.7.64",
+      "id": "v1.7.65",
+      "title": "Modpack v1.7.65",
       "date": "2026-12-25",
       "tag": "Atualização",
-      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 77 mods, Ultra com 97, Mobile com 72."
+      "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 77 mods, Ultra com 96, Mobile com 72."
     }
   ]
 }
