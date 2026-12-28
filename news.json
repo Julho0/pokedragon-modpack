@@ -1,5 +1,13 @@
 [
   {
+    "id": "caixas-temporada1",
+    "title": "Caixas exclusivas da Temporada 1",
+    "date": "2026-12-28",
+    "tag": "Novidade",
+    "summary": "Três caixas novas, com 30 skins que só existem na Temporada 1. Mega, Gigantamax e evolução mantêm a skin. Veja no /warp caixas.",
+    "image": "news/caixas-temporada1.png"
+  },
+  {
     "id": "raids-arenas",
     "title": "Raids novas e mochila nas costas",
     "date": "2026-12-22",
