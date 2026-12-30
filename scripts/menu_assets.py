@@ -95,7 +95,7 @@ def paineis():
     # menu de entrada (pokedragon.txt): painel atrás da logo e dos botões
     moldura.moldura(236, 222, 'menu').save(os.path.join(src, 'lite', ASSETS, 'painel-menu.png'))
     # menu de pausa (pausa.txt): pergaminho no meio e as duas faixas grandes (Voltar ao jogo e Desconectar)
-    moldura.moldura(248, 124, 'pausa').save(os.path.join(pasta, 'painel-pausa.png'))
+    moldura.moldura(260, 124, 'pausa').save(os.path.join(pasta, 'painel-pausa.png'))
     for nome, prim in (('faixa-voltar', True), ('faixa-sair', False)):
         botao(240, 28, prim, False).save(os.path.join(pasta, f'{nome}.png'))
         botao(240, 28, prim, True).save(os.path.join(pasta, f'{nome}-hover.png'))
