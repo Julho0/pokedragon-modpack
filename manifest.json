@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.82",
+  "modpackVersion": "1.7.83",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -1103,7 +1103,7 @@
     {
       "path": "config/fancymenu/customization/pokedragon.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/normal/config/fancymenu/customization/pokedragon.txt",
-      "sha256": "136617552ab866c10718134dcf09a4b8416da7b4e8a99dab431496bd7c78cf19",
+      "sha256": "8a3002db02c157ffb274f1b0b3f842d9b4bbf92fa8d2ef7f0922394ed413d36c",
       "size": 80508,
       "required": true,
       "category": "config",
