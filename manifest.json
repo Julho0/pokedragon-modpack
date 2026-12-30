@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.83",
+  "modpackVersion": "1.7.84",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -721,8 +721,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "bb691e280d73fd1e748f6b4016265cdc0fbbb1e00fb8c21c00267c74713c2d69",
-      "size": 20444196,
+      "sha256": "a7d5d45f39ce4c65e9143583c15ea286d12e6cf31528803f3361d52603bde3f2",
+      "size": 20687421,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0",
@@ -1534,8 +1534,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/pokedragon-1.0.0.jar",
-      "sha256": "16cb4137e18efa4b245f985bf696024b1c40ab3da5e80617c3460e47407054b2",
-      "size": 19693099,
+      "sha256": "4525b5bed9b2b7e4c33d6c45eceb7be6fe92998049ab9b84550c8c7160a66f63",
+      "size": 19934804,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0",
