@@ -28,10 +28,10 @@ element {
   auto_sizing_base_gui_height = 265
   sticky_anchor = false
   anchor_point = element
-  anchor_point_element = mc_pausescreen_advancements_button
-  x = -22
+  anchor_point_element = pause_advancements_button
+  x = -28
   y = -26
-  width = 248
+  width = 260
   height = 124
   stay_on_screen = false
   element_loading_requirement_container_identifier = 74b5a1d2-ee47-4c34-ba07-7d478f6f961e-1796900000000
@@ -94,7 +94,7 @@ element {
   auto_sizing_base_gui_height = 265
   sticky_anchor = false
   anchor_point = element
-  anchor_point_element = mc_pausescreen_advancements_button
+  anchor_point_element = pause_advancements_button
   x = 42
   y = -96
   width = 120
@@ -169,7 +169,7 @@ vanilla_button {
   template_share_with = buttons
   nine_slice_slider_handle = false
   element_type = vanilla_button
-  instance_identifier = mc_pausescreen_return_to_game_button
+  instance_identifier = pause_return_to_game_button
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -182,7 +182,7 @@ vanilla_button {
   auto_sizing_base_gui_height = 0
   sticky_anchor = false
   anchor_point = element
-  anchor_point_element = mc_pausescreen_advancements_button
+  anchor_point_element = pause_advancements_button
   x = -18
   y = -40
   width = 240
@@ -262,7 +262,7 @@ vanilla_button {
   template_share_with = buttons
   nine_slice_slider_handle = false
   element_type = vanilla_button
-  instance_identifier = mc_pausescreen_disconnect_button
+  instance_identifier = pause_disconnect_button
   appearance_delay = no_delay
   disappearance_delay = no_delay
   fade_in_v2 = no_fading
@@ -275,7 +275,7 @@ vanilla_button {
   auto_sizing_base_gui_height = 0
   sticky_anchor = false
   anchor_point = element
-  anchor_point_element = mc_pausescreen_advancements_button
+  anchor_point_element = pause_advancements_button
   x = -18
   y = 82
   width = 240
