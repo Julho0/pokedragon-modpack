@@ -95,10 +95,10 @@ element {
   sticky_anchor = false
   anchor_point = element
   anchor_point_element = mc_pausescreen_advancements_button
-  x = 27
-  y = -108
-  width = 150
-  height = 70
+  x = 42
+  y = -96
+  width = 120
+  height = 56
   stay_on_screen = false
   element_loading_requirement_container_identifier = 83f81ad8-8b30-40e2-92ff-929632a15990-1796900000000
   [loading_requirement_container_meta:83f81ad8-8b30-40e2-92ff-929632a15990-1796900000000] = [groups:][instances:]

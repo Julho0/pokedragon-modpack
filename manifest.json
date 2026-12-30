@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.84",
+  "modpackVersion": "1.7.85",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -127,8 +127,8 @@
     {
       "path": "config/fancymenu/customizablemenus.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/customizablemenus.txt",
-      "sha256": "3b1cdcdacd19a2db571e46d3573c406308f6a44a4bb574fb3bb8cf49468e019d",
-      "size": 128,
+      "sha256": "b4b93b973b34ebb6c566968c0b4670ad4bf0bbe7db06f830703c259635325ba4",
+      "size": 156,
       "required": true,
       "category": "config",
       "name": "customizablemenus"
@@ -136,8 +136,8 @@
     {
       "path": "config/fancymenu/customization/pausa.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/config/fancymenu/customization/pausa.txt",
-      "sha256": "1351fa3f28ad8f7182df0b3c8a5c45859b08de7f2adcebdfedc344d1fb07db92",
-      "size": 11669,
+      "sha256": "db40b4d6c1e1325b715f83d55cd70846b363b98d8471d19a286f0df1fac4b20e",
+      "size": 11668,
       "required": true,
       "category": "config",
       "name": "pausa"
@@ -721,8 +721,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/common/mods/pokedragon-1.0.0.jar",
-      "sha256": "a7d5d45f39ce4c65e9143583c15ea286d12e6cf31528803f3361d52603bde3f2",
-      "size": 20687421,
+      "sha256": "f14578cc4497e0f514e67e94375fb7fbd61db8ad2741561063b85e3fbd05f221",
+      "size": 20690902,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0",
@@ -1534,8 +1534,8 @@
     {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/pokedragon-1.0.0.jar",
-      "sha256": "4525b5bed9b2b7e4c33d6c45eceb7be6fe92998049ab9b84550c8c7160a66f63",
-      "size": 19934804,
+      "sha256": "b585bc7001bf9edf60a5a6c35d5c98666f267df0a4727c8e05acc4f6617821df",
+      "size": 19938253,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0",
