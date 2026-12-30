@@ -51,9 +51,11 @@ assert len(vistos)>=9,vistos
 def fundo(m):
     b=m[0]
     if 'background_type = image' in b:
-        for k,v in (('image_path',REF+'fundo.png'),): b=poe(b,k,v)
+        for k,v in (('image_path',REF+'fundo.png'),('show_background','true')): b=poe(b,k,v)
+    if 'background_type = panorama' in b: b=poe(b,'show_background','false')   # a foto do spawn é só do celular
     if 'background_type = color_fancymenu' in b: b=poe(poe(b,'show_background','true'),'color','#FFC47EFF')   # céu enquanto a cena carrega
     return b
 s=re.sub(r'^menu_background \{\n.*?^\}\n',fundo,s,flags=re.S|re.M)
+assert re.findall(r'background_type = (\w+)\n  show_background = true',s)==['color_fancymenu','image']
 assert s.count('keepaspectratio = false')==1; s=s.replace('keepaspectratio = false','keepaspectratio = true')
 D=P+'/modpack-source/normal/config/fancymenu/customization/pokedragon.txt'; open(D,'w',encoding='utf-8',newline='\n').write(s); print('layout ok',len(s))
