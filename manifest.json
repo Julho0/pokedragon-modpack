@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.8.2",
+  "modpackVersion": "1.8.3",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -1647,8 +1647,8 @@
     {
       "path": "shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/ultra/once/shaderpacks/ComplementaryUnbound_r5.10.1.zip.txt",
-      "sha256": "cd03143106dd05bb449afa070c90116bb1e6d86a5a0fe156859a09a7dcefc1ac",
-      "size": 38,
+      "sha256": "943207fde5915c51974f0375759ec6c9d764cdaeb1183619bcd6e0a2c1c6c95a",
+      "size": 74,
       "required": true,
       "category": "shaderpack",
       "name": "ComplementaryUnbound r5.10.1.zip",
@@ -2116,8 +2116,8 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.8.2",
-      "title": "Modpack v1.8.2",
+      "id": "v1.8.3",
+      "title": "Modpack v1.8.3",
       "date": "2026-12-31",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 78 mods, Ultra com 97, Mobile com 70."
