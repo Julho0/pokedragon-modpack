@@ -1,8 +1,8 @@
 {
   "animation_settings": {
     "animation": true,
-    "water": true,
-    "lava": true,
+    "water": false,
+    "lava": false,
     "fire": true,
     "portal": false,
     "block_animations": true,
@@ -11,7 +11,7 @@
   "particle_settings": {
     "particles": true,
     "rain_splash": false,
-    "block_break": true,
+    "block_break": false,
     "block_breaking": false,
     "other": {}
   },
@@ -19,8 +19,8 @@
     "sky": true,
     "sun": true,
     "moon": true,
-    "stars": true,
-    "rain_snow": true,
+    "stars": false,
+    "rain_snow": false,
     "biome_colors": true,
     "sky_colors": true
   },
