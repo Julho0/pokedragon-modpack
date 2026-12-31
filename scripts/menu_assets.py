@@ -82,8 +82,9 @@ BUTTONS = [('jogar', 'Jogar no PokeDragon', 'play', 32, True),
 def footer(version, mc):
     for layer, mode in [('lite', 'Mobile')]:  # o Normal tem menu próprio (menu-animado), sem rodapé
         img = Image.new('RGBA', (300 * S, 12 * S), (0, 0, 0, 0))
-        ImageDraw.Draw(img).text((0, 18), f'Modpack {version}  ·  Minecraft {mc}  ·  {mode}',
-                                 font=font('Regular', 22), fill=CREAM + (170,), anchor='lm')
+        d, texto, fonte = ImageDraw.Draw(img), f'Modpack {version}  ·  Minecraft {mc}  ·  {mode}', font('Medium', 22)
+        d.rounded_rectangle((0, 0, d.textlength(texto, font=fonte) + 24, 35), 9, fill=GREEN_DEEP + (215,))  # o chão do spawn é claro: sem fundo não dá para ler
+        d.text((12, 18), texto, font=fonte, fill=CREAM, anchor='lm')
         out = os.path.join(src, layer, ASSETS)
         os.makedirs(out, exist_ok=True)
         img.save(os.path.join(out, 'rodape.png'))
