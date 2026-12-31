@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.7.99",
+  "modpackVersion": "1.8.0",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -1542,13 +1542,13 @@
       ]
     },
     {
-      "path": "mods/pokedragon-leve-1.5.0.jar",
-      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/pokedragon-leve-1.5.0.jar",
-      "sha256": "eda86f3d0a059259849534a7129e35503e74ad38ee984df90b3fa2f8cf548af4",
-      "size": 644188,
+      "path": "mods/pokedragon-leve-1.5.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/pokedragon-leve-1.5.1.jar",
+      "sha256": "6927dcaf7dfc6a228813830a083d777e1495e446b441a28c512e94d701e322fb",
+      "size": 644185,
       "required": true,
       "category": "mod",
-      "name": "pokedragon leve 1.5.0",
+      "name": "pokedragon leve 1.5.1",
       "profiles": [
         "lite"
       ]
@@ -2116,8 +2116,8 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.7.99",
-      "title": "Modpack v1.7.99",
+      "id": "v1.8.0",
+      "title": "Modpack v1.8.0",
       "date": "2026-12-31",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 78 mods, Ultra com 97, Mobile com 70."
