@@ -136,10 +136,11 @@ for (const layer of layers) {
     const { sha256, size } = sha256File(full);
     const encodedRel = `${layer.dir}/${src}`.split('/').map(encodeURIComponent).join('/');
     let fileUrl = `${args.baseUrl}/${encodedRel}`;
-    if (args.largeUrl && size >= largeThresholdBytes) {
-      // shortcut: assets da Release ficam todos na raiz da tag; dois arquivos grandes com o mesmo nome e conteúdo diferente colidem
+    // O Cobblemon vai sempre na Release: o .gitignore deixa ele fora do git, mesmo o do Lite, que é menor
+    if (args.largeUrl && (size >= largeThresholdBytes || path.basename(rel).startsWith('Cobblemon-fabric-'))) {
+      // assets da Release ficam todos na raiz da tag: fora de common/ o nome leva a camada na frente, para a versão do Lite não colidir
       // GitHub Releases troca espaços por ponto no nome do asset
-      const baseName = path.basename(rel);
+      const baseName = (layer.dir === 'common' ? '' : `${layer.dir}-`) + path.basename(rel);
       const assetName = /github\.com/i.test(args.largeUrl)
         ? encodeURIComponent(baseName.replace(/ /g, '.'))
         : encodeURIComponent(baseName);

@@ -1,6 +1,6 @@
 {
   "modpackName": "PokeDragon Cobblemon",
-  "modpackVersion": "1.8.6",
+  "modpackVersion": "1.8.7",
   "minecraftVersion": "1.21.1",
   "loader": "fabric",
   "loaderVersion": "0.20.1",
@@ -59,7 +59,11 @@
       "size": 1082585,
       "required": true,
       "category": "mod",
-      "name": "appleskin fabric mc1.21 3.0.6"
+      "name": "appleskin fabric mc1.21 3.0.6",
+      "profiles": [
+        "normal",
+        "ultra"
+      ]
     },
     {
       "path": "mods/architectury-13.0.12-fabric.jar",
@@ -185,7 +189,11 @@
       "size": 23575846,
       "required": true,
       "category": "mod",
-      "name": "cobblemon cards fabric 2.1.0"
+      "name": "cobblemon cards fabric 2.1.0",
+      "profiles": [
+        "normal",
+        "ultra"
+      ]
     },
     {
       "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
@@ -194,7 +202,11 @@
       "size": 139966403,
       "required": true,
       "category": "mod",
-      "name": "Cobblemon fabric 1.8.4+1.21.1"
+      "name": "Cobblemon fabric 1.8.4+1.21.1",
+      "profiles": [
+        "normal",
+        "ultra"
+      ]
     },
     {
       "path": "mods/cobblemonintegrations-fabric-1.21.1-1.1.8.jar",
@@ -230,7 +242,11 @@
       "size": 6037214,
       "required": true,
       "category": "mod",
-      "name": "cobblemon knowlogy fabric 1.5.0 1.21.1"
+      "name": "cobblemon knowlogy fabric 1.5.0 1.21.1",
+      "profiles": [
+        "normal",
+        "ultra"
+      ]
     },
     {
       "path": "mods/cobblenav-fabric-2.4.4.jar",
@@ -275,7 +291,11 @@
       "size": 6828483,
       "required": true,
       "category": "mod",
-      "name": "e19 icones do mapa 1.5.10"
+      "name": "e19 icones do mapa 1.5.10",
+      "profiles": [
+        "normal",
+        "ultra"
+      ]
     },
     {
       "path": "mods/entityculling-fabric-1.12.2-mc1.21.1.jar",
@@ -365,7 +385,11 @@
       "size": 6110584,
       "required": true,
       "category": "mod",
-      "name": "knowlogy fabric 0.9.1 1.21.1"
+      "name": "knowlogy fabric 0.9.1 1.21.1",
+      "profiles": [
+        "normal",
+        "ultra"
+      ]
     },
     {
       "path": "mods/krypton-0.2.8.jar",
@@ -621,7 +645,11 @@
       "size": 1971384,
       "required": true,
       "category": "mod",
-      "name": "toms storage fabric 1.21 2.4.2"
+      "name": "toms storage fabric 1.21 2.4.2",
+      "profiles": [
+        "normal",
+        "ultra"
+      ]
     },
     {
       "path": "mods/VisualWorkbench-v21.1.2-1.21.1-Fabric.jar",
@@ -1530,10 +1558,82 @@
       ]
     },
     {
+      "path": "mods/appleskin-fabric-mc1.21-3.0.6.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/appleskin-fabric-mc1.21-3.0.6.jar",
+      "sha256": "0820d5939a7bbee62299baacb7a4efe2664b72b5ca8fdc3b5bc8a0382ffc2b05",
+      "size": 63707,
+      "required": true,
+      "category": "mod",
+      "name": "appleskin fabric mc1.21 3.0.6",
+      "profiles": [
+        "lite"
+      ]
+    },
+    {
+      "path": "mods/cobblemon-cards-fabric-2.1.0.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/cobblemon-cards-fabric-2.1.0.jar",
+      "sha256": "240b00f5777996cff41d69e4eb8c1f5cbcdb994e630ac84d56521b5734f597e3",
+      "size": 2714287,
+      "required": true,
+      "category": "mod",
+      "name": "cobblemon cards fabric 2.1.0",
+      "profiles": [
+        "lite"
+      ]
+    },
+    {
+      "path": "mods/Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "url": "https://github.com/Julho0/pokedragon-modpack/releases/download/modpack-1.0.0/lite-Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+      "sha256": "16296c2b249219c6fdfd0af1f993a95848e7a505f28d34c25a8441f6ae6a2cb5",
+      "size": 80490731,
+      "required": true,
+      "category": "mod",
+      "name": "Cobblemon fabric 1.8.4+1.21.1",
+      "profiles": [
+        "lite"
+      ]
+    },
+    {
+      "path": "mods/cobblemon_knowlogy-fabric-1.5.0-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/cobblemon_knowlogy-fabric-1.5.0-1.21.1.jar",
+      "sha256": "592b88c42c5545dc1405cf0ad8a1d48ccce9f20c294cf09ada272ec9d3a72c5d",
+      "size": 5605134,
+      "required": true,
+      "category": "mod",
+      "name": "cobblemon knowlogy fabric 1.5.0 1.21.1",
+      "profiles": [
+        "lite"
+      ]
+    },
+    {
+      "path": "mods/e19-icones-do-mapa-1.5.10.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/e19-icones-do-mapa-1.5.10.jar",
+      "sha256": "c94e2516fbf2c8470e2b58557e570f497ec7add8b0561c1feba396c430d06cee",
+      "size": 3629962,
+      "required": true,
+      "category": "mod",
+      "name": "e19 icones do mapa 1.5.10",
+      "profiles": [
+        "lite"
+      ]
+    },
+    {
+      "path": "mods/knowlogy-fabric-0.9.1-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/knowlogy-fabric-0.9.1-1.21.1.jar",
+      "sha256": "2be033a7ec9070faa4e750200581bfdf760a90b5b15ceadf84bc28cbe9263622",
+      "size": 5481606,
+      "required": true,
+      "category": "mod",
+      "name": "knowlogy fabric 0.9.1 1.21.1",
+      "profiles": [
+        "lite"
+      ]
+    },
+    {
       "path": "mods/pokedragon-1.0.0.jar",
       "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/pokedragon-1.0.0.jar",
-      "sha256": "15c8d2095a3ce1c392826704becbf8aa6c2f1799f5078c4736f6047b6c8b91fe",
-      "size": 14481747,
+      "sha256": "189e2c45173aea8151dd34668d46e8eb8707c4850d09c6da44c3dcddb161dac5",
+      "size": 13201968,
       "required": true,
       "category": "mod",
       "name": "pokedragon 1.0.0",
@@ -1549,6 +1649,18 @@
       "required": true,
       "category": "mod",
       "name": "pokedragon leve 1.6.0",
+      "profiles": [
+        "lite"
+      ]
+    },
+    {
+      "path": "mods/toms_storage_fabric-1.21-2.4.2.jar",
+      "url": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/modpack-source/lite/mods/toms_storage_fabric-1.21-2.4.2.jar",
+      "sha256": "991069305c2fe9ff3da835a672a77f9e6061ca8bea27ced6eb23f0c948727575",
+      "size": 733631,
+      "required": true,
+      "category": "mod",
+      "name": "toms storage fabric 1.21 2.4.2",
       "profiles": [
         "lite"
       ]
@@ -2116,9 +2228,9 @@
       "image": "https://raw.githubusercontent.com/Julho0/pokedragon-modpack/main/news/modpack-pronto.png"
     },
     {
-      "id": "v1.8.6",
-      "title": "Modpack v1.8.6",
-      "date": "2027-01-01",
+      "id": "v1.8.7",
+      "title": "Modpack v1.8.7",
+      "date": "2027-01-02",
       "tag": "Atualização",
       "summary": "Cobblemon em Minecraft 1.21.1 com Fabric 0.20.1 · Normal com 78 mods, Ultra com 97, Mobile com 70."
     }
